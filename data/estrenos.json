@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T07:42:39.831Z",
+ "actualizado": "2026-11-29T20:42:19.355Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -207,7 +207,7 @@
    "title": "El niño",
    "release_date": "2026-11-13",
    "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 6.7,
+   "vote_average": 8,
    "genres": [
     "Drama"
    ],
@@ -224,7 +224,7 @@
    "title": "El gato con sombrero",
    "release_date": "2026-11-06",
    "overview": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-   "vote_average": 7.3,
+   "vote_average": 7.4,
    "genres": [
     "Animación",
     "Fantasía",
@@ -243,11 +243,10 @@
    "title": "Las nuevas desventuras de Cliff Booth",
    "release_date": "2026-11-27",
    "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.8,
+   "vote_average": 7.6,
    "genres": [
     "Suspense",
-    "Drama",
-    "Comedia"
+    "Crimen"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
@@ -376,22 +375,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/64VAgcAtGHBccnBQBur1Z2HRLAC.jpg"
   },
   {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 6.1,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg"
-  },
-  {
    "id": 1288059,
    "title": "Quiero tu sexo",
    "release_date": "2026-12-04",
@@ -407,6 +390,22 @@
    "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
+  },
+  {
+   "id": 1376400,
+   "title": "Crawlers (Arácnidos)",
+   "release_date": "2026-12-04",
+   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+   "vote_average": 6.1,
+   "genres": [
+    "Terror",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
+   "providers": [],
+   "trailer": "IIoEnagIMpI",
+   "fondo": "https://image.tmdb.org/t/p/original/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg"
   },
   {
    "id": 1437696,
@@ -431,6 +430,7 @@
    "overview": "",
    "vote_average": 0,
    "genres": [
+    "Acción",
     "Suspense",
     "Drama"
    ],
@@ -439,6 +439,21 @@
    "providers": [],
    "trailer": "",
    "fondo": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg"
+  },
+  {
+   "id": 1648071,
+   "title": "Desposados",
+   "release_date": "2026-12-04",
+   "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
   },
   {
    "id": 1489182,
@@ -452,21 +467,6 @@
     "Crimen"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
-   "id": 1648071,
-   "title": "Desposados",
-   "release_date": "2026-12-04",
-   "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
    "backdrop": "",
    "providers": [],
    "trailer": "",
@@ -534,51 +534,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg"
   },
   {
-   "id": 560979,
-   "title": "En la periferia",
-   "release_date": "2026-12-07",
-   "overview": "El rock and roll en el Estado de México cobra vida gracias a la participación de varias decenas de agrupaciones musicales, que abarcan desde pequeñas presentaciones en terrenos baldíos y bodegas hasta grandes producciones en eventos masivos que reúnen a cinco o diez mil personas. En este universo de rituales, símbolos y códigos, nos acercamos a la obra de ocho bandas: Bostik, Tex Tex, Liran'Roll, Lvzbel, Rebel'd Punk, Follaje Blues Band, Transmetal y Juan Hernández y su Blues Band.",
-   "vote_average": 5,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/eavzpmj9gXSg4IuCq8nqCOTK0uX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rrEUd5QcqrhhAYuhD1PWIT0nBS0.jpg",
-   "providers": [],
-   "trailer": "QTa-IU59SJA",
-   "fondo": "https://image.tmdb.org/t/p/original/rrEUd5QcqrhhAYuhD1PWIT0nBS0.jpg"
-  },
-  {
-   "id": 1848068,
-   "title": "When the News Breaks You",
-   "release_date": "2026-12-07",
-   "overview": "A través de testimonios íntimos, imágenes de archivo y recreaciones, la película expone el peso del estrés postraumático que muchos profesionales sufren en silencio, la discriminación y los ataques sistemáticos contra la prensa. Un retrato humano y urgente sobre el precio emocional de contar la verdad cuando tú mismo vives dentro de la noticia.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/uaHbaV2EuPitaWlsC7ZwR9FJBLT.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xSRtxVqBO5xWO6aMEO0vMUUqP9H.jpg",
-   "providers": [],
-   "trailer": "fRADpNqablg",
-   "fondo": "https://image.tmdb.org/t/p/original/xSRtxVqBO5xWO6aMEO0vMUUqP9H.jpg"
-  },
-  {
-   "id": 1769124,
-   "title": "Heval Birako",
-   "release_date": "2026-12-07",
-   "overview": "Un apasionante drama bélico kurdo, ambientado durante la lucha contra el terror en Rojava, que se centra en dos compañeros de armas unidos por la hermandad, el sacrificio y el recuerdo perdurable de los defensores caídos.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/ey7IfYZy1E56k61PJB9ByHGwyB0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rt8QE3sDpcgdFThsVhQ93p32FUF.jpg",
-   "providers": [],
-   "trailer": "908LJkQpA0Y",
-   "fondo": "https://image.tmdb.org/t/p/original/rt8QE3sDpcgdFThsVhQ93p32FUF.jpg"
-  },
-  {
    "id": 1708667,
    "title": "A LA CAZA (On the Hunt)",
    "release_date": "2026-12-08",
@@ -610,19 +565,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/8aGOnjRJ7lhOFOQuyTR15E0XWOk.jpg"
   },
   {
-   "id": 1443460,
-   "title": "My Name Is Hope",
-   "release_date": "2026-12-09",
-   "overview": "Un cortometraje que captura la eterna lucha entre opresores y oprimidos en una era en la que el olvido se convierte en el arma más mortífera contra la libertad.",
-   "vote_average": 7,
+   "id": 1254209,
+   "title": "기계의 나라에서",
+   "release_date": "2026-12-08",
+   "overview": "Cada año, muchos trabajadores asiáticos llegan a Corea del Sur con sueños de prosperidad, solo para enfrentarse a la explotación en lo que se conoce como la «Ciudad de las Máquinas». Este documental sigue a tres trabajadores nepalíes mientras soportan duras realidades y, al mismo tiempo, recuperan su dignidad a través de la poesía.",
+   "vote_average": 0,
    "genres": [
-    "Drama"
+    "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/9sQSTLuxpp7hLrIIUenbVZcu77h.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/7g0ZqZXj0EDATmoQGqgFMiElTtZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg",
    "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
+   "trailer": "_Xt-g31YIUw",
+   "fondo": "https://image.tmdb.org/t/p/original/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg"
   },
   {
    "id": 1571737,
@@ -640,6 +595,37 @@
    "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
   },
   {
+   "id": 1443460,
+   "title": "My Name Is Hope",
+   "release_date": "2026-12-09",
+   "overview": "Un cortometraje que captura la eterna lucha entre opresores y oprimidos en una era en la que el olvido se convierte en el arma más mortífera contra la libertad.",
+   "vote_average": 7,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9sQSTLuxpp7hLrIIUenbVZcu77h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
+  },
+  {
+   "id": 1457470,
+   "title": "Rosine",
+   "release_date": "2026-12-09",
+   "overview": "Cuenta la historia real de Rosine Makosso, una mujer congoleña en exilio político que murió mientras esperaba una respuesta a su petición de asilo en Europa.",
+   "vote_average": 0,
+   "genres": [
+    "Documental",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/i39Gvf6cWc2iT8ZBqrb110rz5u4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg"
+  },
+  {
    "id": 1377237,
    "title": "Entrega al límite",
    "release_date": "2026-12-11",
@@ -655,6 +641,25 @@
    "providers": [],
    "trailer": "B6Z9MM1LhEA",
    "fondo": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
+  },
+  {
+   "id": 539745,
+   "title": "Rebelión en la Granja",
+   "release_date": "2026-12-11",
+   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
+   "vote_average": 6.2,
+   "genres": [
+    "Animación",
+    "Comedia",
+    "Drama",
+    "Familia",
+    "Ciencia ficción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aAGTQgOJbXG4L3qIlWQl1KFu90t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+   "providers": [],
+   "trailer": "X1b6_699HqY",
+   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
   }
  ],
  "region": "ES"
