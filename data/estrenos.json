@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:44:18.098Z",
+ "actualizado": "2026-12-01T02:39:30.475Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,14 +7,14 @@
    "title": "Los juegos del hambre: Amanecer en la cosecha",
    "release_date": "2026-11-20",
    "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-   "vote_average": 7.7,
+   "vote_average": 7.6,
    "genres": [
     "Ciencia ficción",
     "Acción",
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
    "providers": [],
    "trailer": "71wxo7pAKVE",
    "fondo": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
@@ -41,7 +41,7 @@
    "title": "Puedes verlo todo",
    "release_date": "2026-11-26",
    "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.5,
+   "vote_average": 8.4,
    "genres": [
     "Documental"
    ],
@@ -58,8 +58,8 @@
    "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
    "vote_average": 6.5,
    "genres": [
-    "Aventura",
     "Animación",
+    "Aventura",
     "Fantasía",
     "Familia",
     "Comedia"
@@ -126,7 +126,7 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 7.1,
+   "vote_average": 7.2,
    "genres": [
     "Comedia",
     "Romance"
@@ -209,7 +209,7 @@
    "title": "El niño",
    "release_date": "2026-11-13",
    "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.8,
+   "vote_average": 7.3,
    "genres": [
     "Drama"
    ],
@@ -313,7 +313,7 @@
    "title": "Gungo y Los Juegos Cavernícolas",
    "release_date": "2026-10-30",
    "overview": "",
-   "vote_average": 8.9,
+   "vote_average": 9,
    "genres": [
     "Animación",
     "Comedia",
@@ -344,6 +344,21 @@
   }
  ],
  "upcoming": [
+  {
+   "id": 1648662,
+   "title": "La Pietà",
+   "release_date": "2026-12-03",
+   "overview": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo.",
+   "vote_average": 0,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+   "providers": [],
+   "trailer": "-0Ck1TgYl2c",
+   "fondo": "https://image.tmdb.org/t/p/original/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg"
+  },
   {
    "id": 1078446,
    "title": "Noche de paz 2",
@@ -443,21 +458,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg"
   },
   {
-   "id": 1648071,
-   "title": "Desposados",
-   "release_date": "2026-12-04",
-   "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
    "id": 1489182,
    "title": "Trinidad",
    "release_date": "2026-12-04",
@@ -469,6 +469,21 @@
     "Crimen"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3F71VanuIsgCUSMmwZtiox8WfSU.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/3F71VanuIsgCUSMmwZtiox8WfSU.jpg"
+  },
+  {
+   "id": 1648071,
+   "title": "Desposados",
+   "release_date": "2026-12-04",
+   "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
    "backdrop": "",
    "providers": [],
    "trailer": "",
@@ -489,6 +504,36 @@
    "providers": [],
    "trailer": "vx0XJ6eDiL4",
    "fondo": ""
+  },
+  {
+   "id": 1770715,
+   "title": "Forqué. El oficio de hacer cine",
+   "release_date": "2026-12-04",
+   "overview": "Un recorrido por la trayectoria de José María Forqué a través de su propia voz y de los recuerdos de actores y cineastas que trabajaron con él. El documental revisita sus películas, su aportación a la comedia y la televisión y el oficio de un director cuya figura quedó a menudo eclipsada por otros nombres del cine español.",
+   "vote_average": 0,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
+  },
+  {
+   "id": 1449004,
+   "title": "Pau D'Arco",
+   "release_date": "2026-12-05",
+   "overview": "Tras sobrevivir a una masacre en la que la policía mató a diez personas sin tierra en una finca de la región amazónica de Pará, Fernando —testigo clave del crimen— y su abogado, Vargas, luchan por la justicia y por el derecho a la tierra.",
+   "vote_average": 0,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3XlBUAntxrZNEnM0FzuwoAVrmnv.jpg",
+   "providers": [],
+   "trailer": "gAhm7g3SWls",
+   "fondo": "https://image.tmdb.org/t/p/original/3XlBUAntxrZNEnM0FzuwoAVrmnv.jpg"
   },
   {
    "id": 1596306,
@@ -536,21 +581,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg"
   },
   {
-   "id": 1708667,
-   "title": "A LA CAZA (On the Hunt)",
-   "release_date": "2026-12-08",
-   "overview": "En un día de verano, Daniel y su novio Sergio disfrutan en la piscina hasta que un grupo de chicos los acosa, desencadenando una situación tan violenta como inesperada.",
-   "vote_average": 0,
-   "genres": [
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
-   "providers": [],
-   "trailer": "oDRVDTgbFOw",
-   "fondo": "https://image.tmdb.org/t/p/original/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg"
-  },
-  {
    "id": 1494906,
    "title": "El negre té nom",
    "release_date": "2026-12-08",
@@ -567,34 +597,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/8aGOnjRJ7lhOFOQuyTR15E0XWOk.jpg"
   },
   {
-   "id": 1254209,
-   "title": "기계의 나라에서",
+   "id": 1708667,
+   "title": "A LA CAZA (On the Hunt)",
    "release_date": "2026-12-08",
-   "overview": "Cada año, muchos trabajadores asiáticos llegan a Corea del Sur con sueños de prosperidad, solo para enfrentarse a la explotación en lo que se conoce como la «Ciudad de las Máquinas». Este documental sigue a tres trabajadores nepalíes mientras soportan duras realidades y, al mismo tiempo, recuperan su dignidad a través de la poesía.",
+   "overview": "En un día de verano, Daniel y su novio Sergio disfrutan en la piscina hasta que un grupo de chicos los acosa, desencadenando una situación tan violenta como inesperada.",
    "vote_average": 0,
    "genres": [
-    "Documental"
+    "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/7g0ZqZXj0EDATmoQGqgFMiElTtZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
    "providers": [],
-   "trailer": "_Xt-g31YIUw",
-   "fondo": "https://image.tmdb.org/t/p/original/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg"
-  },
-  {
-   "id": 1571737,
-   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
-   "release_date": "2026-12-09",
-   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
-   "providers": [],
-   "trailer": "pDL3yL0czZ4",
-   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
+   "trailer": "oDRVDTgbFOw",
+   "fondo": "https://image.tmdb.org/t/p/original/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg"
   },
   {
    "id": 1443460,
@@ -612,20 +627,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
   },
   {
-   "id": 1457470,
-   "title": "Rosine",
+   "id": 1571737,
+   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
    "release_date": "2026-12-09",
-   "overview": "Cuenta la historia real de Rosine Makosso, una mujer congoleña en exilio político que murió mientras esperaba una respuesta a su petición de asilo en Europa.",
+   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
    "vote_average": 0,
    "genres": [
-    "Documental",
-    "Drama"
+    "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/i39Gvf6cWc2iT8ZBqrb110rz5u4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
    "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg"
+   "trailer": "pDL3yL0czZ4",
+   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
   },
   {
    "id": 1377237,
@@ -643,25 +657,6 @@
    "providers": [],
    "trailer": "B6Z9MM1LhEA",
    "fondo": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
-  },
-  {
-   "id": 539745,
-   "title": "Rebelión en la Granja",
-   "release_date": "2026-12-11",
-   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
-   "vote_average": 6.2,
-   "genres": [
-    "Animación",
-    "Comedia",
-    "Drama",
-    "Familia",
-    "Ciencia ficción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/aAGTQgOJbXG4L3qIlWQl1KFu90t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
-   "providers": [],
-   "trailer": "X1b6_699HqY",
-   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
   }
  ],
  "region": "ES"
