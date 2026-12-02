@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:39:30.475Z",
+ "actualizado": "2026-12-02T03:05:52.905Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,17 +7,32 @@
    "title": "Los juegos del hambre: Amanecer en la cosecha",
    "release_date": "2026-11-20",
    "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-   "vote_average": 7.6,
+   "vote_average": 7.7,
    "genres": [
     "Ciencia ficción",
     "Acción",
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
    "providers": [],
    "trailer": "71wxo7pAKVE",
-   "fondo": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg"
+  },
+  {
+   "id": 1765072,
+   "title": "Puedes verlo todo",
+   "release_date": "2026-11-26",
+   "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+   "vote_average": 8.4,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "providers": [],
+   "trailer": "-B-gh1BlS4w",
+   "fondo": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
   },
   {
    "id": 1058424,
@@ -37,26 +52,11 @@
    "fondo": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
   },
   {
-   "id": 1765072,
-   "title": "Puedes verlo todo",
-   "release_date": "2026-11-26",
-   "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.4,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-   "providers": [],
-   "trailer": "-B-gh1BlS4w",
-   "fondo": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
-  },
-  {
    "id": 1538497,
    "title": "Hechizo: Bienvenidos a Hexe",
    "release_date": "2026-11-27",
    "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-   "vote_average": 6.5,
+   "vote_average": 6.4,
    "genres": [
     "Animación",
     "Aventura",
@@ -71,28 +71,11 @@
    "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
-   "id": 1400940,
-   "title": "Clayface",
-   "release_date": "2026-10-23",
-   "overview": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-   "vote_average": 7.4,
-   "genres": [
-    "Terror",
-    "Suspense",
-    "Ciencia ficción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-   "providers": [],
-   "trailer": "WGOv9Pzh9cE",
-   "fondo": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
-  },
-  {
    "id": 1195803,
    "title": "Wicker",
    "release_date": "2026-10-30",
    "overview": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
-   "vote_average": 7.5,
+   "vote_average": 7.6,
    "genres": [
     "Romance",
     "Fantasía",
@@ -111,9 +94,9 @@
    "overview": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
    "vote_average": 7.4,
    "genres": [
-    "Fantasía",
     "Acción",
-    "Aventura"
+    "Aventura",
+    "Drama"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
@@ -138,22 +121,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
   },
   {
-   "id": 1567605,
-   "title": "Scrooge y los fantasmas de la Navidad",
-   "release_date": "2026-11-13",
-   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "vote_average": 7.5,
-   "genres": [
-    "Fantasía",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "providers": [],
-   "trailer": "D-n-lqKVr78",
-   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-  },
-  {
    "id": 1381071,
    "title": "Godzilla Minus Zero",
    "release_date": "2026-11-06",
@@ -169,6 +136,22 @@
    "providers": [],
    "trailer": "Pu0pH5BuCPM",
    "fondo": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg"
+  },
+  {
+   "id": 1567605,
+   "title": "Scrooge y los fantasmas de la Navidad",
+   "release_date": "2026-11-13",
+   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+   "vote_average": 7.5,
+   "genres": [
+    "Fantasía",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+   "providers": [],
+   "trailer": "D-n-lqKVr78",
+   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
   },
   {
    "id": 1514026,
@@ -188,28 +171,27 @@
    "fondo": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg"
   },
   {
-   "id": 791523,
-   "title": "Wildwood: El Bosque Salvaje",
-   "release_date": "2026-10-23",
-   "overview": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-   "vote_average": 8.5,
+   "id": 1457866,
+   "title": "Las nuevas desventuras de Cliff Booth",
+   "release_date": "2026-11-27",
+   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "vote_average": 7.9,
    "genres": [
-    "Animación",
-    "Aventura",
-    "Fantasía"
+    "Suspense",
+    "Crimen"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
    "providers": [],
-   "trailer": "qWX1ba0f-Qg",
-   "fondo": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
+   "trailer": "fJH-wfSXnWg",
+   "fondo": "https://image.tmdb.org/t/p/original/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg"
   },
   {
    "id": 1506401,
    "title": "El niño",
    "release_date": "2026-11-13",
    "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.3,
+   "vote_average": 7.5,
    "genres": [
     "Drama"
    ],
@@ -220,22 +202,6 @@
    ],
    "trailer": "vsXs3Km6UDw",
    "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
-  },
-  {
-   "id": 1457866,
-   "title": "Las nuevas desventuras de Cliff Booth",
-   "release_date": "2026-11-27",
-   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.7,
-   "genres": [
-    "Suspense",
-    "Crimen"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-   "providers": [],
-   "trailer": "fJH-wfSXnWg",
-   "fondo": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg"
   },
   {
    "id": 1117898,
@@ -255,6 +221,23 @@
    "providers": [],
    "trailer": "bRMu8S6FQ9c",
    "fondo": "https://image.tmdb.org/t/p/original/56Bepb58k71UUTVwKN1SxHmfzPK.jpg"
+  },
+  {
+   "id": 891621,
+   "title": "Wild Horse Nine",
+   "release_date": "2026-11-13",
+   "overview": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
+   "vote_average": 7.9,
+   "genres": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "providers": [],
+   "trailer": "kqxuamKxRTo",
+   "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
   },
   {
    "id": 1437511,
@@ -292,21 +275,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
-   "id": 891621,
-   "title": "Wild Horse Nine",
-   "release_date": "2026-11-13",
-   "overview": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-   "vote_average": 7.9,
+   "id": 1284046,
+   "title": "Aniquilación",
+   "release_date": "2026-10-30",
+   "overview": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
+   "vote_average": 5.8,
    "genres": [
-    "Comedia",
-    "Crimen",
+    "Acción",
+    "Terror",
     "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
    "providers": [],
-   "trailer": "kqxuamKxRTo",
-   "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
+   "trailer": "AMLCbpM1fRQ",
+   "fondo": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg"
   },
   {
    "id": 1548369,
@@ -326,21 +309,39 @@
    "fondo": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg"
   },
   {
-   "id": 1284046,
-   "title": "Aniquilación",
-   "release_date": "2026-10-30",
-   "overview": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
-   "vote_average": 5.8,
+   "id": 841,
+   "title": "Dune",
+   "release_date": "1985-01-10",
+   "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
+   "vote_average": 6.2,
    "genres": [
     "Acción",
-    "Terror",
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+   "providers": [
+    "Filmin"
+   ],
+   "trailer": "mtLd5CWuwbo",
+   "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
+  },
+  {
+   "id": 1433583,
+   "title": "Oro sin ley",
+   "release_date": "2026-11-27",
+   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+   "vote_average": 7.1,
+   "genres": [
+    "Drama",
     "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
    "providers": [],
-   "trailer": "AMLCbpM1fRQ",
-   "fondo": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg"
+   "trailer": "7YpuMymmiJ8",
+   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   }
  ],
  "upcoming": [
@@ -364,16 +365,16 @@
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
    "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 5.8,
+   "vote_average": 7.1,
    "genres": [
     "Acción",
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
    "providers": [],
    "trailer": "kAExvESKk1c",
-   "fondo": "https://image.tmdb.org/t/p/original/78dChJs7doULSEhIiOvGUcXQRGU.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg"
   },
   {
    "id": 1585239,
@@ -422,11 +423,11 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
    "providers": [],
    "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   },
   {
    "id": 1437696,
-   "title": "Ojczyzna",
+   "title": "Fatherland",
    "release_date": "2026-12-04",
    "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
    "vote_average": 7.2,
@@ -484,10 +485,10 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-   "backdrop": "",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
    "providers": [],
    "trailer": "",
-   "fondo": ""
+   "fondo": "https://image.tmdb.org/t/p/original/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg"
   },
   {
    "id": 1498050,
@@ -536,21 +537,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/3XlBUAntxrZNEnM0FzuwoAVrmnv.jpg"
   },
   {
-   "id": 1596306,
-   "title": "Kikuyu Land",
-   "release_date": "2026-12-05",
-   "overview": "Mientras un periodista de Nairobi investiga una disputa por tierras en la que se ven involucrados el gobierno local y una poderosa corporación multinacional, salen a la luz heridas ocultas y se revelan secretos familiares.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/a5YGraLDDgg6kTB5MxBzzrWjyWc.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/axxBd5qfi1uCOJI7JKBWFG1tMHz.jpg",
-   "providers": [],
-   "trailer": "ocRXBd1WaNc",
-   "fondo": "https://image.tmdb.org/t/p/original/axxBd5qfi1uCOJI7JKBWFG1tMHz.jpg"
-  },
-  {
    "id": 1635584,
    "title": "La fjella leve",
    "release_date": "2026-12-06",
@@ -581,6 +567,36 @@
    "fondo": "https://image.tmdb.org/t/p/original/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg"
   },
   {
+   "id": 1811124,
+   "title": "Grabaciones de una mujer anónima",
+   "release_date": "2026-12-07",
+   "overview": "",
+   "vote_average": 0,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aYrlS1Y5fO1Z8eCeejkrlVaDlgq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/AmZtjnJ00XsrZuEM4UbYBLXsPeJ.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/AmZtjnJ00XsrZuEM4UbYBLXsPeJ.jpg"
+  },
+  {
+   "id": 1708667,
+   "title": "A LA CAZA (On the Hunt)",
+   "release_date": "2026-12-08",
+   "overview": "En un día de verano, Daniel y su novio Sergio disfrutan en la piscina hasta que un grupo de chicos los acosa, desencadenando una situación tan violenta como inesperada.",
+   "vote_average": 0,
+   "genres": [
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
+   "providers": [],
+   "trailer": "oDRVDTgbFOw",
+   "fondo": "https://image.tmdb.org/t/p/original/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg"
+  },
+  {
    "id": 1494906,
    "title": "El negre té nom",
    "release_date": "2026-12-08",
@@ -597,19 +613,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/8aGOnjRJ7lhOFOQuyTR15E0XWOk.jpg"
   },
   {
-   "id": 1708667,
-   "title": "A LA CAZA (On the Hunt)",
+   "id": 1254209,
+   "title": "기계의 나라에서",
    "release_date": "2026-12-08",
-   "overview": "En un día de verano, Daniel y su novio Sergio disfrutan en la piscina hasta que un grupo de chicos los acosa, desencadenando una situación tan violenta como inesperada.",
+   "overview": "Cada año, muchos trabajadores asiáticos llegan a Corea del Sur con sueños de prosperidad, solo para enfrentarse a la explotación en lo que se conoce como la «Ciudad de las Máquinas». Este documental sigue a tres trabajadores nepalíes mientras soportan duras realidades y, al mismo tiempo, recuperan su dignidad a través de la poesía.",
    "vote_average": 0,
    "genres": [
-    "Suspense"
+    "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/7g0ZqZXj0EDATmoQGqgFMiElTtZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg",
    "providers": [],
-   "trailer": "oDRVDTgbFOw",
-   "fondo": "https://image.tmdb.org/t/p/original/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg"
+   "trailer": "_Xt-g31YIUw",
+   "fondo": "https://image.tmdb.org/t/p/original/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg"
   },
   {
    "id": 1443460,
@@ -640,23 +656,6 @@
    "providers": [],
    "trailer": "pDL3yL0czZ4",
    "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
-  },
-  {
-   "id": 1377237,
-   "title": "Entrega al límite",
-   "release_date": "2026-12-11",
-   "overview": "Un exsoldado se ve envuelto en una brutal carrera contrarreloj cuando una entrega médica crucial los convierte, a él y a su inesperada compañera, en el objetivo de un cártel despiadado. A medida que la misión se transforma en una cacería mortal, cada desvío, retraso y bala los acerca más al fracaso. Acosados ​​por la traición desde todos los frentes, deberán sobrevivir a la persecución y entregar su carga para salvar la vida de una niña.",
-   "vote_average": 8.1,
-   "genres": [
-    "Acción",
-    "Comedia",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/pmjSjZtFOYDWhAs4B2AbBE8hTQf.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-   "providers": [],
-   "trailer": "B6Z9MM1LhEA",
-   "fondo": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
   }
  ],
  "region": "ES"
