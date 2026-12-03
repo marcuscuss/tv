@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T03:05:52.905Z",
+ "actualizado": "2026-12-03T07:51:37.533Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,7 +7,7 @@
    "title": "Los juegos del hambre: Amanecer en la cosecha",
    "release_date": "2026-11-20",
    "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-   "vote_average": 7.7,
+   "vote_average": 7.6,
    "genres": [
     "Ciencia ficción",
     "Acción",
@@ -56,7 +56,7 @@
    "title": "Hechizo: Bienvenidos a Hexe",
    "release_date": "2026-11-27",
    "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-   "vote_average": 6.4,
+   "vote_average": 6.5,
    "genres": [
     "Animación",
     "Aventura",
@@ -69,23 +69,6 @@
    "providers": [],
    "trailer": "wkr5TpxKOTw",
    "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-  },
-  {
-   "id": 1195803,
-   "title": "Wicker",
-   "release_date": "2026-10-30",
-   "overview": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
-   "vote_average": 7.6,
-   "genres": [
-    "Romance",
-    "Fantasía",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-   "providers": [],
-   "trailer": "jA5zfiikcu8",
-   "fondo": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
   },
   {
    "id": 656908,
@@ -105,6 +88,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
   },
   {
+   "id": 1195803,
+   "title": "Wicker",
+   "release_date": "2026-10-30",
+   "overview": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
+   "vote_average": 7.6,
+   "genres": [
+    "Romance",
+    "Fantasía",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+   "providers": [],
+   "trailer": "jA5zfiikcu8",
+   "fondo": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg"
+  },
+  {
    "id": 1400336,
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
@@ -115,10 +115,10 @@
     "Romance"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
    "providers": [],
    "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
   },
   {
    "id": 1381071,
@@ -132,9 +132,9 @@
     "Acción"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
    "providers": [],
-   "trailer": "Pu0pH5BuCPM",
+   "trailer": "XbWoyfA44qA",
    "fondo": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg"
   },
   {
@@ -171,27 +171,11 @@
    "fondo": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg"
   },
   {
-   "id": 1457866,
-   "title": "Las nuevas desventuras de Cliff Booth",
-   "release_date": "2026-11-27",
-   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.9,
-   "genres": [
-    "Suspense",
-    "Crimen"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-   "providers": [],
-   "trailer": "fJH-wfSXnWg",
-   "fondo": "https://image.tmdb.org/t/p/original/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg"
-  },
-  {
    "id": 1506401,
    "title": "El niño",
    "release_date": "2026-11-13",
    "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.5,
+   "vote_average": 7.7,
    "genres": [
     "Drama"
    ],
@@ -257,58 +241,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/u38hNQbxvIicUdfrHpqa9puBnA9.jpg"
   },
   {
-   "id": 822653,
-   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
-   "release_date": "2026-11-27",
-   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-   "vote_average": 8,
-   "genres": [
-    "Animación",
-    "Drama",
-    "Misterio",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
-   "providers": [],
-   "trailer": "xfniSyRH-CM",
-   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
-  },
-  {
-   "id": 1284046,
-   "title": "Aniquilación",
-   "release_date": "2026-10-30",
-   "overview": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
-   "vote_average": 5.8,
-   "genres": [
-    "Acción",
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-   "providers": [],
-   "trailer": "AMLCbpM1fRQ",
-   "fondo": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg"
-  },
-  {
-   "id": 1548369,
-   "title": "Gungo y Los Juegos Cavernícolas",
-   "release_date": "2026-10-30",
-   "overview": "",
-   "vote_average": 9,
-   "genres": [
-    "Animación",
-    "Comedia",
-    "Aventura"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg"
-  },
-  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -328,6 +260,41 @@
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
   },
   {
+   "id": 1284046,
+   "title": "Aniquilación",
+   "release_date": "2026-10-30",
+   "overview": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
+   "vote_average": 5.8,
+   "genres": [
+    "Acción",
+    "Terror",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+   "providers": [],
+   "trailer": "AMLCbpM1fRQ",
+   "fondo": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg"
+  },
+  {
+   "id": 822653,
+   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+   "release_date": "2026-11-27",
+   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
+   "vote_average": 8,
+   "genres": [
+    "Animación",
+    "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+   "providers": [],
+   "trailer": "xfniSyRH-CM",
+   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
+  },
+  {
    "id": 1433583,
    "title": "Oro sin ley",
    "release_date": "2026-11-27",
@@ -342,290 +309,58 @@
    "providers": [],
    "trailer": "7YpuMymmiJ8",
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
+  },
+  {
+   "id": 1548369,
+   "title": "Gungo y Los Juegos Cavernícolas",
+   "release_date": "2026-10-30",
+   "overview": "",
+   "vote_average": 9,
+   "genres": [
+    "Animación",
+    "Comedia",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg"
+  },
+  {
+   "id": 1477104,
+   "title": "La oveja Shaun: Misión calabaza",
+   "release_date": "2026-10-30",
+   "overview": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+   "vote_average": 7.3,
+   "genres": [
+    "Animación",
+    "Ciencia ficción",
+    "Comedia",
+    "Familia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+   "providers": [],
+   "trailer": "daZMq0AyOMc",
+   "fondo": "https://image.tmdb.org/t/p/original/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg"
   }
  ],
  "upcoming": [
   {
-   "id": 1648662,
-   "title": "La Pietà",
-   "release_date": "2026-12-03",
-   "overview": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo.",
+   "id": 1571737,
+   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
+   "release_date": "2026-12-09",
+   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
    "vote_average": 0,
    "genres": [
     "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
    "providers": [],
-   "trailer": "-0Ck1TgYl2c",
-   "fondo": "https://image.tmdb.org/t/p/original/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg"
-  },
-  {
-   "id": 1078446,
-   "title": "Noche de paz 2",
-   "release_date": "2026-12-04",
-   "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 7.1,
-   "genres": [
-    "Acción",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-   "providers": [],
-   "trailer": "kAExvESKk1c",
-   "fondo": "https://image.tmdb.org/t/p/original/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg"
-  },
-  {
-   "id": 1585239,
-   "title": "Club Kid",
-   "release_date": "2026-12-04",
-   "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 8,
-   "genres": [
-    "Comedia",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
-   "providers": [],
-   "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/64VAgcAtGHBccnBQBur1Z2HRLAC.jpg"
-  },
-  {
-   "id": 1288059,
-   "title": "Quiero tu sexo",
-   "release_date": "2026-12-04",
-   "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-   "vote_average": 5.9,
-   "genres": [
-    "Comedia",
-    "Suspense",
-    "Misterio"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [],
-   "trailer": "q5oWCPS3akw",
-   "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
-  },
-  {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 6.1,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
-  },
-  {
-   "id": 1437696,
-   "title": "Fatherland",
-   "release_date": "2026-12-04",
-   "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7.2,
-   "genres": [
-    "Drama",
-    "Historia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-   "providers": [],
-   "trailer": "52zHLYf25M0",
-   "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
-  },
-  {
-   "id": 1213227,
-   "title": "Tren",
-   "release_date": "2026-12-04",
-   "overview": "",
-   "vote_average": 0,
-   "genres": [
-    "Acción",
-    "Suspense",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/3u6yleXoPaqpzmje3dqnCktzt5C.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg"
-  },
-  {
-   "id": 1489182,
-   "title": "Trinidad",
-   "release_date": "2026-12-04",
-   "overview": "Cuando una joven pistolera recién llegada al Salvaje Oeste es acusada injustamente de un crimen que no ha cometido, ella planea su venganza.",
-   "vote_average": 0,
-   "genres": [
-    "Western",
-    "Acción",
-    "Crimen"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3F71VanuIsgCUSMmwZtiox8WfSU.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/3F71VanuIsgCUSMmwZtiox8WfSU.jpg"
-  },
-  {
-   "id": 1648071,
-   "title": "Desposados",
-   "release_date": "2026-12-04",
-   "overview": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/9B2mu5l7OGUa7UFrY2SELEPqbmw.jpg"
-  },
-  {
-   "id": 1498050,
-   "title": "Burundanga",
-   "release_date": "2026-12-04",
-   "overview": "Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
-   "vote_average": 0,
-   "genres": [
-    "Comedia",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "vx0XJ6eDiL4",
-   "fondo": ""
-  },
-  {
-   "id": 1770715,
-   "title": "Forqué. El oficio de hacer cine",
-   "release_date": "2026-12-04",
-   "overview": "Un recorrido por la trayectoria de José María Forqué a través de su propia voz y de los recuerdos de actores y cineastas que trabajaron con él. El documental revisita sus películas, su aportación a la comedia y la televisión y el oficio de un director cuya figura quedó a menudo eclipsada por otros nombres del cine español.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/xaJ67tGcPNzjrHugxWc11cqz7Rf.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
-   "id": 1449004,
-   "title": "Pau D'Arco",
-   "release_date": "2026-12-05",
-   "overview": "Tras sobrevivir a una masacre en la que la policía mató a diez personas sin tierra en una finca de la región amazónica de Pará, Fernando —testigo clave del crimen— y su abogado, Vargas, luchan por la justicia y por el derecho a la tierra.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3XlBUAntxrZNEnM0FzuwoAVrmnv.jpg",
-   "providers": [],
-   "trailer": "gAhm7g3SWls",
-   "fondo": "https://image.tmdb.org/t/p/original/3XlBUAntxrZNEnM0FzuwoAVrmnv.jpg"
-  },
-  {
-   "id": 1635584,
-   "title": "La fjella leve",
-   "release_date": "2026-12-06",
-   "overview": "Los pastores de renos sami logran una victoria en el Tribunal Supremo frente al mayor parque eólico de Europa; sin embargo, ante la negativa del Estado a actuar, su lucha pone de manifiesto una crisis más profunda de justicia y confianza.",
-   "vote_average": 8,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/iBVQanqlWl0ccBoFyZpkJ82Qcdj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jQsGx0v85O3QgS6fzjjKbSQftR7.jpg",
-   "providers": [],
-   "trailer": "T0t4prVkwx0",
-   "fondo": "https://image.tmdb.org/t/p/original/jQsGx0v85O3QgS6fzjjKbSQftR7.jpg"
-  },
-  {
-   "id": 1566555,
-   "title": "Shrinking Space",
-   "release_date": "2026-12-07",
-   "overview": "La cooperante española Juana Ruiz estuvo encarcelada por Israel casi un año entre 2021 y 2022 acusada de terrorismo, sin ninguna prueba evidente. Su historia causó un gran impacto en España, donde se recaudaron fondos y se convocaron decenas de manifestaciones para conseguir su liberación. ¿Qué significó? ¿Cómo consiguió ser liberada? Su caso no fue el único. En los últimos años Israel ha ilegalizado y perseguido a los principales movimientos sociales y de cooperación palestinos, acusados, sin pruebas, de terroristas. “Espacio menguante” combina el análisis crítico con un retrato íntimo de activistas palestinas y personas trabajadoras del sector humanitario que han sido blanco de estas acciones, arrestadas y encarceladas.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/qJ2WkYFTojnQolDxFyQxpd9QguM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/6iMhyFsGjB8tNQZWtUmE5NdHzvZ.jpg"
-  },
-  {
-   "id": 1811124,
-   "title": "Grabaciones de una mujer anónima",
-   "release_date": "2026-12-07",
-   "overview": "",
-   "vote_average": 0,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/aYrlS1Y5fO1Z8eCeejkrlVaDlgq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/AmZtjnJ00XsrZuEM4UbYBLXsPeJ.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/AmZtjnJ00XsrZuEM4UbYBLXsPeJ.jpg"
-  },
-  {
-   "id": 1708667,
-   "title": "A LA CAZA (On the Hunt)",
-   "release_date": "2026-12-08",
-   "overview": "En un día de verano, Daniel y su novio Sergio disfrutan en la piscina hasta que un grupo de chicos los acosa, desencadenando una situación tan violenta como inesperada.",
-   "vote_average": 0,
-   "genres": [
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/heeuqTGxNxiNRMHgmLO03Lg1Qr4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg",
-   "providers": [],
-   "trailer": "oDRVDTgbFOw",
-   "fondo": "https://image.tmdb.org/t/p/original/nd0qHcr8hDUVqmT5LnnQUxnUS3i.jpg"
-  },
-  {
-   "id": 1494906,
-   "title": "El negre té nom",
-   "release_date": "2026-12-08",
-   "overview": "'El negre té nom' revela la verdadera identidad de la casa que durante décadas va a ser expuesta en una pieza de museo: el Negre de Banyoles. Ell va ser el protagonista de una política internacional que gairebé va fer trontollar los Juegos Olímpicos del 92. La película sirve como un vistazo a nuestra memoria reciente.",
-   "vote_average": 0,
-   "genres": [
-    "Documental",
-    "Historia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/uzYWztunve13gEVzEjqyrrRkLUB.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/8aGOnjRJ7lhOFOQuyTR15E0XWOk.jpg",
-   "providers": [],
-   "trailer": "Q72lp5F678k",
-   "fondo": "https://image.tmdb.org/t/p/original/8aGOnjRJ7lhOFOQuyTR15E0XWOk.jpg"
-  },
-  {
-   "id": 1254209,
-   "title": "기계의 나라에서",
-   "release_date": "2026-12-08",
-   "overview": "Cada año, muchos trabajadores asiáticos llegan a Corea del Sur con sueños de prosperidad, solo para enfrentarse a la explotación en lo que se conoce como la «Ciudad de las Máquinas». Este documental sigue a tres trabajadores nepalíes mientras soportan duras realidades y, al mismo tiempo, recuperan su dignidad a través de la poesía.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/7g0ZqZXj0EDATmoQGqgFMiElTtZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg",
-   "providers": [],
-   "trailer": "_Xt-g31YIUw",
-   "fondo": "https://image.tmdb.org/t/p/original/7AMqlOKzLG19ykhLWcDhv3wj7ZR.jpg"
+   "trailer": "pDL3yL0czZ4",
+   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
   },
   {
    "id": 1443460,
@@ -643,19 +378,295 @@
    "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
   },
   {
-   "id": 1571737,
-   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
+   "id": 1781301,
+   "title": "Women of Sin",
    "release_date": "2026-12-09",
-   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
+   "overview": "En Marruecos, el artículo 490 sigue penalizando las relaciones sexuales fuera del matrimonio, convirtiendo a miles de mujeres en delincuentes. Karima Nadir ha dedicado su vida a luchar contra esta injusticia, en defensa de la dignidad, la protección y el reconocimiento. Estigmatizada como «inmoral» por ser madre soltera, lucha por su hijo mientras cuida de su propia madre. Como activista, apoya a mujeres perseguidas por «indecencia pública», así como a víctimas de violación que temen ser castigadas ellas mismas.",
    "vote_average": 0,
    "genres": [
     "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/aCpFfHFR3HDmrvQ8fLfwm7Z1PwX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/moShTX9ypeencEEAAe8kDypCkCR.jpg",
    "providers": [],
-   "trailer": "pDL3yL0czZ4",
-   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/moShTX9ypeencEEAAe8kDypCkCR.jpg"
+  },
+  {
+   "id": 1457470,
+   "title": "Rosine",
+   "release_date": "2026-12-09",
+   "overview": "Cuenta la historia real de Rosine Makosso, una mujer congoleña en exilio político que murió mientras esperaba una respuesta a su petición de asilo en Europa.",
+   "vote_average": 0,
+   "genres": [
+    "Documental",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/i39Gvf6cWc2iT8ZBqrb110rz5u4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg"
+  },
+  {
+   "id": 1848163,
+   "title": "Where Is Home?",
+   "release_date": "2026-12-09",
+   "overview": "La película sigue la vida de un niño pequeño que nació y creció en una prisión de Yakarta junto a su madre encarcelada, y retrata el momento en que debe salir al mundo exterior por primera vez. Mientras el niño intenta adaptarse a la vida en un orfanato, su madre lucha por sobrevivir fuera de la cárcel en un entorno marcado por la adicción, la ausencia y la inestabilidad, lo que dificulta que pueda convertirse en la figura materna que su hijo necesita.",
+   "vote_average": 0,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/tnskh8LoU4TtqO0XhnkutHPAi3o.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1bxkYq9C1rUGa3jxa4U5iqiMKuZ.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/1bxkYq9C1rUGa3jxa4U5iqiMKuZ.jpg"
+  },
+  {
+   "id": 1377237,
+   "title": "Entrega al límite",
+   "release_date": "2026-12-11",
+   "overview": "Un exsoldado se ve envuelto en una brutal carrera contrarreloj cuando una entrega médica crucial los convierte, a él y a su inesperada compañera, en el objetivo de un cártel despiadado. A medida que la misión se transforma en una cacería mortal, cada desvío, retraso y bala los acerca más al fracaso. Acosados ​​por la traición desde todos los frentes, deberán sobrevivir a la persecución y entregar su carga para salvar la vida de una niña.",
+   "vote_average": 8.1,
+   "genres": [
+    "Acción",
+    "Comedia",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/pmjSjZtFOYDWhAs4B2AbBE8hTQf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+   "providers": [],
+   "trailer": "B6Z9MM1LhEA",
+   "fondo": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
+  },
+  {
+   "id": 539745,
+   "title": "Rebelión en la Granja",
+   "release_date": "2026-12-11",
+   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
+   "vote_average": 6.2,
+   "genres": [
+    "Animación",
+    "Comedia",
+    "Drama",
+    "Familia",
+    "Ciencia ficción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aAGTQgOJbXG4L3qIlWQl1KFu90t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+   "providers": [],
+   "trailer": "X1b6_699HqY",
+   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
+  },
+  {
+   "id": 1306291,
+   "title": "El profesor y el amor",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 6.2,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aNrEs6UErVCo6vLYQ2mBwetjiTx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1WVVqnO9Zz7S4T87Ly5at3WHiC.jpg",
+   "providers": [],
+   "trailer": "_KjwZViG1-8",
+   "fondo": "https://image.tmdb.org/t/p/original/1WVVqnO9Zz7S4T87Ly5at3WHiC.jpg"
+  },
+  {
+   "id": 1276521,
+   "title": "Charlie el superperro",
+   "release_date": "2026-12-11",
+   "overview": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
+   "vote_average": 6.2,
+   "genres": [
+    "Animación",
+    "Acción",
+    "Aventura",
+    "Comedia",
+    "Familia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/2skPNvhiF3B0pUigNm1L5KLWvrk.jpg",
+   "providers": [],
+   "trailer": "gMS90uSa-kc",
+   "fondo": "https://image.tmdb.org/t/p/original/2skPNvhiF3B0pUigNm1L5KLWvrk.jpg"
+  },
+  {
+   "id": 1454680,
+   "title": "Victor comme tout le monde",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 6.1,
+   "genres": [
+    "Drama",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/vmgg3BZ7xSTawLcm2ATg7telLpF.jpg",
+   "providers": [],
+   "trailer": "XQxxIeqOI10",
+   "fondo": "https://image.tmdb.org/t/p/original/vmgg3BZ7xSTawLcm2ATg7telLpF.jpg"
+  },
+  {
+   "id": 1126097,
+   "title": "Charlie y Harper",
+   "release_date": "2026-12-11",
+   "overview": "La historia de Harper y Charlie, una joven y un joven que se conocen, dejan sus respectivos hogares e intentan construir una vida juntos en una nueva ciudad. Mientras Harper —decidida y ambiciosa— se esfuerza por forjarse una carrera como chef, y Charlie —brillante pero estancado— lucha por encarrilar su vida, su relación se enfrenta a desafíos cada vez mayores.",
+   "vote_average": 6.1,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9Nf8Pluoi1JrT6S0qDsDMndFnlz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg",
+   "providers": [],
+   "trailer": "Syp1bGpWTSs",
+   "fondo": "https://image.tmdb.org/t/p/original/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg"
+  },
+  {
+   "id": 1259983,
+   "title": "Gurú",
+   "release_date": "2026-12-11",
+   "overview": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta.",
+   "vote_average": 6,
+   "genres": [
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jyApsgqoJrvV9O3xpNyCYjl9qc6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+   "providers": [],
+   "trailer": "VMKkM0w_RHQ",
+   "fondo": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg"
+  },
+  {
+   "id": 1437703,
+   "title": "Moscas",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 7.6,
+   "genres": [
+    "Drama",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hs9huYKLyKdcI8LJw9DZ8eiW850.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+   "providers": [],
+   "trailer": "wtuCOy5ZW6A",
+   "fondo": "https://image.tmdb.org/t/p/original/ipnlu4R8O4XZjozLl5Ew3LXxw6j.jpg"
+  },
+  {
+   "id": 1560309,
+   "title": "すべて真夜中の恋人たち",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 6,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hu59kewfoT7Brzimj8KOliuh5Ih.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg"
+  },
+  {
+   "id": 1498915,
+   "title": "El día que ella volvió",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 5.9,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+   "providers": [],
+   "trailer": "UCIGw73qgOo",
+   "fondo": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg"
+  },
+  {
+   "id": 1386309,
+   "title": "Censurada",
+   "release_date": "2026-12-11",
+   "overview": "Salomé, una joven disléxica pero con talento para la música, inicia una relación sentimental y artística con una mujer, Miranda, en la Navarra de 1969.",
+   "vote_average": 0,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Música"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/y1oheyWpXb7cwJY8ZyXTwN8N0ZN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/96ti3zpnMSfXVRIWjlDLuALHkir.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/96ti3zpnMSfXVRIWjlDLuALHkir.jpg"
+  },
+  {
+   "id": 1025391,
+   "title": "Lejos de los árboles",
+   "release_date": "2026-12-11",
+   "overview": "Adela, artista sonora mexicana, nieta de exiliados catalanes, viaja de la selva a los Andes peruanos junto a Lucho, su guía y traductor para continuar el legado de su abuelo: crear un mapa sonoro de lenguas en peligro de desaparición. Cuando el miedo a la muerte irrumpe, la realidad se fractura y el viaje se convierte en un paisaje íntimo que la confronta con la memoria, el dolor y la identidad.",
+   "vote_average": 0,
+   "genres": [
+    "Aventura",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9OaLq4Rki3yw9w0Amels1XIfdM6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg"
+  },
+  {
+   "id": 1605999,
+   "title": "Dos + Dos",
+   "release_date": "2026-12-11",
+   "overview": "Durante una cena de amigos, Adrián y Julieta, un matrimonio en crisis, reciben una confesión de sus mejores amigos, Tomás y Silvia, sobre el secreto de su renovada felicidad: son swingers. Buscando reavivar su chispa, Adrián y Julieta deciden hacer lo mismo.",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/1r0lF0dO9BawFipAs9zIhOtlKyP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg"
+  },
+  {
+   "id": 1304939,
+   "title": "Jasmine & Jambo",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 0,
+   "genres": [
+    "Comedia",
+    "Familia",
+    "Música"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/5LOqEbeU8KTmnKRg2inSatIqYr6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/7zbpTABDEqjJmfupWe9f0JjIK26.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/7zbpTABDEqjJmfupWe9f0JjIK26.jpg"
+  },
+  {
+   "id": 1430010,
+   "title": "Salen las lobas",
+   "release_date": "2026-12-11",
+   "overview": "Luna es una adolescente rebelde y enérgica que se ve injustamente encerrada en un centro penitenciario juvenil. Allí, encuentra en «Las Lobas» un grupo de amigas con quienes comparte una pasión por la música trap. Juntas, tienen un objetivo claro: escapar del centro para participar en un concurso de trap en Barcelona.",
+   "vote_average": 0,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/5IFDmqIFPWefoqEtb9ETbXIRb9l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/dtnOzrajpAzudGRahzEaFHRL2tF.jpg",
+   "providers": [],
+   "trailer": "xCuPLHKrWTk",
+   "fondo": "https://image.tmdb.org/t/p/original/dtnOzrajpAzudGRahzEaFHRL2tF.jpg"
   }
  ],
  "region": "ES"
