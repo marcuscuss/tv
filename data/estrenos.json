@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T08:03:46.681Z",
+ "actualizado": "2026-12-04T21:00:10.839Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -14,10 +14,10 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "providers": [],
    "trailer": "71wxo7pAKVE",
-   "fondo": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
   },
   {
    "id": 1765072,
@@ -142,7 +142,7 @@
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
    "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 6.5,
+   "vote_average": 6.6,
    "genres": [
     "Acción",
     "Comedia"
@@ -309,6 +309,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg"
   },
   {
+   "id": 1437696,
+   "title": "Fatherland",
+   "release_date": "2026-12-04",
+   "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+   "vote_average": 7.1,
+   "genres": [
+    "Drama",
+    "Historia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+   "providers": [],
+   "trailer": "52zHLYf25M0",
+   "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+  },
+  {
    "id": 822653,
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
@@ -325,22 +341,6 @@
    "providers": [],
    "trailer": "xfniSyRH-CM",
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
-  },
-  {
-   "id": 1437696,
-   "title": "Fatherland",
-   "release_date": "2026-12-04",
-   "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7.2,
-   "genres": [
-    "Drama",
-    "Historia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-   "providers": [],
-   "trailer": "52zHLYf25M0",
-   "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   }
  ],
  "upcoming": [
@@ -360,21 +360,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
   },
   {
-   "id": 1443460,
-   "title": "My Name Is Hope",
-   "release_date": "2026-12-09",
-   "overview": "Un cortometraje que captura la eterna lucha entre opresores y oprimidos en una era en la que el olvido se convierte en el arma más mortífera contra la libertad.",
-   "vote_average": 7,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/9sQSTLuxpp7hLrIIUenbVZcu77h.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
-  },
-  {
    "id": 1457470,
    "title": "Rosine",
    "release_date": "2026-12-09",
@@ -389,6 +374,21 @@
    "providers": [],
    "trailer": "",
    "fondo": "https://image.tmdb.org/t/p/original/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg"
+  },
+  {
+   "id": 1443460,
+   "title": "My Name Is Hope",
+   "release_date": "2026-12-09",
+   "overview": "Un cortometraje que captura la eterna lucha entre opresores y oprimidos en una era en la que el olvido se convierte en el arma más mortífera contra la libertad.",
+   "vote_average": 7,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9sQSTLuxpp7hLrIIUenbVZcu77h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
   },
   {
    "id": 1781301,
@@ -421,42 +421,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/1bxkYq9C1rUGa3jxa4U5iqiMKuZ.jpg"
   },
   {
-   "id": 1377237,
-   "title": "Entrega al límite",
-   "release_date": "2026-12-11",
-   "overview": "Un exsoldado se ve envuelto en una brutal carrera contrarreloj cuando una entrega médica crucial los convierte, a él y a su inesperada compañera, en el objetivo de un cártel despiadado. A medida que la misión se transforma en una cacería mortal, cada desvío, retraso y bala los acerca más al fracaso. Acosados ​​por la traición desde todos los frentes, deberán sobrevivir a la persecución y entregar su carga para salvar la vida de una niña.",
-   "vote_average": 8.1,
-   "genres": [
-    "Acción",
-    "Comedia",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/pmjSjZtFOYDWhAs4B2AbBE8hTQf.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-   "providers": [],
-   "trailer": "B6Z9MM1LhEA",
-   "fondo": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
-  },
-  {
-   "id": 539745,
-   "title": "Rebelión en la Granja",
-   "release_date": "2026-12-11",
-   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
-   "vote_average": 6.2,
-   "genres": [
-    "Animación",
-    "Comedia",
-    "Drama",
-    "Familia",
-    "Ciencia ficción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/aAGTQgOJbXG4L3qIlWQl1KFu90t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
-   "providers": [],
-   "trailer": "X1b6_699HqY",
-   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
-  },
-  {
    "id": 1276521,
    "title": "Charlie el superperro",
    "release_date": "2026-12-11",
@@ -480,7 +444,7 @@
    "title": "El profesor y el amor",
    "release_date": "2026-12-11",
    "overview": "",
-   "vote_average": 6.2,
+   "vote_average": 6.1,
    "genres": [
     "Comedia"
    ],
@@ -523,20 +487,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg"
   },
   {
-   "id": 1560309,
-   "title": "すべて真夜中の恋人たち",
+   "id": 1498915,
+   "title": "El día que ella volvió",
    "release_date": "2026-12-11",
    "overview": "",
-   "vote_average": 6,
+   "vote_average": 5.9,
    "genres": [
-    "Drama",
-    "Romance"
+    "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/hu59kewfoT7Brzimj8KOliuh5Ih.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
    "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg"
+   "trailer": "UCIGw73qgOo",
+   "fondo": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg"
   },
   {
    "id": 1126097,
@@ -555,21 +518,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg"
   },
   {
-   "id": 1498915,
-   "title": "El día que ella volvió",
-   "release_date": "2026-12-11",
-   "overview": "",
-   "vote_average": 5.9,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/pzAR32SOHwYT9OebuPh7jiSWapf.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
-   "providers": [],
-   "trailer": "UCIGw73qgOo",
-   "fondo": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg"
-  },
-  {
    "id": 1437703,
    "title": "Moscas",
    "release_date": "2026-12-11",
@@ -584,6 +532,52 @@
    "providers": [],
    "trailer": "wtuCOy5ZW6A",
    "fondo": "https://image.tmdb.org/t/p/original/ipnlu4R8O4XZjozLl5Ew3LXxw6j.jpg"
+  },
+  {
+   "id": 1560309,
+   "title": "すべて真夜中の恋人たち",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 6,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hu59kewfoT7Brzimj8KOliuh5Ih.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/yGj2WiJSrPRvmnZ5GqVEaWmqJ4p.jpg"
+  },
+  {
+   "id": 1448857,
+   "title": "Hansel y Gretel: Misión \"La Bella Durmiente\"",
+   "release_date": "2026-12-11",
+   "overview": "",
+   "vote_average": 4,
+   "genres": [
+    "Animación"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/xlve23Xezg4WQ1LgKZCKVK9tjMw.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/xlve23Xezg4WQ1LgKZCKVK9tjMw.jpg"
+  },
+  {
+   "id": 1605999,
+   "title": "Dos + Dos",
+   "release_date": "2026-12-11",
+   "overview": "Durante una cena de amigos, Adrián y Julieta, un matrimonio en crisis, reciben una confesión de sus mejores amigos, Tomás y Silvia, sobre el secreto de su renovada felicidad: son swingers. Buscando reavivar su chispa, Adrián y Julieta deciden hacer lo mismo.",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/5UXx14uJl8nh7k67fCWJ17mrInU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg"
   },
   {
    "id": 1386309,
@@ -619,21 +613,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg"
   },
   {
-   "id": 1605999,
-   "title": "Dos + Dos",
-   "release_date": "2026-12-11",
-   "overview": "Durante una cena de amigos, Adrián y Julieta, un matrimonio en crisis, reciben una confesión de sus mejores amigos, Tomás y Silvia, sobre el secreto de su renovada felicidad: son swingers. Buscando reavivar su chispa, Adrián y Julieta deciden hacer lo mismo.",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/5UXx14uJl8nh7k67fCWJ17mrInU.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/gTWzLDbmsQhdxCdfrOeYiwQaep5.jpg"
-  },
-  {
    "id": 1304939,
    "title": "Jasmine & Jambo",
    "release_date": "2026-12-11",
@@ -664,6 +643,23 @@
    "providers": [],
    "trailer": "xCuPLHKrWTk",
    "fondo": "https://image.tmdb.org/t/p/original/dtnOzrajpAzudGRahzEaFHRL2tF.jpg"
+  },
+  {
+   "id": 1003596,
+   "title": "Vengadores: Doomsday",
+   "release_date": "2026-12-18",
+   "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+   "vote_average": 0,
+   "genres": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "providers": [],
+   "trailer": "Za9hdie_SPg",
+   "fondo": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
   }
  ],
  "region": "ES"
