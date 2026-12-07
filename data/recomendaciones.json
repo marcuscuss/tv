@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:44:04.111Z",
+ "actualizado": "2026-12-07T08:37:30.968Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -246,7 +246,7 @@
      "year": "2017",
      "release_date": "2017-04-23",
      "overview": "Una pequeña banda de monjes católicos mantiene una rutina solemne en una remota costa irlandesa. Entonces llega un extraño. Viene vestido con las ropas blancas de la orden cisterciense, con papeles y exigiendo lo impensable. Los irlandeses no tienen cabida para discutir. \"Roma ha hablado\", dice el cisterciense. \"No hay debate\". Viajando por un campo irlandés del siglo XIII lleno de clanes en guerra y conquistadores normandos, los monjes llevan la reliquia más sagrada de su tierra a Roma. La peregrinación ofrece al joven miembro del grupo una lección profunda, de fervor religioso y salvajismo de hombres que se ven a sí mismos como soldados con una causa, que centran su ambición en un objeto único y poderoso.",
-     "vote_average": 6,
+     "vote_average": 6.1,
      "genres": [
       "Acción",
       "Aventura",
@@ -413,7 +413,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/jPPy7tCfglppQo6J9nGwU6UmJ8X.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
      "providers": [
       "Disney Plus"
      ],
@@ -687,20 +687,22 @@
      "trailer": "Ouc9W0GRlQw"
     },
     {
-     "id": 542422,
-     "title": "Rosie",
-     "year": "2019",
-     "release_date": "2019-03-08",
-     "overview": "Cuando su casero vende la casa en la que vivían hasta ese entonces, Rosie, John Paul y su familia se quedan sin hogar. Con sus pertenencias metidas en su coche, tratan de sobrevivir como buenamente pueden a base de trabajos rutinarios. Incapaces de reconocer cuál es su situación, rechazan la ayuda que les ofrece la madre de Rosie, por lo que se ven obligados a ir de hotel en hotel buscando alguno que acepte la única tarjeta de crédito que les permite pasar la noche a cubierto.",
-     "vote_average": 6.3,
+     "id": 69557,
+     "title": "Siempre estoy sola",
+     "year": "1964",
+     "release_date": "1964-07-16",
+     "overview": "Jo es una mujer que se ha casado varias veces. Parece que con Jake, su último marido, ha encontrado por fin la estabilidad que necesitaba; pero cuando descubre que Jake le es infiel y, además, está embarazada, todo se vendrá abajo.",
+     "vote_average": 6.6,
      "genres": [
       "Drama"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/xOGOYLANn5svSrbRgvkikNRdqK5.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hjzpgnuLcUcpnAJrmKPq3hcJ1qP.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hjzpgnuLcUcpnAJrmKPq3hcJ1qP.jpg",
-     "providers": [],
-     "trailer": "sqEc-cRsFxM"
+     "poster": "https://image.tmdb.org/t/p/w342/5julfooBr6TgRVwNvnzYsXiGtmS.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/jxyLXwFaccE8XzhF62HauyXJi14.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/hi6vEbiPtKYDtWuz9l4mS37B19m.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": "JCD2382CTN4"
     },
     {
      "id": 793285,
@@ -738,20 +740,20 @@
      "trailer": "B1xClEljavQ"
     },
     {
-     "id": 467433,
-     "title": "Una cuestión de fe",
-     "year": "2017",
-     "release_date": "2017-09-29",
-     "overview": "Cuando la tragedia golpea a tres familias, su destino les obliga a descubrir el amor, la gracia y la compasión de Dios, pues los desafíos del destino pueden hacer que renazcan sus creencias.",
-     "vote_average": 7.5,
+     "id": 542422,
+     "title": "Rosie",
+     "year": "2019",
+     "release_date": "2019-03-08",
+     "overview": "Cuando su casero vende la casa en la que vivían hasta ese entonces, Rosie, John Paul y su familia se quedan sin hogar. Con sus pertenencias metidas en su coche, tratan de sobrevivir como buenamente pueden a base de trabajos rutinarios. Incapaces de reconocer cuál es su situación, rechazan la ayuda que les ofrece la madre de Rosie, por lo que se ven obligados a ir de hotel en hotel buscando alguno que acepte la única tarjeta de crédito que les permite pasar la noche a cubierto.",
+     "vote_average": 6.3,
      "genres": [
       "Drama"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/iWAANrMSUsPyEcy9MHcRCyikN4Q.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/slo4uAwTb08rAq99pgLbV30oZzo.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/slo4uAwTb08rAq99pgLbV30oZzo.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/xOGOYLANn5svSrbRgvkikNRdqK5.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/hjzpgnuLcUcpnAJrmKPq3hcJ1qP.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/hjzpgnuLcUcpnAJrmKPq3hcJ1qP.jpg",
      "providers": [],
-     "trailer": "QzNuMWxPo80"
+     "trailer": "sqEc-cRsFxM"
     },
     {
      "id": 1585,
@@ -794,24 +796,6 @@
      "trailer": "UdBBjFQYzwA"
     },
     {
-     "id": 69557,
-     "title": "Siempre estoy sola",
-     "year": "1964",
-     "release_date": "1964-07-16",
-     "overview": "Jo es una mujer que se ha casado varias veces. Parece que con Jake, su último marido, ha encontrado por fin la estabilidad que necesitaba; pero cuando descubre que Jake le es infiel y, además, está embarazada, todo se vendrá abajo.",
-     "vote_average": 6.6,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5julfooBr6TgRVwNvnzYsXiGtmS.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/jxyLXwFaccE8XzhF62HauyXJi14.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hi6vEbiPtKYDtWuz9l4mS37B19m.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "JCD2382CTN4"
-    },
-    {
      "id": 1243381,
      "title": "María",
      "year": "2024",
@@ -833,23 +817,39 @@
      "trailer": "CvP0RWCsr18"
     },
     {
-     "id": 29989,
-     "title": "Skin",
-     "year": "2009",
-     "release_date": "2009-07-24",
-     "overview": "Basado en la historia real de una niña negra que nació de dos padres afrikaners blancos en Sudáfrica durante la era del apartheid.",
-     "vote_average": 6.3,
+     "id": 29697,
+     "title": "Confianza en la cosecha",
+     "year": "2006",
+     "release_date": "2006-10-27",
+     "overview": "Cuando parecía que no había esperanza... su confianza les sacó adelante. Angus Buchan es un granjero que se muda con su familia a Sudáfrica, pero allí sufre una serie de insalvables pérdidas. Gracias a inesperadas amistades descubrirá su objetivo en la vida y éste sostendrá su inquebrantable creencia en el poder de la fe. Basada en una historia real, esta es la historia del proceso vital de un hombre que cultivó su fe.",
+     "vote_average": 7.5,
      "genres": [
       "Drama"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/lRKQ0CXJF1cIO1kc2XqdWptbaAX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/8ntTGtJCT9SbfZ2TjRDZTICr0Yv.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/8ntTGtJCT9SbfZ2TjRDZTICr0Yv.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/aDbCnYtGf850s9EfU3LOh1gejm4.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/AmFI0bO30mOxdqmPrD0swnSxldI.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/AmFI0bO30mOxdqmPrD0swnSxldI.jpg",
+     "providers": [],
+     "trailer": "JxTFqsy5Pxs"
+    },
+    {
+     "id": 32636,
+     "title": "Vania en la calle 42",
+     "year": "1994",
+     "release_date": "1994-10-19",
+     "overview": "El grupo de teatro de André Gregory se dispone a interpretar El Tio Vania, la famosa obra de Anton Chejov, en una adaptación del dramaturgo David Mamet. El teatro está abandonado y la compañía ha prescindido de la ambientación y del vestuario. Mientras, Louis Malle registra todo con la cámara. Es un planteamiento sencillo que introduce en la magia del teatro, donde los atores pasan de un momento a otro de ser personas a ser personajes, y donde cada línea de diálogo se vive con una intensidad imposible de encontrar en cualquier otro sitio.",
+     "vote_average": 6.7,
+     "genres": [
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2mV0u67LAsFG2F80HCkrD6o6Sru.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/llXsPTScDIdQjgsescQyKaIZA6l.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/wNWP5jnbaHmpBIYIiuZvXRe8VZW.jpg",
      "providers": [
       "Filmin",
-      "fuboTV"
+      "Acontra Plus"
      ],
-     "trailer": "wbj691Z1Z1E"
+     "trailer": "hJxvpLrp4yA"
     },
     {
      "id": 507990,
@@ -1192,6 +1192,46 @@
      "trailer": "TJGd5CUfar8"
     },
     {
+     "id": 20482,
+     "title": "La ciudad desnuda",
+     "year": "1948",
+     "release_date": "1948-03-04",
+     "overview": "Dos detectives de la ciudad de Nueva York investigan la muerte de una atractiva joven.\r El aparente suicidio resulta ser un asesinato.",
+     "vote_average": 7.2,
+     "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/s0VcXwpnW0oTpvk893HfyGBuT12.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/yjEoHzWo4O8tTa7lrVNv2okVkLz.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/yjEoHzWo4O8tTa7lrVNv2okVkLz.jpg",
+     "providers": [
+      "Filmin",
+      "Artiflix"
+     ],
+     "trailer": "-RN_BvyNpS8"
+    },
+    {
+     "id": 242582,
+     "title": "Nightcrawler",
+     "year": "2014",
+     "release_date": "2014-10-23",
+     "overview": "Tras ser testigo de un accidente, Lou Bloom (Jake Gyllenhaal), un apasionado joven que no consigue encontrar empleo, descubre como forma de ganar dinero el mundo del periodismo criminalista en la peligrosa ciudad de Los Ángeles. Su trabajo es llegar al escenario de crímenes o accidentes y fotografiar lo sucedido para venderlos al mejor postor.",
+     "vote_average": 7.7,
+     "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
+     "providers": [],
+     "trailer": "OGP02DvsqXc"
+    },
+    {
      "id": 25690,
      "title": "The Blackout (Oculto en la memoria)",
      "year": "1997",
@@ -1214,22 +1254,25 @@
      "trailer": "S2PqjYSirus"
     },
     {
-     "id": 242582,
-     "title": "Nightcrawler",
-     "year": "2014",
-     "release_date": "2014-10-23",
-     "overview": "Tras ser testigo de un accidente, Lou Bloom (Jake Gyllenhaal), un apasionado joven que no consigue encontrar empleo, descubre como forma de ganar dinero el mundo del periodismo criminalista en la peligrosa ciudad de Los Ángeles. Su trabajo es llegar al escenario de crímenes o accidentes y fotografiar lo sucedido para venderlos al mejor postor.",
-     "vote_average": 7.7,
+     "id": 66113,
+     "title": "Una chica perfecta",
+     "year": "2009",
+     "release_date": "2009-03-14",
+     "overview": "La historía del macabro asesinato de una niña Australiana de 15 años que desapareció de un día para otro, y más tarde se descubrió que había sido la niñeria quién la mato.",
+     "vote_average": 6,
      "genres": [
-      "Crimen",
       "Drama",
-      "Suspense"
+      "Suspense",
+      "Crimen"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
-     "providers": [],
-     "trailer": "OGP02DvsqXc"
+     "poster": "https://image.tmdb.org/t/p/w342/esMWBFRQKazSK6tyA7J82wqCbTw.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
+     "providers": [
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel"
+     ],
+     "trailer": "moqWW9plOtQ"
     },
     {
      "id": 793,
@@ -1271,27 +1314,6 @@
       "Disney Plus"
      ],
      "trailer": "eU8ox73SWKY"
-    },
-    {
-     "id": 66113,
-     "title": "Una chica perfecta",
-     "year": "2009",
-     "release_date": "2009-03-14",
-     "overview": "La historía del macabro asesinato de una niña Australiana de 15 años que desapareció de un día para otro, y más tarde se descubrió que había sido la niñeria quién la mato.",
-     "vote_average": 6,
-     "genres": [
-      "Drama",
-      "Suspense",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/esMWBFRQKazSK6tyA7J82wqCbTw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
-     "providers": [
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel"
-     ],
-     "trailer": "moqWW9plOtQ"
     },
     {
      "id": 8066,
@@ -1414,30 +1436,6 @@
       "Filmin"
      ],
      "trailer": "UuQN3rTi27I"
-    },
-    {
-     "id": 398181,
-     "title": "En realidad, nunca estuviste aquí",
-     "year": "2017",
-     "release_date": "2017-11-08",
-     "overview": "Joe, ex marine y antiguo veterano de guerra, es un tipo solitario que dedica su tiempo a intentar salvar a mujeres que son explotadas sexualmente. No se permite ni amigos ni amantes y se gana la vida rescatando jóvenes de las garras de los tratantes de blancas. Un día recibe la llamada de un político porque su hija ha sido secuestrada.",
-     "vote_average": 6.5,
-     "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/505AFHvK3BoHC2zwWXBWkevRTYF.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "fQyDaGWQ43w"
     }
    ]
   },
@@ -1492,26 +1490,6 @@
      "trailer": "VLubyNpveEs"
     },
     {
-     "id": 22334,
-     "title": "Sombras acusadoras",
-     "year": "1958",
-     "release_date": "1958-01-16",
-     "overview": "Película de suspense en la cual una mujer, heredera de una gran fortuna, deberá convencer a todos de que quien se ha presentado como su hermano, al que se creía muerto, es, en realidad un impostor que ha usurpado la identidad del hermano desaparecido.",
-     "vote_average": 7.1,
-     "genres": [
-      "Suspense",
-      "Misterio",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/scfM1yC2XEJu7DJjIDIBXL1WQu.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": ""
-    },
-    {
      "id": 1128547,
      "title": "Islands",
      "year": "2025",
@@ -1550,6 +1528,46 @@
      "trailer": "Ri1TDRq-588"
     },
     {
+     "id": 22334,
+     "title": "Sombras acusadoras",
+     "year": "1958",
+     "release_date": "1958-01-16",
+     "overview": "Película de suspense en la cual una mujer, heredera de una gran fortuna, deberá convencer a todos de que quien se ha presentado como su hermano, al que se creía muerto, es, en realidad un impostor que ha usurpado la identidad del hermano desaparecido.",
+     "vote_average": 7.1,
+     "genres": [
+      "Suspense",
+      "Misterio",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/scfM1yC2XEJu7DJjIDIBXL1WQu.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": ""
+    },
+    {
+     "id": 14755,
+     "title": "Llamada para un muerto",
+     "year": "1967",
+     "release_date": "1967-01-26",
+     "overview": "Un agente secreto inglés debe averiguar todo lo concerniente al aparente suicidio de un compañero. Las investigaciones apuntan a que la viuda es la principal sospechosa de la extraña muerte de su marido...",
+     "vote_average": 6.3,
+     "genres": [
+      "Suspense",
+      "Misterio",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tuYsYoZ9b6tkmwgBtQlrW3tO5K.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/y7FMwxLAouENpX05f2YSgZozrlR.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/84G0PJjXc3uGu8UyVsaAGvyRCr8.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "4eCUkup14NM"
+    },
+    {
      "id": 32080,
      "title": "Los Implacables, Patrulla Especial",
      "year": "1973",
@@ -1566,48 +1584,6 @@
      "fondo": "https://image.tmdb.org/t/p/original/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
      "providers": [],
      "trailer": "JVmcBXVy8Og"
-    },
-    {
-     "id": 35404,
-     "title": "El caso de Thelma Jordon",
-     "year": "1949",
-     "release_date": "1949-11-04",
-     "overview": "Una misteriosa mujer inicia un romance con el fiscal de distrito. Él intuye que ella le oculta algo, y sus sospechas se confirman con el hallazgo de un cadáver.",
-     "vote_average": 6.5,
-     "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/v7uKmQv99HmeObubOTcGlJLpfsX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Filmin",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "vrFXARH__0E"
-    },
-    {
-     "id": 38751,
-     "title": "The Man Who Cheated Himself",
-     "year": "1950",
-     "release_date": "1950-12-26",
-     "overview": "Ed es un policía de San Francisco que vive un idilio secreto con una mujer casada llamada Lois. Cuando Lois mata a su marido, Ed se ve forzado a ocultar el crimen, de modo que decide hacer creer que el muerto recibió un disparo durante un robo. Pero las cosas no serán tan sencillas.",
-     "vote_average": 6.2,
-     "genres": [
-      "Crimen",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/jJKWfhHjDaFGSNvRnXx0Xxehhls.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w0w3wqNo9HqPKtH1OEhHoQt6six.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/dB8k9HiVa7G284TWntSUzGDWcHV.jpg",
-     "providers": [
-      "fuboTV",
-      "Artiflix"
-     ],
-     "trailer": "hxcLsOJFjUQ"
     },
     {
      "id": 28663,
@@ -1630,6 +1606,26 @@
       "Artiflix"
      ],
      "trailer": "3Uck_n3b7gc"
+    },
+    {
+     "id": 38751,
+     "title": "The Man Who Cheated Himself",
+     "year": "1950",
+     "release_date": "1950-12-26",
+     "overview": "Ed es un policía de San Francisco que vive un idilio secreto con una mujer casada llamada Lois. Cuando Lois mata a su marido, Ed se ve forzado a ocultar el crimen, de modo que decide hacer creer que el muerto recibió un disparo durante un robo. Pero las cosas no serán tan sencillas.",
+     "vote_average": 6.2,
+     "genres": [
+      "Crimen",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/jJKWfhHjDaFGSNvRnXx0Xxehhls.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w0w3wqNo9HqPKtH1OEhHoQt6six.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/dB8k9HiVa7G284TWntSUzGDWcHV.jpg",
+     "providers": [
+      "fuboTV",
+      "Artiflix"
+     ],
+     "trailer": "hxcLsOJFjUQ"
     },
     {
      "id": 481,
@@ -1656,24 +1652,46 @@
      "trailer": "47huIkkd6wg"
     },
     {
-     "id": 44902,
-     "title": "Pasos en la niebla",
-     "year": "1955",
-     "release_date": "1955-09-14",
-     "overview": "Inglaterra Victoriana, siglo XIX. Una chica bastante ambiciosa (Jean Simmons) trabaja como sirvienta en la sombría mansión de un inquietante aristócrata (Stewart Granger). Cuando la mujer de éste muere, la criada empieza a sospechar del señor y acaba chantajeándolo, a pesar de que con su actitud está corriendo un grave peligro.",
-     "vote_average": 7,
+     "id": 28297,
+     "title": "Fuerza bruta",
+     "year": "1947",
+     "release_date": "1947-07-16",
+     "overview": "Tras los muros de la penitenciaría Westgate imperan la violencia y el miedo. El capitán Munsey, alcaide de la prisión, mantiene hacinados a los convictos sometiéndoles a constantes torturas y vejaciones. Joe Collins y sus compañeros de celda, hartos de la situación, deciden organizar una fuga. Un plan temerario con muchas posibilidades de acabar en un baño de sangre.",
+     "vote_average": 7.3,
+     "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/x7UxipX2gWPYBAwAGAYtQScvyYP.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/aJcr2XzbFt2jqKtCnlw9Po1ZA2f.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/7kEMRnWw5zZaXU0xbZmnOKTdgoM.jpg",
+     "providers": [
+      "Artiflix"
+     ],
+     "trailer": "uTn6pHKVpNc"
+    },
+    {
+     "id": 35404,
+     "title": "El caso de Thelma Jordon",
+     "year": "1949",
+     "release_date": "1949-11-04",
+     "overview": "Una misteriosa mujer inicia un romance con el fiscal de distrito. Él intuye que ella le oculta algo, y sus sospechas se confirman con el hallazgo de un cadáver.",
+     "vote_average": 6.5,
      "genres": [
       "Suspense",
       "Drama",
       "Crimen"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/2SuqVGEaRNitBjpSsXhIY2s8SPw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/in7cgT30mjG10Fnt18QleQhMZtW.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/6ymykmdK2z04a8bD3jLmT4ZpjKv.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/v7uKmQv99HmeObubOTcGlJLpfsX.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
      "providers": [
-      "Filmin"
+      "Amazon Prime Video",
+      "Filmin",
+      "Amazon Prime Video with Ads"
      ],
-     "trailer": "kceqv4Yu1sU"
+     "trailer": "vrFXARH__0E"
     },
     {
      "id": 1464374,
@@ -1696,46 +1714,24 @@
      "trailer": "xzSlunZIfPA"
     },
     {
-     "id": 28297,
-     "title": "Fuerza bruta",
-     "year": "1947",
-     "release_date": "1947-07-16",
-     "overview": "Tras los muros de la penitenciaría Westgate imperan la violencia y el miedo. El capitán Munsey, alcaide de la prisión, mantiene hacinados a los convictos sometiéndoles a constantes torturas y vejaciones. Joe Collins y sus compañeros de celda, hartos de la situación, deciden organizar una fuga. Un plan temerario con muchas posibilidades de acabar en un baño de sangre.",
-     "vote_average": 7.3,
+     "id": 44902,
+     "title": "Pasos en la niebla",
+     "year": "1955",
+     "release_date": "1955-09-14",
+     "overview": "Inglaterra Victoriana, siglo XIX. Una chica bastante ambiciosa (Jean Simmons) trabaja como sirvienta en la sombría mansión de un inquietante aristócrata (Stewart Granger). Cuando la mujer de éste muere, la criada empieza a sospechar del señor y acaba chantajeándolo, a pesar de que con su actitud está corriendo un grave peligro.",
+     "vote_average": 7,
      "genres": [
-      "Crimen",
+      "Suspense",
       "Drama",
-      "Suspense"
+      "Crimen"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/x7UxipX2gWPYBAwAGAYtQScvyYP.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aJcr2XzbFt2jqKtCnlw9Po1ZA2f.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7kEMRnWw5zZaXU0xbZmnOKTdgoM.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/2SuqVGEaRNitBjpSsXhIY2s8SPw.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/in7cgT30mjG10Fnt18QleQhMZtW.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/6ymykmdK2z04a8bD3jLmT4ZpjKv.jpg",
      "providers": [
-      "Artiflix"
+      "Filmin"
      ],
-     "trailer": "uTn6pHKVpNc"
-    },
-    {
-     "id": 26712,
-     "title": "Sin conciencia",
-     "year": "1951",
-     "release_date": "1951-02-24",
-     "overview": "Después de años de investigación, el ayudante del fiscal del distrito Martin Ferguson ha logrado construir una acusación sólida contra un escurridizo gangster cuyo principal lugarteniente está a punto de testificar.",
-     "vote_average": 7.1,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/w3sW8NAO33Yxn1fzWPCA40S8wCr.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/34WzsXWrGjVKVD1C9zyB0bs5e6q.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/34WzsXWrGjVKVD1C9zyB0bs5e6q.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Filmin",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "tOpJGv9RLFU"
+     "trailer": "kceqv4Yu1sU"
     }
    ]
   }
@@ -4218,7 +4214,7 @@
     "Ciencia ficción"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "fondo": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
    "providers": [],
    "trailer": "WGOv9Pzh9cE",
@@ -4263,7 +4259,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+   "fondo": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
    "providers": [],
    "trailer": "d6oszs7f5aI",
    "rating": 4,
