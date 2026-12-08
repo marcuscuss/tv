@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T02:19:37.770Z",
+ "actualizado": "2026-12-08T18:49:01.370Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -56,7 +56,7 @@
    "title": "Hechizo: Bienvenidos a Hexe",
    "release_date": "2026-11-27",
    "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-   "vote_average": 6.5,
+   "vote_average": 6.4,
    "genres": [
     "Animación",
     "Aventura",
@@ -81,7 +81,7 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
    "providers": [],
    "trailer": "kAExvESKk1c",
    "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
@@ -114,7 +114,7 @@
     "Romance"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
    "providers": [],
    "trailer": "j0MROuSV-pA",
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
@@ -174,7 +174,7 @@
    "title": "El gato con sombrero",
    "release_date": "2026-11-06",
    "overview": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-   "vote_average": 7.3,
+   "vote_average": 7.2,
    "genres": [
     "Animación",
     "Fantasía",
@@ -206,23 +206,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg"
   },
   {
-   "id": 1437511,
-   "title": "Como robar un banco",
-   "release_date": "2026-11-13",
-   "overview": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-   "vote_average": 6.6,
-   "genres": [
-    "Acción",
-    "Crimen",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-   "providers": [],
-   "trailer": "tKtg0S1rm2M",
-   "fondo": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
-  },
-  {
    "id": 891621,
    "title": "Wild Horse Nine",
    "release_date": "2026-11-13",
@@ -240,11 +223,28 @@
    "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
   },
   {
+   "id": 1437511,
+   "title": "Como robar un banco",
+   "release_date": "2026-11-13",
+   "overview": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+   "vote_average": 6.6,
+   "genres": [
+    "Acción",
+    "Crimen",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+   "providers": [],
+   "trailer": "tKtg0S1rm2M",
+   "fondo": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+  },
+  {
    "id": 1585239,
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 8,
+   "vote_average": 7.9,
    "genres": [
     "Comedia",
     "Drama"
@@ -292,23 +292,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   },
   {
-   "id": 1506401,
-   "title": "El niño",
-   "release_date": "2026-11-13",
-   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.5,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-   "providers": [
-    "Netflix"
-   ],
-   "trailer": "vsXs3Km6UDw",
-   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
-  },
-  {
    "id": 1240889,
    "title": "Adolescencia, sexo y muerte en campamento Miasma",
    "release_date": "2026-11-20",
@@ -326,38 +309,43 @@
    "fondo": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg"
   },
   {
-   "id": 1433583,
-   "title": "Oro sin ley",
-   "release_date": "2026-11-27",
-   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-   "vote_average": 7,
+   "id": 1288059,
+   "title": "I Want Your Sex",
+   "release_date": "2026-12-04",
+   "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+   "vote_average": 5.9,
    "genres": [
-    "Drama",
-    "Suspense"
+    "Comedia",
+    "Suspense",
+    "Misterio"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-   "providers": [],
-   "trailer": "7YpuMymmiJ8",
-   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+   "providers": [
+    "fuboTV"
+   ],
+   "trailer": "q5oWCPS3akw",
+   "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
+  },
+  {
+   "id": 1506401,
+   "title": "El niño",
+   "release_date": "2026-11-13",
+   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+   "vote_average": 7.4,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+   "providers": [
+    "Netflix"
+   ],
+   "trailer": "vsXs3Km6UDw",
+   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
   }
  ],
  "upcoming": [
-  {
-   "id": 1571737,
-   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
-   "release_date": "2026-12-09",
-   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
-   "vote_average": 0,
-   "genres": [
-    "Documental"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
-   "providers": [],
-   "trailer": "pDL3yL0czZ4",
-   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
-  },
   {
    "id": 1443460,
    "title": "My Name Is Hope",
@@ -374,19 +362,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/gUuSEtJbgf5DTvQqMJbYTzkED0R.jpg"
   },
   {
-   "id": 1781301,
-   "title": "Women of Sin",
+   "id": 1571737,
+   "title": "The Sami Song of Survival: Indigenous Activism on the Northern Frontier",
    "release_date": "2026-12-09",
-   "overview": "En Marruecos, el artículo 490 sigue penalizando las relaciones sexuales fuera del matrimonio, convirtiendo a miles de mujeres en delincuentes. Karima Nadir ha dedicado su vida a luchar contra esta injusticia, en defensa de la dignidad, la protección y el reconocimiento. Estigmatizada como «inmoral» por ser madre soltera, lucha por su hijo mientras cuida de su propia madre. Como activista, apoya a mujeres perseguidas por «indecencia pública», así como a víctimas de violación que temen ser castigadas ellas mismas.",
+   "overview": "El pueblo sami, presente principalmente en Rusia y Laponia, continúa su lucha contra la opresión y el colonialismo. Durante siglos, ha enfrentado racismo institucionalizado, marginación y la represión de su cultura y su lengua. Gracias al activismo, en los últimos años ha logrado reconocimiento y respeto, pero la lucha aún no ha terminado. A través del arte y la resiliencia cultural, los sami reivindican su derecho a existir y prosperar en sus tierras ancestrales.",
    "vote_average": 0,
    "genres": [
     "Documental"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/aCpFfHFR3HDmrvQ8fLfwm7Z1PwX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/moShTX9ypeencEEAAe8kDypCkCR.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/2kEnmNTJOEdwo8u7f1GA8yC31mw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wAhCxHIgz4yl5a602rklWh9ztjY.jpg",
    "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/moShTX9ypeencEEAAe8kDypCkCR.jpg"
+   "trailer": "pDL3yL0czZ4",
+   "fondo": "https://image.tmdb.org/t/p/original/wAhCxHIgz4yl5a602rklWh9ztjY.jpg"
   },
   {
    "id": 1457470,
@@ -403,6 +391,21 @@
    "providers": [],
    "trailer": "",
    "fondo": "https://image.tmdb.org/t/p/original/ywwRmMVG1QJRQHZ5asoqQsdyyka.jpg"
+  },
+  {
+   "id": 1781301,
+   "title": "Women of Sin",
+   "release_date": "2026-12-09",
+   "overview": "En Marruecos, el artículo 490 sigue penalizando las relaciones sexuales fuera del matrimonio, convirtiendo a miles de mujeres en delincuentes. Karima Nadir ha dedicado su vida a luchar contra esta injusticia, en defensa de la dignidad, la protección y el reconocimiento. Estigmatizada como «inmoral» por ser madre soltera, lucha por su hijo mientras cuida de su propia madre. Como activista, apoya a mujeres perseguidas por «indecencia pública», así como a víctimas de violación que temen ser castigadas ellas mismas.",
+   "vote_average": 0,
+   "genres": [
+    "Documental"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aCpFfHFR3HDmrvQ8fLfwm7Z1PwX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/moShTX9ypeencEEAAe8kDypCkCR.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/moShTX9ypeencEEAAe8kDypCkCR.jpg"
   },
   {
    "id": 1848163,
@@ -486,6 +489,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg"
   },
   {
+   "id": 1498915,
+   "title": "El día que ella volvió",
+   "release_date": "2026-12-11",
+   "overview": "Tras terminar el rodaje de una película independiente, una actriz tiene que dar tres entrevistas sobre ella. Después, en clase de interpretación, su profesora le pide que recree las entrevistas. Pero, por alguna razón, no es capaz de recordarlas.",
+   "vote_average": 5.9,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+   "providers": [],
+   "trailer": "UCIGw73qgOo",
+   "fondo": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg"
+  },
+  {
    "id": 1496928,
    "title": "We are Aliens",
    "release_date": "2026-12-11",
@@ -500,21 +518,6 @@
    "providers": [],
    "trailer": "lgbSUAP0eGs",
    "fondo": "https://image.tmdb.org/t/p/original/qwpEXIdiyoRo5kVdVEq22vEQEmt.jpg"
-  },
-  {
-   "id": 1498915,
-   "title": "El día que ella volvió",
-   "release_date": "2026-12-11",
-   "overview": "Tras terminar el rodaje de una película independiente, una actriz tiene que dar tres entrevistas sobre ella. Después, en clase de interpretación, su profesora le pide que recree las entrevistas. Pero, por alguna razón, no es capaz de recordarlas.",
-   "vote_average": 5.9,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
-   "providers": [],
-   "trailer": "UCIGw73qgOo",
-   "fondo": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg"
   },
   {
    "id": 1454680,
@@ -579,23 +582,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/xlve23Xezg4WQ1LgKZCKVK9tjMw.jpg"
   },
   {
-   "id": 1304939,
-   "title": "Jasmine & Jambo",
-   "release_date": "2026-12-11",
-   "overview": "",
-   "vote_average": 0,
-   "genres": [
-    "Comedia",
-    "Familia",
-    "Música"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/5LOqEbeU8KTmnKRg2inSatIqYr6.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/7zbpTABDEqjJmfupWe9f0JjIK26.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/7zbpTABDEqjJmfupWe9f0JjIK26.jpg"
-  },
-  {
    "id": 1386309,
    "title": "Censurada",
    "release_date": "2026-12-11",
@@ -613,20 +599,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/96ti3zpnMSfXVRIWjlDLuALHkir.jpg"
   },
   {
-   "id": 1025391,
-   "title": "Lejos de los árboles",
+   "id": 1304939,
+   "title": "Jasmine & Jambo",
    "release_date": "2026-12-11",
-   "overview": "Adela, artista sonora mexicana, nieta de exiliados catalanes, viaja de la selva a los Andes peruanos junto a Lucho, su guía y traductor para continuar el legado de su abuelo: crear un mapa sonoro de lenguas en peligro de desaparición. Cuando el miedo a la muerte irrumpe, la realidad se fractura y el viaje se convierte en un paisaje íntimo que la confronta con la memoria, el dolor y la identidad.",
+   "overview": "",
    "vote_average": 0,
    "genres": [
-    "Aventura",
-    "Drama"
+    "Comedia",
+    "Familia",
+    "Música"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/5LOqEbeU8KTmnKRg2inSatIqYr6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/7zbpTABDEqjJmfupWe9f0JjIK26.jpg",
    "providers": [],
    "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/7zbpTABDEqjJmfupWe9f0JjIK26.jpg"
   },
   {
    "id": 1430010,
@@ -642,6 +629,22 @@
    "providers": [],
    "trailer": "xCuPLHKrWTk",
    "fondo": "https://image.tmdb.org/t/p/original/dtnOzrajpAzudGRahzEaFHRL2tF.jpg"
+  },
+  {
+   "id": 1025391,
+   "title": "Lejos de los árboles",
+   "release_date": "2026-12-11",
+   "overview": "Adela, artista sonora mexicana, nieta de exiliados catalanes, viaja de la selva a los Andes peruanos junto a Lucho, su guía y traductor para continuar el legado de su abuelo: crear un mapa sonoro de lenguas en peligro de desaparición. Cuando el miedo a la muerte irrumpe, la realidad se fractura y el viaje se convierte en un paisaje íntimo que la confronta con la memoria, el dolor y la identidad.",
+   "vote_average": 0,
+   "genres": [
+    "Aventura",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/4iWLfuS9TWyl0KPJtfBnrs95Iq7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg",
+   "providers": [],
+   "trailer": "",
+   "fondo": "https://image.tmdb.org/t/p/original/kZOkaYm7BaDabgdp5hUvuKIzLRM.jpg"
   },
   {
    "id": 1774647,
