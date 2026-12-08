@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:37:30.968Z",
+ "actualizado": "2026-12-08T02:20:08.670Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -28,7 +28,6 @@
       "Movistar Plus+ Ficción Total ",
       "fuboTV",
       "HBO Max",
-      "Tivify",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -52,7 +51,8 @@
      "providers": [
       "Disney Plus",
       "Movistar Plus+",
-      "Movistar Plus+ Ficción Total "
+      "Movistar Plus+ Ficción Total ",
+      "Tivify"
      ],
      "trailer": "mwLBes2Gr8E"
     },
@@ -75,6 +75,28 @@
      "trailer": "pE3yR8bZ1pY"
     },
     {
+     "id": 666750,
+     "title": "Dragonheart: Vengeance",
+     "year": "2021",
+     "release_date": "2021-03-01",
+     "overview": "Lukas, un verde agricultor cuya descendientes es asesinada por salvajes guerreros, se embarca en una divagación épica en averiguación de vendetta, formando un trío inasequible con un dragón majestuoso y un soldado fanfarrón llamado Darius.",
+     "vote_average": 6.9,
+     "genres": [
+      "Fantasía",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/mPGAlXyPH21qg38GF1Ydd0xDg7B.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/mUhPYDfXm8F6wdFifDLl8E2jUpu.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/mUhPYDfXm8F6wdFifDLl8E2jUpu.jpg",
+     "providers": [
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "GQtt2OKmH5o"
+    },
+    {
      "id": 631939,
      "title": "The Legion",
      "year": "2020",
@@ -91,6 +113,24 @@
      "fondo": "https://image.tmdb.org/t/p/original/9NlswPRK5Kap6KVr59Feah9EBLP.jpg",
      "providers": [],
      "trailer": "uDp1pBwrqKE"
+    },
+    {
+     "id": 9610,
+     "title": "Conan, el destructor",
+     "year": "1984",
+     "release_date": "1984-06-29",
+     "overview": "La poderosa Reina Taramis promete a Conan hacer volver a su amada del reino de la muerte, pero le impone una condición: debe traerle un legendario cuerno incrustado de piedras preciosas y una bella y joven princesa. Lo que Conan ignora es que la Reina quiere utilizar el cuerno para despertar al durmiente dios Dagoth y sacrificarle a la joven princesa. Enfrentado con enemigos mortales y sobrenaturales, Conan debe convocar a las fuerzas del Bien para derrotar a Taramis e incluso al mismísimo dios Dagoth.",
+     "vote_average": 6.1,
+     "genres": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/7vwtQwywduJfG50SrxlhalpXsUx.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/soayFfANJdm3ykSQO71d6hAuMDR.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/soayFfANJdm3ykSQO71d6hAuMDR.jpg",
+     "providers": [],
+     "trailer": "lpUb4tBnWPA"
     },
     {
      "id": 71282,
@@ -111,31 +151,6 @@
       "Filmin"
      ],
      "trailer": "vCMdNkT5KVM"
-    },
-    {
-     "id": 120,
-     "title": "El señor de los anillos: La comunidad del anillo",
-     "year": "2001",
-     "release_date": "2001-12-18",
-     "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
-     "vote_average": 8.5,
-     "genres": [
-      "Aventura",
-      "Fantasía",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Disney Plus",
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "3GJp6p_mgPo"
     },
     {
      "id": 322484,
@@ -216,29 +231,6 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "CMyrp5Vk3mU"
-    },
-    {
-     "id": 308504,
-     "title": "Los últimos caballeros",
-     "year": "2015",
-     "release_date": "2015-04-03",
-     "overview": "La historia gira en torno a una banda de guerreros que buscará venganza después de la muerte de su maestro a manos de un emperador corrupto...",
-     "vote_average": 6.4,
-     "genres": [
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/mEMAwrg2KqWBcorjVH0pTvNOBfx.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rdDcZHklNkHHApjcBd0qTK7YzJr.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rdDcZHklNkHHApjcBd0qTK7YzJr.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Atres Player",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "QStraY8MdKk"
     },
     {
      "id": 340442,
@@ -412,7 +404,7 @@
       "Ciencia ficción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/jPPy7tCfglppQo6J9nGwU6UmJ8X.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
      "providers": [
       "Disney Plus"
@@ -558,7 +550,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
      "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "Tivify"
      ],
      "trailer": "HQIiYqOVTWo"
     },
@@ -1031,25 +1024,21 @@
      "trailer": "9sLHK4ccHGQ"
     },
     {
-     "id": 19171,
-     "title": "Miedo súbito",
-     "year": "1952",
-     "release_date": "1952-08-07",
-     "overview": "El actor Lester Blaine prácticamente consiguió el papel principal en la nueva obra de Myra Hudson cuando Myra lo veta porque, para ella, no parece un 'protagonista romántico'. En un tren de Nueva York a San Francisco, Blaine se propone demostrarle a Myra que está equivocada... teniendo un romance con ella. ¿Es sincero o tiene un oscuro motivo oculto? La respuesta provoca un juego del gato y el ratón; pero ¿quién es el gato y quién el ratón?",
-     "vote_average": 7.2,
+     "id": 1175351,
+     "title": "Bosco",
+     "year": "2024",
+     "release_date": "2024-02-02",
+     "overview": "Cuenta la historia de Quawntay “Bosco” Adams. Sentenciado a 35 años por intento de posesión de marihuana, Adams escapó milagrosamente con la ayuda de una mujer mayor que conoció a través de un anuncio de corazones solitarios.",
+     "vote_average": 6.8,
      "genres": [
-      "Suspense",
-      "Crimen"
+      "Drama",
+      "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/wlhoqwcX1ldOUPoLUZ1C2T7uU09.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/sdiSlc86WlzhozqkWnQn73Wq5UW.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/sdiSlc86WlzhozqkWnQn73Wq5UW.jpg",
-     "providers": [
-      "Filmin",
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel"
-     ],
-     "trailer": "aB2w51F0t74"
+     "poster": "https://image.tmdb.org/t/p/w342/dXjSeS3w97setnrNv4m6tlqqXzn.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
+     "providers": [],
+     "trailer": "Pz7s3YPS7nk"
     },
     {
      "id": 9357,
@@ -1086,42 +1075,6 @@
      "trailer": "5TBu6e1IC_0"
     },
     {
-     "id": 1175351,
-     "title": "Bosco",
-     "year": "2024",
-     "release_date": "2024-02-02",
-     "overview": "Cuenta la historia de Quawntay “Bosco” Adams. Sentenciado a 35 años por intento de posesión de marihuana, Adams escapó milagrosamente con la ayuda de una mujer mayor que conoció a través de un anuncio de corazones solitarios.",
-     "vote_average": 6.8,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/dXjSeS3w97setnrNv4m6tlqqXzn.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
-     "providers": [],
-     "trailer": "Pz7s3YPS7nk"
-    },
-    {
-     "id": 84338,
-     "title": "Simon Killer",
-     "year": "2012",
-     "release_date": "2012-04-12",
-     "overview": "Un graduado reciente en la universidad va a París después de romper una relación con su novia que duraba 5 años. Una vez allí, se enamora de una joven prostituta y comienza un viaje fatídico.",
-     "vote_average": 5.9,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/32SUAJ7JP9Jvb251J8tf9U2Si6m.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/1MX8edKn2QP71bL2uv03JN3AIxV.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/1MX8edKn2QP71bL2uv03JN3AIxV.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "VJICFO4lbtQ"
-    },
-    {
      "id": 20540,
      "title": "El prestamista",
      "year": "1965",
@@ -1138,6 +1091,47 @@
       "Filmin"
      ],
      "trailer": "XKvzeCwMCgc"
+    },
+    {
+     "id": 235271,
+     "title": "Perversa adicción",
+     "year": "2014",
+     "release_date": "2014-10-10",
+     "overview": "La adicción al sexo de Zoe Reynard, una exitosa mujer de negocios, amenaza con arruinar su vida familiar junto a su marido y sus dos hijos.",
+     "vote_average": 5.9,
+     "genres": [
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/oyxiBAFDXVgy8iUFPLksWwUWtEA.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/aqqoDJs8vYp2EZ74aQ1UMY0sjM7.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/aqqoDJs8vYp2EZ74aQ1UMY0sjM7.jpg",
+     "providers": [],
+     "trailer": "ZdZ0lUxunbA"
+    },
+    {
+     "id": 27033,
+     "title": "El extraño amor de Martha Ivers",
+     "year": "1946",
+     "release_date": "1946-08-19",
+     "overview": "Tres amigos de la infancia, Martha, Walter y Sam, comparten un terrible secreto. Ya adultos, la ambiciosa Martha y el pusilánime Walter se casan. Ella es una fría mujer de negocios; él es el fiscal del distrito: una combinación perfecta para dominar la corrupta ciudad de Iverstown según su voluntad. Pero el inesperado regreso de Sam, después de años de ausencia, perturba profundamente la vida de la extraña pareja.",
+     "vote_average": 7.1,
+     "genres": [
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/aPWPwf400mmua0lKHKvFNtFZjqX.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/wyHgr0RZnSPRdcR08cP5nIshLAV.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/wyHgr0RZnSPRdcR08cP5nIshLAV.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Filmin",
+      "fuboTV",
+      "FlixOlé",
+      "Amazon Prime Video with Ads",
+      "Artiflix"
+     ],
+     "trailer": "hrMqLD_uoCk"
     }
    ]
   },
@@ -2076,7 +2070,6 @@
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -2373,7 +2366,7 @@
     },
     {
      "id": 324857,
-     "title": "Spider-Man: un nuevo universo",
+     "title": "Spider-Man: Un nuevo universo",
      "year": "2018",
      "release_date": "2018-12-06",
      "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
@@ -2521,6 +2514,7 @@
       "Amazon Prime Video",
       "Movistar Plus+",
       "Movistar Plus+ Ficción Total ",
+      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "Zd8Jw1Z_j4w"
@@ -2788,7 +2782,6 @@
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -2866,6 +2859,30 @@
      "trailer": "d4XmPZvKh0g"
     },
     {
+     "id": 346,
+     "title": "Los siete samuráis",
+     "year": "1954",
+     "release_date": "1954-04-26",
+     "overview": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
+     "vote_average": 8.5,
+     "genres": [
+      "Acción",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+     "providers": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Red Carpet Amazon Channel"
+     ],
+     "trailer": "RsRN65PlaIM"
+    },
+    {
      "id": 120,
      "title": "El señor de los anillos: La comunidad del anillo",
      "year": "2001",
@@ -2889,30 +2906,6 @@
       "HBO Max Amazon Channel"
      ],
      "trailer": "3GJp6p_mgPo"
-    },
-    {
-     "id": 346,
-     "title": "Los siete samuráis",
-     "year": "1954",
-     "release_date": "1954-04-26",
-     "overview": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
-     "vote_average": 8.5,
-     "genres": [
-      "Acción",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel",
-      "Red Carpet Amazon Channel"
-     ],
-     "trailer": "RsRN65PlaIM"
     },
     {
      "id": 121,
@@ -2964,7 +2957,7 @@
     },
     {
      "id": 324857,
-     "title": "Spider-Man: un nuevo universo",
+     "title": "Spider-Man: Un nuevo universo",
      "year": "2018",
      "release_date": "2018-12-06",
      "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
@@ -3239,6 +3232,7 @@
      "providers": [
       "Amazon Prime Video",
       "Acontra Plus",
+      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "Mg2JD7HQr8g"
@@ -3344,7 +3338,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
      "providers": [
       "Netflix",
       "Movistar Plus+ Ficción Total ",
@@ -3613,8 +3607,8 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
     "providers": [
      "Amazon Prime Video",
      "Amazon Prime Video with Ads"
@@ -3748,6 +3742,30 @@
     "trailer": "SL0YugjtkiI"
    },
    {
+    "id": 1581,
+    "title": "The Holiday (Vacaciones)",
+    "year": "2006",
+    "release_date": "2006-12-05",
+    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "vote_average": 7.1,
+    "genres": [
+     "Comedia",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "SkyShowtime",
+     "Amazon Prime Video with Ads",
+     "AMC Channels Amazon Channel",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "8j9RVBBMHLU"
+   },
+   {
     "id": 360920,
     "title": "El Grinch",
     "year": "2018",
@@ -3777,31 +3795,6 @@
     "trailer": "_UOh0UX3alI"
    },
    {
-    "id": 1581,
-    "title": "The Holiday (Vacaciones)",
-    "year": "2006",
-    "release_date": "2006-12-05",
-    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-    "vote_average": 7.1,
-    "genres": [
-     "Comedia",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "SkyShowtime",
-     "Tivify",
-     "Amazon Prime Video with Ads",
-     "AMC Channels Amazon Channel",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "8j9RVBBMHLU"
-   },
-   {
     "id": 508,
     "title": "Love Actually",
     "year": "2003",
@@ -3826,24 +3819,21 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 1611767,
-    "title": "Bronca Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
-    "vote_average": 6.2,
+    "id": 899112,
+    "title": "Noche de paz",
+    "year": "2022",
+    "release_date": "2022-11-30",
+    "overview": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+    "vote_average": 7.2,
     "genres": [
-     "Romance",
+     "Acción",
      "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "PW952Ngo9IA"
+    "poster": "https://image.tmdb.org/t/p/w342/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+    "providers": [],
+    "trailer": "MUDqcnalsLg"
    },
    {
     "id": 845781,
@@ -3867,6 +3857,26 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "RcER0_lZ2F4"
+   },
+   {
+    "id": 1611767,
+    "title": "Bronca Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
+    "vote_average": 6.2,
+    "genres": [
+     "Romance",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "PW952Ngo9IA"
    },
    {
     "id": 10719,
@@ -3893,29 +3903,6 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "14o38xfHlXc"
-   },
-   {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
-    "genres": [
-     "Aventura",
-     "Animación",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "providers": [
-     "Netflix",
-     "Disney Plus",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "4XkHPphBN_Q"
    }
   ],
   "romance": [
@@ -4215,7 +4202,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "fondo": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "providers": [],
    "trailer": "WGOv9Pzh9cE",
    "rating": 3,
@@ -4258,7 +4245,7 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
    "fondo": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
    "providers": [],
    "trailer": "d6oszs7f5aI",
