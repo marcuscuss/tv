@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T11:42:59.894Z",
+ "actualizado": "2026-12-10T03:21:28.104Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -131,24 +131,6 @@
      "trailer": "qWb6opYnPTo"
     },
     {
-     "id": 388191,
-     "title": "Mythica 4: La corona de hierro",
-     "year": "2016",
-     "release_date": "2016-05-14",
-     "overview": "Cuando el equipo de héroes secuestra un carro de combate a vapor, la joven maga Marek consigue robar la pieza final de la todopoderosa Darkspore y se embarca en una carrera desesperada para entregar el artefacto maldito bajo la custodia de los dioses. Durante su huida se ven atrapados en entre un equipo de implacables mercenarios de élite y una trinidad de los demonios, en ese momento, Marek debe aprender a creer en sí misma antes de que sus amigos esten muertos y la Darkspore se pierda, y evitar que el nigromante mal (Szorlok) se unan a la Darkspore e inunde el mundo de los vivos con sus legiones de muertos vivientes.",
-     "vote_average": 6,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Fantasía"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/8y3G8g7E7SXZ74XDt6gaxyfELse.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/csGtdiy96oNLLh2rcXzj77ZWL91.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/csGtdiy96oNLLh2rcXzj77ZWL91.jpg",
-     "providers": [],
-     "trailer": "2uU_EoIj3tw"
-    },
-    {
      "id": 31510,
      "title": "Ben-Hur",
      "year": "1925",
@@ -186,6 +168,27 @@
       "MGM Plus Amazon Channel"
      ],
      "trailer": "M0w2jr3ftHU"
+    },
+    {
+     "id": 11527,
+     "title": "Excalibur",
+     "year": "1981",
+     "release_date": "1981-04-10",
+     "overview": "En los bosques que rodean el castillo de Tintagel, Uther Pendragon, tras una larga y cruenta guerra, le ruega al mago Merlín que le haga propicia la seducción de la novia de su nuevo aliado, el Duque de Cornwall. Merlín accede a sus deseos, pero con la condición de que el fruto de su lujuria sea para él. Esa misma noche, Arturo es concebido y, dieciocho años después, los nobles de un reino cuyo trono está vacío compiten para hacerse con el derecho de liberar la espada encantada, llamada Excalibur, de la piedra en la que fue incrustada al morir Uther.",
+     "vote_average": 7,
+     "genres": [
+      "Aventura",
+      "Fantasía"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/oPAC1Bso6KsViv8YhzJ60pl9y04.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qrnNj4lCPcBzmeOaHb7pLV9JKyg.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qrnNj4lCPcBzmeOaHb7pLV9JKyg.jpg",
+     "providers": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin"
+     ],
+     "trailer": "vw8oPabVbeY"
     },
     {
      "id": 324544,
@@ -233,6 +236,26 @@
      "trailer": "MQZ7_Uo0OI0"
     },
     {
+     "id": 33257,
+     "title": "Fando y Lis",
+     "year": "1972",
+     "release_date": "1972-06-08",
+     "overview": "Fando y Lis (1968), ópera prima de Alejandro Jodorowsky basada en la obra de Fernando Arrabal, es un drama surrealista y de teatro del absurdo que narra el viaje de una pareja por encontrar la mítica ciudad de Tar. Fando, inmaduro y a veces violento, transporta a Lis, su amante paralítica, en un trayecto lleno de imágenes grotescas, sadomasoquismo y crítica social. La película es una alegoría sobre el amor tóxico, la dependencia emocional, la búsqueda espiritual inútil y la incomunicación humana.",
+     "vote_average": 6.8,
+     "genres": [
+      "Romance",
+      "Aventura",
+      "Fantasía"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tVDFt994xxqeh04qxCo0jF3q8Jk.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qoEwJ3Z9okEclRrC7Sim4dVAeDy.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/6WJ9njYndZkK6Inee4KMZpNsHvS.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": "a8j8mDbroLc"
+    },
+    {
      "id": 1911,
      "title": "El guerrero nº 13",
      "year": "1999",
@@ -269,27 +292,6 @@
      "fondo": "https://image.tmdb.org/t/p/original/fMiEp00v8gGWEceL4QeLu6H6z69.jpg",
      "providers": [],
      "trailer": "7HZ4tBQEiB0"
-    },
-    {
-     "id": 1253000,
-     "title": "Deathstalker",
-     "year": "2025",
-     "release_date": "2025-10-10",
-     "overview": "El reino de Abraxeon está siendo asediado por los Dreadites, heraldos del hechicero Nekromemnon, muerto hace mucho tiempo. Cuando Deathstalker recupera un amuleto maldito de un campo de batalla sembrado de cadáveres, queda marcado por la magia negra y es perseguido por monstruosos asesinos de todo tipo. Para sobrevivir, debe romper la maldición y enfrentarse al mal naciente.",
-     "vote_average": 5.9,
-     "genres": [
-      "Fantasía",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/nEI3DnzQC1afAjJOAizx6UX27pL.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7aiQebqYUHbs2wZPhsTznuMWyeH.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/bNrQfC0Ovf84zmJZ48Q2jhDNNwu.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total "
-     ],
-     "trailer": "fAdo8drjc_M"
     }
    ]
   },
@@ -1441,291 +1443,284 @@
    },
    "items": [
     {
-     "id": 46041,
-     "title": "Conspiración en Berlín",
-     "year": "1966",
-     "release_date": "1966-11-10",
-     "overview": "Las organizaciones neonazis tienen cada vez más fuerza en la capital germana. El servicio de Inteligencia británico envía a Berlín al agente Quiller para que reemplace a un colega que acaba de ser asesinado. Quiller tendrá que detener a Oktober, el jefe de la banda, y a sus peligrosos secuaces. Para ello, contará con la ayuda de Inge, una maestra de escuela.",
-     "vote_average": 5.9,
-     "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/AmzzSnoUtayySsi7cNUa0Vg4DcS.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vF1ykw0QKK9X9o7Ki199GJGwlcR.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vF1ykw0QKK9X9o7Ki199GJGwlcR.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "FlixOlé",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "yakSWyVSNUs"
-    },
-    {
-     "id": 438396,
-     "title": "Orígenes secretos",
-     "year": "2020",
-     "release_date": "2020-08-28",
-     "overview": "En Madrid, España, un misterioso asesino en serie mata cruelmente a sus víctimas recreando la primera aparición de varios superhéroes de cómic. Cosme, un veterano inspector de policía que está a punto de retirarse, trabaja en el caso con el atormentado inspector David Valentín y su propio hijo Jorge Elías, un joven friki que posee una tienda de cómics.",
-     "vote_average": 6.2,
+     "id": 364615,
+     "title": "Toro",
+     "year": "2016",
+     "release_date": "2016-04-22",
+     "overview": "Dos hermanos se reencuentran después de cinco años. Uno ha estado en la cárcel. El otro, tras robar a un peligroso perista, huye con su pequeña hija Diana. Los tres emprenden un viaje por una Andalucía mítica, violenta y salvaje. Un viaje en el que reaparecen las viejas heridas del pasado y en el que los hermanos se ven obligados a reconciliarse para poder salvar la vida.",
+     "vote_average": 6,
      "genres": [
       "Drama",
+      "Crimen",
       "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/9NkIvN0A602Y4Ewa2h2dHSl8n9A.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qGZe9qTuydxyJYQ60XDtEckzLR8.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qGZe9qTuydxyJYQ60XDtEckzLR8.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/4VTgL6uCdR90w1qKInmidWSd3OB.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/410blM5fXyd6EbKUjVw5xtz7pK4.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/410blM5fXyd6EbKUjVw5xtz7pK4.jpg",
      "providers": [
       "Netflix",
       "Netflix Standard with Ads"
      ],
-     "trailer": "VLubyNpveEs"
+     "trailer": "s81KeWlio-I"
     },
     {
-     "id": 1128547,
-     "title": "Islands",
-     "year": "2025",
-     "release_date": "2025-05-08",
-     "overview": "Tom es entrenador de tenis en un lujoso hotel de la isla de Fuerteventura y llena el tiempo entre clases con alcohol y aventuras de una noche. La llegada de la familia Maguire saca a Tom de su rutina habitual, entabla una relación con Anne, su marido Dave y su hijo Anton. Tom no puede quitarse la sensación de que ya conoce a Anne de antes, y esta tensión crece entre ellos hasta que una noche Dave desaparece y la investigación policial señala a Anne y a Tom como sospechosos.",
-     "vote_average": 6.1,
+     "id": 613092,
+     "title": "El crack cero",
+     "year": "2019",
+     "release_date": "2019-10-04",
+     "overview": "Madrid, España, 1975; poco después del fin de la dictadura franquista. Seis meses después de la misteriosa muerte de su amante, un prestigioso sastre, una mujer casada visita la oficina del joven Germán Areta, expolicía convertido en detective privado, para solicitar sus servicios profesionales.",
+     "vote_average": 6.7,
      "genres": [
-      "Suspense",
       "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/eLrpRK07s6muaFFi5cFZi20hFTF.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vYu0TDdMeDJs4T1sJaxI98WQ4t4.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vYu0TDdMeDJs4T1sJaxI98WQ4t4.jpg",
-     "providers": [
-      "fuboTV"
-     ],
-     "trailer": "MifpmLyraBE"
-    },
-    {
-     "id": 72447,
-     "title": "Fuga sin fin",
-     "year": "1971",
-     "release_date": "1971-07-07",
-     "overview": "Un gangster americano retirado y afincado en España recibe un último encargo: trasladar a un delincuente fugado de prisión y a su novia, perseguidos por una banda rival, a través de España hasta la frontera con Francia. Sin embargo, los planes no salen tal y como estaban previstos.",
-     "vote_average": 6.6,
-     "genres": [
-      "Crimen",
-      "Suspense",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/iFDnrKghJjESxlcmYutsfnUzZah.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/sYxcSFV3bOGU7t0mj8y5U3TmVHZ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/fYGckED2ne0eC1pylIw4tAWpK5I.jpg",
-     "providers": [],
-     "trailer": "Ri1TDRq-588"
-    },
-    {
-     "id": 38751,
-     "title": "The Man Who Cheated Himself",
-     "year": "1950",
-     "release_date": "1950-12-26",
-     "overview": "Ed es un policía de San Francisco que vive un idilio secreto con una mujer casada llamada Lois. Cuando Lois mata a su marido, Ed se ve forzado a ocultar el crimen, de modo que decide hacer creer que el muerto recibió un disparo durante un robo. Pero las cosas no serán tan sencillas.",
-     "vote_average": 6.2,
-     "genres": [
-      "Crimen",
       "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/jJKWfhHjDaFGSNvRnXx0Xxehhls.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w0w3wqNo9HqPKtH1OEhHoQt6six.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/dB8k9HiVa7G284TWntSUzGDWcHV.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/kzgPu2CMxBr4YZZxC1Off4cUfR9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/JeGkRdNsOuMrgwBdtB0hp763MU.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/JeGkRdNsOuMrgwBdtB0hp763MU.jpg",
      "providers": [
-      "fuboTV",
-      "Artiflix"
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
      ],
-     "trailer": "hxcLsOJFjUQ"
+     "trailer": "nYcq_Dy-EWw"
     },
     {
-     "id": 32080,
-     "title": "Los Implacables, Patrulla Especial",
-     "year": "1973",
-     "release_date": "1973-12-14",
-     "overview": "En Nueva York, para reforzar la lucha contra la mafia y los gángters, se ha creado un grupo especial de la Policía, formado por siete hombres, con total independencia y amparados en su anonimato. Son los \"seven-ups\", un grupo de élite que pronto se demuestra muy eficaz contra el crimen... El director Phillip D'Antoni -que no dirigió luego más películas- había sido el productor de éxitos similares anteriores como \"Bullitt\" (1968) and \"French Connection\"",
-     "vote_average": 6.3,
-     "genres": [
-      "Suspense",
-      "Crimen",
-      "Misterio"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/7p8s3a1jdNfYeNFHj6z7p079iqf.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/Am1TyZKV2ayIwGM76rB5CAw36Gj.jpg",
-     "providers": [],
-     "trailer": "JVmcBXVy8Og"
-    },
-    {
-     "id": 22334,
-     "title": "Sombras acusadoras",
-     "year": "1958",
-     "release_date": "1958-01-16",
-     "overview": "Película de suspense en la cual una mujer, heredera de una gran fortuna, deberá convencer a todos de que quien se ha presentado como su hermano, al que se creía muerto, es, en realidad un impostor que ha usurpado la identidad del hermano desaparecido.",
-     "vote_average": 7.1,
-     "genres": [
-      "Suspense",
-      "Misterio",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/scfM1yC2XEJu7DJjIDIBXL1WQu.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/bUib6ZZgQqzv8V2nJ6QzEgX8fGZ.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": ""
-    },
-    {
-     "id": 35404,
-     "title": "El caso de Thelma Jordon",
-     "year": "1949",
-     "release_date": "1949-11-04",
-     "overview": "Una misteriosa mujer inicia un romance con el fiscal de distrito. Él intuye que ella le oculta algo, y sus sospechas se confirman con el hallazgo de un cadáver.",
+     "id": 19621,
+     "title": "La venganza (The Hit)",
+     "year": "1984",
+     "release_date": "1984-09-07",
+     "overview": "Willie Parker, un antiguo gángster inglés que se convirtió en delator, vive desde hace diez años con una identidad falsa en una remota aldea española. Pero, cuando los mafiosos a los que traicionó descubren su paradero, le encargan a dos asesinos a sueldo que lo secuestren y lo trasladen a París. El plan se complica cuando, tras el rapto de Parker, la policía española empieza a perseguir a los criminales.",
      "vote_average": 6.5,
+     "genres": [
+      "Drama",
+      "Suspense",
+      "Crimen"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/n8P13rEyvy6vPFmPaqUWAfbOZpk.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/ylrd1QeNvaRXSmXwDLqhaGJ6S9K.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/ylrd1QeNvaRXSmXwDLqhaGJ6S9K.jpg",
+     "providers": [
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel"
+     ],
+     "trailer": "xyNVTkemjgQ"
+    },
+    {
+     "id": 36373,
+     "title": "M",
+     "year": "1951",
+     "release_date": "1951-03-01",
+     "overview": "Un criminal cuyas víctimas son niños es perseguido incansablemente por la policía, pero también por el mundo del hampa. Remake de la impresionante película de Fritz Lang de 1931",
+     "vote_average": 6.5,
+     "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/jJWNGF5FxbKyk8EyH4Ad8FA0WK.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
+     "providers": [],
+     "trailer": "IovfalMQ6lQ"
+    },
+    {
+     "id": 587986,
+     "title": "Ventajas de viajar en tren",
+     "year": "2019",
+     "release_date": "2019-11-08",
+     "overview": "Después de internar a su trastornado marido en un remoto hospital psiquiátrico, la editora de libros Helga Pato regresa a casa en tren, donde conoce a un hombre misterioso que dice ser psiquiatra.",
+     "vote_average": 6.5,
+     "genres": [
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/6C8uJnxoBZVYY7iueExVL423RLI.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "FgS_tWjkLN4"
+    },
+    {
+     "id": 1084409,
+     "title": "Talento para matar",
+     "year": "2026",
+     "release_date": "2026-10-23",
+     "overview": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
+     "vote_average": 7.2,
      "genres": [
       "Suspense",
       "Drama",
       "Crimen"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/v7uKmQv99HmeObubOTcGlJLpfsX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rovH7UG8HOytV1lebx8R7DmL2xX.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Filmin",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "vrFXARH__0E"
+     "poster": "https://image.tmdb.org/t/p/w342/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+     "providers": [],
+     "trailer": "2AMYg6UmmjM"
     },
     {
-     "id": 28663,
-     "title": "La fugitiva",
+     "id": 30014,
+     "title": "La casa del río",
      "year": "1950",
-     "release_date": "1950-11-10",
-     "overview": "Frank Johnson (Ross Elliott) es testigo de un asesinato mientras pasea una noche a su perro. El inspector Ferris (Robert Keith) le pide que declare ante el gran jurado, pero Frank decide huir. Su mujer, Eleanor (Ann Sheridan), que además piensa que en realidad huye de un matrimonio fracasado, obtiene la ayuda de un periodista, Danny Leggett (Dennis O'Keefe), para localizar a su marido. Pero ellos no son los únicos que le están buscando...",
+     "release_date": "1950-03-23",
+     "overview": "Stephen Byrne, un escritor fracasado, aprovechando la ausencia de su mujer, intenta seducir a una criada, a la que mata involuntariamente. A continuación convence a su hermano para que le ayude a deshacerse del cadáver. (FILMAFFINITY)",
      "vote_average": 6.8,
      "genres": [
       "Suspense",
       "Crimen",
-      "Misterio"
+      "Drama"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/6wp0FpyQvYVphtUSvANiCarawop.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/4vRFZeIcstzgRKLdhwxpbjD2ZHC.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/4vRFZeIcstzgRKLdhwxpbjD2ZHC.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/yvHfKSDYIxRVDpOnM3yqOjtnTzK.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/yQDWlXBCECuRASzegi3LfPx8riX.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/yQDWlXBCECuRASzegi3LfPx8riX.jpg",
      "providers": [
       "Filmin",
-      "fuboTV",
-      "Artiflix"
+      "MUBI",
+      "MUBI Amazon Channel"
      ],
-     "trailer": "3Uck_n3b7gc"
+     "trailer": ""
     },
     {
-     "id": 28297,
-     "title": "Fuerza bruta",
-     "year": "1947",
-     "release_date": "1947-07-16",
-     "overview": "Tras los muros de la penitenciaría Westgate imperan la violencia y el miedo. El capitán Munsey, alcaide de la prisión, mantiene hacinados a los convictos sometiéndoles a constantes torturas y vejaciones. Joe Collins y sus compañeros de celda, hartos de la situación, deciden organizar una fuga. Un plan temerario con muchas posibilidades de acabar en un baño de sangre.",
-     "vote_average": 7.3,
+     "id": 651589,
+     "title": "Hasta el cielo",
+     "year": "2020",
+     "release_date": "2020-12-18",
+     "overview": "El día que Ángel habló con Estrella en aquella discoteca, su vida cambió para siempre. Tras una pelea con Poli, el posesivo novio de la chica, éste descubre que Ángel tiene talento para meterse en problemas y, lo más importante, para salir de ellos. Por eso, le anima a unirse a una banda de atracadores que tiene en jaque a toda la policía de Madrid. Ángel comienza a escalar rápidamente en una pirámide de atracos, dinero negro, negocios turbios y abogados corruptos que le llevarán a ser acorralado por Duque, un incansable detective que no parará hasta acabar con su carrera. Desoyendo los consejos de su gente, Ángel consigue ascender hasta convertirse en el protegido de Rogelio, uno de los tipos que controla el mercado negro de la ciudad. Con éste y Sole, hija del capo, Ángel descubrirá que el precio del poder es alto y que pronto tendrá que decidir entre su futuro como atracador y el amor de su vida, Estrella.",
+     "vote_average": 6.1,
      "genres": [
-      "Crimen",
+      "Acción",
       "Drama",
       "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/x7UxipX2gWPYBAwAGAYtQScvyYP.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aJcr2XzbFt2jqKtCnlw9Po1ZA2f.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7kEMRnWw5zZaXU0xbZmnOKTdgoM.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/4wBsYozsXBlG7Lx4NO7ycDWnnUs.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vx4bevtt3ZVgezPZsuiVxm90l5E.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vx4bevtt3ZVgezPZsuiVxm90l5E.jpg",
      "providers": [
-      "Artiflix"
+      "Netflix",
+      "Netflix Standard with Ads"
      ],
-     "trailer": "uTn6pHKVpNc"
+     "trailer": "I-wlmGEXJAM"
     },
     {
-     "id": 44902,
-     "title": "Pasos en la niebla",
-     "year": "1955",
-     "release_date": "1955-09-14",
-     "overview": "Inglaterra Victoriana, siglo XIX. Una chica bastante ambiciosa (Jean Simmons) trabaja como sirvienta en la sombría mansión de un inquietante aristócrata (Stewart Granger). Cuando la mujer de éste muere, la criada empieza a sospechar del señor y acaba chantajeándolo, a pesar de que con su actitud está corriendo un grave peligro.",
-     "vote_average": 7,
-     "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2SuqVGEaRNitBjpSsXhIY2s8SPw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/in7cgT30mjG10Fnt18QleQhMZtW.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/6ymykmdK2z04a8bD3jLmT4ZpjKv.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "kceqv4Yu1sU"
-    },
-    {
-     "id": 1464374,
-     "title": "Los Tigres",
-     "year": "2025",
-     "release_date": "2025-10-31",
-     "overview": "Antonio y Estrella son hermanos buzos. Él trabaja en obras marítimas, ella estudia la vida submarina y le asiste. Su precaria economía podría mejorar tras encontrar cocaína oculta en el casco de un barco fondeado en Huelva.",
+     "id": 127521,
+     "title": "6 balas",
+     "year": "2012",
+     "release_date": "2012-09-11",
+     "overview": "El veterano mercenario Samson Gaul sabe que en el fragor de la batalla cada bala cuenta. Cuando sus acciones dieron como resultado la muerte de víctimas indefensas se retiró pero ahora es la última esperanza de Andrew Fayden un padre desesperado. Fayden sabe luchar pero solo no está preparado para encontrar a su hija en las corruptas calles de un país extranjero. Juntos, ambos guerreros, no se detendrán ante nada para destrozar la red criminal que se aprovecha de los inocentes.",
      "vote_average": 6.3,
      "genres": [
       "Suspense",
+      "Acción",
       "Crimen"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/etJ74W3D9ZdpIk67dRSmC0akhjm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/ebrd6JoIAu7r8dCiI2Hze2DKGvv.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/ebrd6JoIAu7r8dCiI2Hze2DKGvv.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total "
-     ],
-     "trailer": "xzSlunZIfPA"
+     "poster": "https://image.tmdb.org/t/p/w342/1ArlTk9TosvIJVmy9fwpD9XFRkw.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/zQXo8qMCd0Oial7Ped5746uHR7N.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/zQXo8qMCd0Oial7Ped5746uHR7N.jpg",
+     "providers": [],
+     "trailer": "ioIknR8KQmk"
     },
     {
-     "id": 26712,
-     "title": "Sin conciencia",
-     "year": "1951",
-     "release_date": "1951-02-24",
-     "overview": "Después de años de investigación, el ayudante del fiscal del distrito Martin Ferguson ha logrado construir una acusación sólida contra un escurridizo gangster cuyo principal lugarteniente está a punto de testificar.",
-     "vote_average": 7.1,
+     "id": 1659087,
+     "title": "180",
+     "year": "2026",
+     "release_date": "2026-04-16",
+     "overview": "Un inesperado incidente de tráfico deja a su hijo en estado crítico. El padre, enfurecido, se adentra en una oscura espiral de confusión emocional y venganza.",
+     "vote_average": 5.9,
      "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/w3sW8NAO33Yxn1fzWPCA40S8wCr.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/34WzsXWrGjVKVD1C9zyB0bs5e6q.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/34WzsXWrGjVKVD1C9zyB0bs5e6q.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Filmin",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "tOpJGv9RLFU"
-    },
-    {
-     "id": 1215185,
-     "title": "La infiltrada",
-     "year": "2024",
-     "release_date": "2024-10-11",
-     "overview": "País Vasco, España, finales de los años noventa. Una joven policía consigue infiltrarse en la despiadada banda terrorista ETA.",
-     "vote_average": 7.1,
-     "genres": [
-      "Drama",
+      "Suspense",
       "Crimen",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/4nNuv41aosADsoQYYJDg7Y829YK.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "jHtGZS-TFOI"
+    },
+    {
+     "id": 20482,
+     "title": "La ciudad desnuda",
+     "year": "1948",
+     "release_date": "1948-03-04",
+     "overview": "Dos detectives de la ciudad de Nueva York investigan la muerte de una atractiva joven.\r El aparente suicidio resulta ser un asesinato.",
+     "vote_average": 7.2,
+     "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio",
       "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/xnME9c2PEtYGBDPO4lZXAVeEu0G.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aJ3tiwuqRWgjvMonTC8499BCBi4.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/q6eSjGQVt97jClKgub0EXGiJ7EB.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/s0VcXwpnW0oTpvk893HfyGBuT12.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/yjEoHzWo4O8tTa7lrVNv2okVkLz.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/yjEoHzWo4O8tTa7lrVNv2okVkLz.jpg",
      "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "HBO Max Amazon Channel"
+      "Filmin",
+      "Artiflix"
      ],
-     "trailer": "7fEmGjV0LXc"
+     "trailer": "-RN_BvyNpS8"
+    },
+    {
+     "id": 862552,
+     "title": "El asesino del ritual",
+     "year": "2023",
+     "release_date": "2023-03-09",
+     "overview": "Un detective al borde de la jubilación se une a un profesor de estudios africanos para localizar a un asesino en serie que está realizando la antigua práctica de magia negra de Muti.",
+     "vote_average": 5.8,
+     "genres": [
+      "Misterio",
+      "Suspense",
+      "Acción",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/dv1V0r6p9PeaOZlvaITDhTTyVKs.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
+     "providers": [],
+     "trailer": "DIa__DpZX9U"
+    },
+    {
+     "id": 20637,
+     "title": "Pánico",
+     "year": "2000",
+     "release_date": "2000-12-01",
+     "overview": "Alex está pasando por una crisis de mediana edad y se ha convertido en un momento muy difícil para él. Su matrimonio está luchando, está preocupado por su hijo, y su trabajo de matar gente para su familia se ha convertido en la parte más estresante de su vida. Busca la ayuda de un terapeuta y se encuentra con una mujer en la sala de espera con la que se conecta.",
+     "vote_average": 6.2,
+     "genres": [
+      "Crimen",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/lcZPwn4zCLQWLsFPAk9MrpRskku.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/lcZPwn4zCLQWLsFPAk9MrpRskku.jpg",
+     "providers": [],
+     "trailer": "h6qvVd-jg4Y"
+    },
+    {
+     "id": 950063,
+     "title": "El diablo que conoces",
+     "year": "2022",
+     "release_date": "2022-04-01",
+     "overview": "Después de una vida de problemas,un hombre tiene la oportunidad de cambiar las cosas con el amor y el apoyo de su familia. Mientras trata de hacer lo correcto con los suyos, se encuentra volviendo en espiral hacia el lugar oscuro que pensó haber superado.",
+     "vote_average": 6.7,
+     "genres": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/eyvT9TpBSZsFMSu0TZmvALeocnd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/nlOZpwivEo9BLCrPsNnJeCQDaDs.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/nlOZpwivEo9BLCrPsNnJeCQDaDs.jpg",
+     "providers": [
+      "fuboTV",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "eb_ZpN98pg8"
     }
    ]
   }
@@ -3660,6 +3655,29 @@
     "trailer": "D-n-lqKVr78"
    },
    {
+    "id": 671,
+    "title": "Harry Potter y la piedra filosofal",
+    "year": "2001",
+    "release_date": "2001-11-16",
+    "overview": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+    "vote_average": 7.9,
+    "genres": [
+     "Aventura",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "Movistar Plus+ Ficción Total ",
+     "HBO Max",
+     "Amazon Prime Video with Ads",
+     "HBO Max Amazon Channel"
+    ],
+    "trailer": "WE4AJuIvG1Y"
+   },
+   {
     "id": 1551025,
     "title": "Guardaespaldas por navidad",
     "year": "2026",
@@ -3701,24 +3719,28 @@
     "trailer": "VfBCYaGu7Ts"
    },
    {
-    "id": 1570488,
-    "title": "La razón de estar contigo: Una Navidad perfecta",
-    "year": "2026",
-    "release_date": "2026-11-04",
-    "overview": "Una urgencia médica separa a la familia Goss y Winstead, su fiel perro, hará todo lo posible por reunirlos de nuevo antes de Nochebuena.",
-    "vote_average": 7,
+    "id": 1581,
+    "title": "The Holiday (Vacaciones)",
+    "year": "2006",
+    "release_date": "2006-12-05",
+    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "vote_average": 7.1,
     "genres": [
      "Comedia",
-     "Drama"
+     "Romance"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
     "providers": [
      "Netflix",
-     "Netflix Standard with Ads"
+     "Amazon Prime Video",
+     "SkyShowtime",
+     "Amazon Prime Video with Ads",
+     "AMC Channels Amazon Channel",
+     "Sky Showtime Amazon Channel"
     ],
-    "trailer": "L18ih13Bf-U"
+    "trailer": "8j9RVBBMHLU"
    },
    {
     "id": 8871,
@@ -3749,28 +3771,24 @@
     "trailer": "SL0YugjtkiI"
    },
    {
-    "id": 1581,
-    "title": "The Holiday (Vacaciones)",
-    "year": "2006",
-    "release_date": "2006-12-05",
-    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-    "vote_average": 7.1,
+    "id": 1570488,
+    "title": "La razón de estar contigo: Una Navidad perfecta",
+    "year": "2026",
+    "release_date": "2026-11-04",
+    "overview": "Una urgencia médica separa a la familia Goss y Winstead, su fiel perro, hará todo lo posible por reunirlos de nuevo antes de Nochebuena.",
+    "vote_average": 7,
     "genres": [
      "Comedia",
-     "Romance"
+     "Drama"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
     "providers": [
      "Netflix",
-     "Amazon Prime Video",
-     "SkyShowtime",
-     "Amazon Prime Video with Ads",
-     "AMC Channels Amazon Channel",
-     "Sky Showtime Amazon Channel"
+     "Netflix Standard with Ads"
     ],
-    "trailer": "8j9RVBBMHLU"
+    "trailer": "L18ih13Bf-U"
    },
    {
     "id": 360920,
@@ -3799,6 +3817,30 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "_UOh0UX3alI"
+   },
+   {
+    "id": 508,
+    "title": "Love Actually",
+    "year": "2003",
+    "release_date": "2003-09-07",
+    "overview": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+    "vote_average": 7.1,
+    "genres": [
+     "Comedia",
+     "Romance",
+     "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "Movistar Plus+",
+     "Movistar Plus+ Ficción Total ",
+     "Filmin",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "r3mJrSA1x5s"
    },
    {
     "id": 845781,
@@ -3848,30 +3890,6 @@
     "trailer": "4XkHPphBN_Q"
    },
    {
-    "id": 508,
-    "title": "Love Actually",
-    "year": "2003",
-    "release_date": "2003-09-07",
-    "overview": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-    "vote_average": 7.1,
-    "genres": [
-     "Comedia",
-     "Romance",
-     "Drama"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "Movistar Plus+",
-     "Movistar Plus+ Ficción Total ",
-     "Filmin",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "r3mJrSA1x5s"
-   },
-   {
     "id": 899112,
     "title": "Noche de paz",
     "year": "2022",
@@ -3887,32 +3905,6 @@
     "fondo": "https://image.tmdb.org/t/p/original/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
     "providers": [],
     "trailer": "MUDqcnalsLg"
-   },
-   {
-    "id": 10719,
-    "title": "Elf",
-    "year": "2003",
-    "release_date": "2003-11-07",
-    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
-    "vote_average": 6.7,
-    "genres": [
-     "Comedia",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Disney Plus",
-     "fuboTV",
-     "Netflix Standard with Ads",
-     "Tivify",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "14o38xfHlXc"
    }
   ],
   "romance": [
@@ -4105,6 +4097,25 @@
     "trailer": "HK0FizurLk0"
    },
    {
+    "id": 40096,
+    "title": "O Auto da Compadecida",
+    "year": "2000",
+    "release_date": "2000-09-15",
+    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
+    "vote_average": 8.4,
+    "genres": [
+     "Comedia",
+     "Drama",
+     "Fantasía",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "providers": [],
+    "trailer": "wDVdgnhiNlY"
+   },
+   {
     "id": 378064,
     "title": "A Silent Voice",
     "year": "2016",
@@ -4124,25 +4135,6 @@
      "Crunchyroll Amazon Channel"
     ],
     "trailer": "JLixtembASE"
-   },
-   {
-    "id": 40096,
-    "title": "O Auto da Compadecida",
-    "year": "2000",
-    "release_date": "2000-09-15",
-    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
-    "vote_average": 8.4,
-    "genres": [
-     "Comedia",
-     "Drama",
-     "Fantasía",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "providers": [],
-    "trailer": "wDVdgnhiNlY"
    },
    {
     "id": 696374,
@@ -4211,8 +4203,8 @@
     "Ciencia ficción"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "fondo": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
    "providers": [],
    "trailer": "WGOv9Pzh9cE",
    "rating": 3,

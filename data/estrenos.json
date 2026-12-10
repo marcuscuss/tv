@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T11:42:38.716Z",
+ "actualizado": "2026-12-10T03:21:12.240Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "id": 1437511,
-   "title": "Como robar un banco",
+   "title": "Cómo robar un banco",
    "release_date": "2026-11-13",
    "overview": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
    "vote_average": 6.4,
@@ -92,7 +92,7 @@
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
    "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 6.8,
+   "vote_average": 6.7,
    "genres": [
     "Acción",
     "Comedia"
@@ -166,10 +166,10 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
    "providers": [],
    "trailer": "bRMu8S6FQ9c",
-   "fondo": "https://image.tmdb.org/t/p/original/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
   },
   {
    "id": 1514026,
@@ -210,7 +210,7 @@
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 7.9,
+   "vote_average": 8,
    "genres": [
     "Comedia",
     "Drama"
@@ -294,6 +294,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
+   "id": 1241803,
+   "title": "Los miserables",
+   "release_date": "2026-11-06",
+   "overview": "",
+   "vote_average": 7,
+   "genres": [
+    "Historia",
+    "Romance",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+   "providers": [],
+   "trailer": "PyBTjrK43Hg",
+   "fondo": "https://image.tmdb.org/t/p/original/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg"
+  },
+  {
    "id": 1506401,
    "title": "El niño",
    "release_date": "2026-11-13",
@@ -325,22 +342,6 @@
    "providers": [],
    "trailer": "7YpuMymmiJ8",
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
-  },
-  {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 6.1,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   }
  ],
  "upcoming": [
@@ -382,7 +383,7 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 0,
+   "vote_average": 7.3,
    "genres": [
     "Ciencia ficción",
     "Aventura"
@@ -392,6 +393,21 @@
    "providers": [],
    "trailer": "qdfXYN5kMBY",
    "fondo": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+  },
+  {
+   "id": 1315657,
+   "title": "Cartas de estado",
+   "release_date": "2026-12-18",
+   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+   "vote_average": 7,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+   "providers": [],
+   "trailer": "WcXLKPI-Yb4",
+   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
   },
   {
    "id": 539745,
@@ -411,21 +427,6 @@
    "providers": [],
    "trailer": "X1b6_699HqY",
    "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
-  },
-  {
-   "id": 1315657,
-   "title": "Cartas de estado",
-   "release_date": "2026-12-18",
-   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
-   "vote_average": 7,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
-   "providers": [],
-   "trailer": "WcXLKPI-Yb4",
-   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
   },
   {
    "id": 1277047,
@@ -484,7 +485,7 @@
    "title": "Sucederá esta noche",
    "release_date": "2026-12-25",
    "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.1,
+   "vote_average": 6.3,
    "genres": [
     "Drama",
     "Romance",
@@ -501,7 +502,7 @@
    "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
    "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
-   "vote_average": 6.5,
+   "vote_average": 6,
    "genres": [
     "Animación",
     "Acción",
@@ -531,6 +532,22 @@
    ],
    "trailer": "gQQdv9k6t0w",
    "fondo": "https://image.tmdb.org/t/p/original/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg"
+  },
+  {
+   "id": 1300610,
+   "title": "Oca",
+   "release_date": "2026-12-25",
+   "overview": "",
+   "vote_average": 0,
+   "genres": [
+    "Comedia",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
+   "providers": [],
+   "trailer": "Cwp1_t25ljg",
+   "fondo": "https://image.tmdb.org/t/p/original/ualI43I6fttjofqJcw4Ihj9gD0K.jpg"
   },
   {
    "id": 1300926,
@@ -634,7 +651,7 @@
    "title": "Ink. El escándalo es noticia",
    "release_date": "2027-01-06",
    "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-   "vote_average": 4.3,
+   "vote_average": 5.5,
    "genres": [
     "Drama",
     "Historia"
@@ -660,22 +677,6 @@
    "providers": [],
    "trailer": "4oO6XEVQARQ",
    "fondo": "https://image.tmdb.org/t/p/original/gPTHVWTLHq8i2KwfGnJpgvcU4Sw.jpg"
-  },
-  {
-   "id": 1318864,
-   "title": "Un hombre de nuestro tiempo",
-   "release_date": "2027-01-06",
-   "overview": "Septiembre de 1940, se instaura el régimen de Pétain. Henri Marre, de 49 años, llega a Vichy sin dinero ni contactos, lejos de su mujer y sus hijos. Ve en la nueva administración la oportunidad de ocupar por fin el lugar que cree merecer. En su maleta lleva su tratado político autopublicado, Notre Salut, donde defiende sus convicciones patrióticas y sus métodos de ingeniero; su credo es “ganar en eficacia” para sacar a Francia de la debacle. Pero quizá Henri, ante todo, intenta huir de su propia debacle.",
-   "vote_average": 6.5,
-   "genres": [
-    "Historia",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
-   "providers": [],
-   "trailer": "ZbgC0LKrAFY",
-   "fondo": "https://image.tmdb.org/t/p/original/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg"
   }
  ],
  "region": "ES"
