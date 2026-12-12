@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:25:16.324Z",
+ "actualizado": "2026-12-12T09:46:52.145Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -79,10 +79,11 @@
    "genres": [
     "Acción",
     "Aventura",
+    "Fantasía",
     "Drama"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
    "providers": [],
    "trailer": "tPf0_b026Ck",
    "fondo": "https://image.tmdb.org/t/p/original/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg"
@@ -141,7 +142,7 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 7,
+   "vote_average": 7.1,
    "genres": [
     "Comedia",
     "Romance"
@@ -222,6 +223,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/64VAgcAtGHBccnBQBur1Z2HRLAC.jpg"
   },
   {
+   "id": 1241803,
+   "title": "Los miserables",
+   "release_date": "2026-11-06",
+   "overview": "",
+   "vote_average": 7,
+   "genres": [
+    "Historia",
+    "Romance",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+   "providers": [],
+   "trailer": "PyBTjrK43Hg",
+   "fondo": "https://image.tmdb.org/t/p/original/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg"
+  },
+  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -246,7 +264,7 @@
    "title": "Fatherland",
    "release_date": "2026-12-04",
    "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7.1,
+   "vote_average": 7,
    "genres": [
     "Drama",
     "Historia"
@@ -275,23 +293,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
-   "id": 1241803,
-   "title": "Los miserables",
-   "release_date": "2026-11-06",
-   "overview": "",
-   "vote_average": 7,
-   "genres": [
-    "Historia",
-    "Romance",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
-   "providers": [],
-   "trailer": "PyBTjrK43Hg",
-   "fondo": "https://image.tmdb.org/t/p/original/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg"
-  },
-  {
    "id": 1240889,
    "title": "Adolescencia, sexo y muerte en campamento Miasma",
    "release_date": "2026-11-20",
@@ -309,23 +310,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg"
   },
   {
-   "id": 1506401,
-   "title": "El niño",
-   "release_date": "2026-11-13",
-   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.6,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-   "providers": [
-    "Netflix"
-   ],
-   "trailer": "vsXs3Km6UDw",
-   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
-  },
-  {
    "id": 1433583,
    "title": "Oro sin ley",
    "release_date": "2026-11-27",
@@ -340,9 +324,44 @@
    "providers": [],
    "trailer": "7YpuMymmiJ8",
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
+  },
+  {
+   "id": 822653,
+   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+   "release_date": "2026-11-27",
+   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
+   "vote_average": 7.8,
+   "genres": [
+    "Animación",
+    "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+   "providers": [],
+   "trailer": "xfniSyRH-CM",
+   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   }
  ],
  "upcoming": [
+  {
+   "id": 1003596,
+   "title": "Vengadores: Doomsday",
+   "release_date": "2026-12-17",
+   "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+   "vote_average": 7.2,
+   "genres": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+   "providers": [],
+   "trailer": "Za9hdie_SPg",
+   "fondo": "https://image.tmdb.org/t/p/original/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+  },
   {
    "id": 1717243,
    "title": "Cowboy de Ojitos Tristes",
@@ -360,28 +379,11 @@
    "fondo": "https://image.tmdb.org/t/p/original/mrMRywM8B1oQeumWLz8fUF4X53g.jpg"
   },
   {
-   "id": 1003596,
-   "title": "Vengadores: Doomsday",
-   "release_date": "2026-12-18",
-   "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 7.4,
-   "genres": [
-    "Ciencia ficción",
-    "Acción",
-    "Aventura"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
-   "providers": [],
-   "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-  },
-  {
    "id": 1170608,
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 5.5,
+   "vote_average": 5.1,
    "genres": [
     "Ciencia ficción",
     "Aventura"
@@ -420,7 +422,7 @@
     "Familia",
     "Ciencia ficción"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/aAGTQgOJbXG4L3qIlWQl1KFu90t.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/2pZw1vBF3zN4fadfCYbINyXiGop.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
    "providers": [],
    "trailer": "X1b6_699HqY",
@@ -466,13 +468,13 @@
    "title": "Sucederá esta noche",
    "release_date": "2026-12-25",
    "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.4,
+   "vote_average": 6.2,
    "genres": [
     "Drama",
     "Romance",
     "Comedia"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
    "providers": [],
    "trailer": "",
@@ -570,7 +572,7 @@
    "title": "Cobarde",
    "release_date": "2027-01-01",
    "overview": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
-   "vote_average": 7.6,
+   "vote_average": 7.5,
    "genres": [
     "Drama",
     "Romance",
@@ -649,7 +651,7 @@
    "title": "Ink. El escándalo es noticia",
    "release_date": "2027-01-06",
    "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-   "vote_average": 6.5,
+   "vote_average": 6.8,
    "genres": [
     "Drama",
     "Historia"
