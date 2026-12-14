@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T21:57:31.774Z",
+ "actualizado": "2026-12-14T14:32:53.286Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -122,6 +122,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
   },
   {
+   "id": 1400336,
+   "title": "Ahora los suegros son ellos",
+   "release_date": "2026-11-27",
+   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+   "vote_average": 7,
+   "genres": [
+    "Comedia",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "providers": [],
+   "trailer": "j0MROuSV-pA",
+   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+  },
+  {
    "id": 1078446,
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
@@ -138,20 +154,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
   },
   {
-   "id": 1400336,
-   "title": "Ahora los suegros son ellos",
-   "release_date": "2026-11-27",
-   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+   "id": 1241803,
+   "title": "Los miserables",
+   "release_date": "2026-11-06",
+   "overview": "",
    "vote_average": 7,
    "genres": [
-    "Comedia",
-    "Romance"
+    "Historia",
+    "Romance",
+    "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
    "providers": [],
-   "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+   "trailer": "PyBTjrK43Hg",
+   "fondo": "https://image.tmdb.org/t/p/original/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg"
   },
   {
    "id": 1585239,
@@ -189,23 +206,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
   },
   {
-   "id": 1241803,
-   "title": "Los miserables",
-   "release_date": "2026-11-06",
-   "overview": "",
-   "vote_average": 7,
-   "genres": [
-    "Historia",
-    "Romance",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
-   "providers": [],
-   "trailer": "PyBTjrK43Hg",
-   "fondo": "https://image.tmdb.org/t/p/original/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg"
-  },
-  {
    "id": 891621,
    "title": "Wild Horse Nine",
    "release_date": "2026-11-13",
@@ -221,23 +221,6 @@
    "providers": [],
    "trailer": "kqxuamKxRTo",
    "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
-  },
-  {
-   "id": 1514026,
-   "title": "Buddy",
-   "release_date": "2026-11-16",
-   "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-   "vote_average": 6.7,
-   "genres": [
-    "Terror",
-    "Comedia",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
-   "providers": [],
-   "trailer": "bj7LulOkqUM",
-   "fondo": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg"
   },
   {
    "id": 841,
@@ -258,6 +241,23 @@
    ],
    "trailer": "mtLd5CWuwbo",
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
+  },
+  {
+   "id": 1514026,
+   "title": "Buddy",
+   "release_date": "2026-11-16",
+   "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
+   "vote_average": 6.7,
+   "genres": [
+    "Terror",
+    "Comedia",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+   "providers": [],
+   "trailer": "bj7LulOkqUM",
+   "fondo": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg"
   },
   {
    "id": 1437696,
@@ -297,7 +297,7 @@
    "title": "I Want Your Sex",
    "release_date": "2026-12-04",
    "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-   "vote_average": 5.9,
+   "vote_average": 5.8,
    "genres": [
     "Comedia",
     "Suspense",
@@ -305,9 +305,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [
-    "fuboTV"
-   ],
+   "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -330,20 +328,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
-   "id": 1433583,
-   "title": "Oro sin ley",
-   "release_date": "2026-11-27",
-   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-   "vote_average": 7,
+   "id": 1506401,
+   "title": "El niño",
+   "release_date": "2026-11-13",
+   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+   "vote_average": 7.6,
    "genres": [
-    "Drama",
-    "Suspense"
+    "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-   "providers": [],
-   "trailer": "7YpuMymmiJ8",
-   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+   "providers": [
+    "Netflix"
+   ],
+   "trailer": "vsXs3Km6UDw",
+   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
   }
  ],
  "upcoming": [
@@ -352,7 +351,7 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 7.6,
+   "vote_average": 7.8,
    "genres": [
     "Ciencia ficción",
     "Acción",
@@ -385,7 +384,7 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 5.3,
+   "vote_average": 5.6,
    "genres": [
     "Ciencia ficción",
     "Aventura"
@@ -488,7 +487,7 @@
    "title": "Sucederá esta noche",
    "release_date": "2026-12-25",
    "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.1,
+   "vote_average": 6.2,
    "genres": [
     "Drama",
     "Romance",
