@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T14:32:53.286Z",
+ "actualizado": "2026-12-15T14:11:05.276Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -24,7 +24,7 @@
    "title": "Cómo robar un banco",
    "release_date": "2026-11-13",
    "overview": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-   "vote_average": 6.6,
+   "vote_average": 6.7,
    "genres": [
     "Acción",
     "Crimen",
@@ -52,25 +52,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
   },
   {
-   "id": 1538497,
-   "title": "Hechizo: Bienvenidos a Hexe",
-   "release_date": "2026-11-27",
-   "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-   "vote_average": 6.4,
-   "genres": [
-    "Animación",
-    "Aventura",
-    "Fantasía",
-    "Familia",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-   "providers": [],
-   "trailer": "wkr5TpxKOTw",
-   "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-  },
-  {
    "id": 656908,
    "title": "Ramayana: El Nacimiento de una Leyenda",
    "release_date": "2026-11-06",
@@ -87,6 +68,25 @@
    "providers": [],
    "trailer": "tPf0_b026Ck",
    "fondo": "https://image.tmdb.org/t/p/original/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg"
+  },
+  {
+   "id": 1538497,
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "release_date": "2026-11-27",
+   "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+   "vote_average": 6.5,
+   "genres": [
+    "Animación",
+    "Aventura",
+    "Fantasía",
+    "Familia",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+   "providers": [],
+   "trailer": "wkr5TpxKOTw",
+   "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
    "id": 1381071,
@@ -184,7 +184,7 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/megaft44gjiiDm7KD074VsjXY4Q.jpg",
    "providers": [],
    "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/megaft44gjiiDm7KD074VsjXY4Q.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg"
   },
   {
    "id": 1117898,
@@ -223,6 +223,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
   },
   {
+   "id": 1514026,
+   "title": "Buddy",
+   "release_date": "2026-11-16",
+   "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
+   "vote_average": 6.7,
+   "genres": [
+    "Terror",
+    "Comedia",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+   "providers": [],
+   "trailer": "bj7LulOkqUM",
+   "fondo": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg"
+  },
+  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -241,23 +258,6 @@
    ],
    "trailer": "mtLd5CWuwbo",
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
-  },
-  {
-   "id": 1514026,
-   "title": "Buddy",
-   "release_date": "2026-11-16",
-   "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-   "vote_average": 6.7,
-   "genres": [
-    "Terror",
-    "Comedia",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
-   "providers": [],
-   "trailer": "bj7LulOkqUM",
-   "fondo": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg"
   },
   {
    "id": 1437696,
@@ -351,17 +351,17 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 7.8,
+   "vote_average": 7.6,
    "genres": [
     "Ciencia ficción",
     "Acción",
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
   },
   {
    "id": 1717243,
@@ -384,7 +384,7 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 5.6,
+   "vote_average": 5.7,
    "genres": [
     "Ciencia ficción",
     "Aventura"
@@ -465,6 +465,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
   },
   {
+   "id": 1499546,
+   "title": "Sucederá esta noche",
+   "release_date": "2026-12-25",
+   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+   "vote_average": 6.3,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+   "providers": [],
+   "trailer": "TPJgDh_ZU4Y",
+   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
+  },
+  {
    "id": 1777750,
    "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
@@ -483,28 +500,11 @@
    "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
   },
   {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
-   "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.2,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
-  },
-  {
    "id": 1157869,
    "title": "Historias paralelas",
    "release_date": "2026-12-25",
    "overview": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
-   "vote_average": 5.8,
+   "vote_average": 5.9,
    "genres": [
     "Drama",
     "Suspense",
@@ -635,7 +635,7 @@
    "title": "Ink. El escándalo es noticia",
    "release_date": "2027-01-06",
    "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-   "vote_average": 6.9,
+   "vote_average": 6.1,
    "genres": [
     "Drama",
     "Historia"
