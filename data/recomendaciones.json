@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:43:09.100Z",
+ "actualizado": "2026-12-16T21:15:35.936Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -74,28 +74,6 @@
      "trailer": "pE3yR8bZ1pY"
     },
     {
-     "id": 666750,
-     "title": "Dragonheart: Vengeance",
-     "year": "2021",
-     "release_date": "2021-03-01",
-     "overview": "Lukas, un verde agricultor cuya descendientes es asesinada por salvajes guerreros, se embarca en una divagación épica en averiguación de vendetta, formando un trío inasequible con un dragón majestuoso y un soldado fanfarrón llamado Darius.",
-     "vote_average": 6.9,
-     "genres": [
-      "Fantasía",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/mPGAlXyPH21qg38GF1Ydd0xDg7B.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/mUhPYDfXm8F6wdFifDLl8E2jUpu.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/mUhPYDfXm8F6wdFifDLl8E2jUpu.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "SkyShowtime",
-      "Sky Showtime Amazon Channel"
-     ],
-     "trailer": "GQtt2OKmH5o"
-    },
-    {
      "id": 631939,
      "title": "The Legion",
      "year": "2020",
@@ -128,9 +106,7 @@
      "poster": "https://image.tmdb.org/t/p/w342/7vwtQwywduJfG50SrxlhalpXsUx.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/8DERcGzJ8ObUo52rCQD0bgAX85T.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/8DERcGzJ8ObUo52rCQD0bgAX85T.jpg",
-     "providers": [
-      "fuboTV"
-     ],
+     "providers": [],
      "trailer": "lpUb4tBnWPA"
     },
     {
@@ -170,6 +146,25 @@
      "trailer": "2uU_EoIj3tw"
     },
     {
+     "id": 31510,
+     "title": "Ben-Hur",
+     "year": "1925",
+     "release_date": "1925-12-25",
+     "overview": "En los años del Imperio Romano del reinado de Augusto y su sucesor Tiberio, Judá Ben-Hur, hijo de una familia noble de Jerusalén, y Mesala, tribuno romano que dirige los ejércitos de ocupación, se han convertido en enemigos irreconciliables. Acusado de atentar contra la vida del nuevo gobernador romano, Mesala le encarcela junto a su familia. Cuando se llevan a Ben-Hur a galeras, un joven llamado Jesús de Nazaret se apiada de él y le da de beber.",
+     "vote_average": 7.3,
+     "genres": [
+      "Aventura",
+      "Drama",
+      "Romance",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/x65AGnMC5gS1VVf6BKbhJMQ3F6t.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/e7ooaJr9DbLIubHOycjoXG47F2S.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/e7ooaJr9DbLIubHOycjoXG47F2S.jpg",
+     "providers": [],
+     "trailer": "ftxWZZQs-j4"
+    },
+    {
      "id": 184315,
      "title": "Hércules",
      "year": "2014",
@@ -188,6 +183,26 @@
       "MGM Plus Amazon Channel"
      ],
      "trailer": "M0w2jr3ftHU"
+    },
+    {
+     "id": 33257,
+     "title": "Fando y Lis",
+     "year": "1972",
+     "release_date": "1972-06-08",
+     "overview": "Fando y Lis (1968), ópera prima de Alejandro Jodorowsky basada en la obra de Fernando Arrabal, es un drama surrealista y de teatro del absurdo que narra el viaje de una pareja por encontrar la mítica ciudad de Tar. Fando, inmaduro y a veces violento, transporta a Lis, su amante paralítica, en un trayecto lleno de imágenes grotescas, sadomasoquismo y crítica social. La película es una alegoría sobre el amor tóxico, la dependencia emocional, la búsqueda espiritual inútil y la incomunicación humana.",
+     "vote_average": 6.8,
+     "genres": [
+      "Romance",
+      "Aventura",
+      "Fantasía"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tVDFt994xxqeh04qxCo0jF3q8Jk.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qoEwJ3Z9okEclRrC7Sim4dVAeDy.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/6WJ9njYndZkK6Inee4KMZpNsHvS.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": "a8j8mDbroLc"
     },
     {
      "id": 11527,
@@ -256,26 +271,6 @@
      "trailer": "MQZ7_Uo0OI0"
     },
     {
-     "id": 33257,
-     "title": "Fando y Lis",
-     "year": "1972",
-     "release_date": "1972-06-08",
-     "overview": "Fando y Lis (1968), ópera prima de Alejandro Jodorowsky basada en la obra de Fernando Arrabal, es un drama surrealista y de teatro del absurdo que narra el viaje de una pareja por encontrar la mítica ciudad de Tar. Fando, inmaduro y a veces violento, transporta a Lis, su amante paralítica, en un trayecto lleno de imágenes grotescas, sadomasoquismo y crítica social. La película es una alegoría sobre el amor tóxico, la dependencia emocional, la búsqueda espiritual inútil y la incomunicación humana.",
-     "vote_average": 6.8,
-     "genres": [
-      "Romance",
-      "Aventura",
-      "Fantasía"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/tVDFt994xxqeh04qxCo0jF3q8Jk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qoEwJ3Z9okEclRrC7Sim4dVAeDy.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/6WJ9njYndZkK6Inee4KMZpNsHvS.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "a8j8mDbroLc"
-    },
-    {
      "id": 1911,
      "title": "El guerrero nº 13",
      "year": "1999",
@@ -294,1436 +289,6 @@
       "Disney Plus"
      ],
      "trailer": "RikXt796p2o"
-    }
-   ]
-  },
-  {
-   "titulo": "Porque te gustó Spider-Man: Brand New Day",
-   "base": {
-    "id": 969681,
-    "title": "Spider-Man: Brand New Day"
-   },
-   "items": [
-    {
-     "id": 634649,
-     "title": "Spider-Man: No Way Home",
-     "year": "2021",
-     "release_date": "2021-12-15",
-     "overview": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-     "vote_average": 7.9,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/wngeV2SQk9UllOqZLaBbq16wpy5.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-     "providers": [
-      "Disney Plus",
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "HBO Max",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "Df00ZNYEcAY"
-    },
-    {
-     "id": 102382,
-     "title": "The Amazing Spider-Man 2: El poder de Electro",
-     "year": "2014",
-     "release_date": "2014-04-16",
-     "overview": "Peter Parker lleva una vida muy ocupada, compaginando su tiempo entre su papel como Spider-Man, acabando con los malos, y en el instituto con la persona a la que quiere, Gwen. Peter no ve el momento de graduarse. No ha olvidado la promesa que le hizo al padre de Gwen de protegerla, manteniéndose lejos de ella, pero es una promesa que simplemente no puede cumplir. Las cosas cambiarán para Peter cuando aparece un nuevo villano, Electro, y un viejo amigo, Harry Osborn, regresa, al tiempo que descubre nuevas pistas sobre su pasado.",
-     "vote_average": 6.6,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/8W0mMrmaVdSoLz5LnX61gJOXfEb.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
-     "providers": [
-      "Netflix",
-      "Disney Plus",
-      "fuboTV"
-     ],
-     "trailer": "oMpJJ6GMj68"
-    },
-    {
-     "id": 640146,
-     "title": "Ant-Man y la Avispa: Quantumanía",
-     "year": "2023",
-     "release_date": "2023-02-15",
-     "overview": "La pareja de superhéroes Scott Lang y Hope van Dyne regresa para continuar sus aventuras como Ant-Man y la Avispa. Los dos, junto a los padres de Hope, Hank Pym y Janet van Dyne y la hija de Scott, Cassie Lang, se dedican a explorar el Mundo Cuántico, interactuando con nuevas y extrañas criaturas y embarcándose en una aventura que les llevará más allá de los límites de lo que creían posible.",
-     "vote_average": 6.2,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "G4ZV8qfskfA"
-    },
-    {
-     "id": 580489,
-     "title": "Venom: habrá matanza",
-     "year": "2021",
-     "release_date": "2021-09-30",
-     "overview": "Eddie Brock  y su simbionte Venom todavía están intentando descubrir cómo vivir juntos cuando un preso que está en el corredor de la muerte se infecta con un simbionte propio.",
-     "vote_average": 6.7,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/b0j9rHYpRML7dKm5xw9e97HTDJF.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/eENEf62tMXbhyVvdcXlnQz2wcuT.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Disney Plus",
-      "fuboTV",
-      "Tivify",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "hbfadtw-fjs"
-    },
-    {
-     "id": 271110,
-     "title": "Capitán América: Civil War",
-     "year": "2016",
-     "release_date": "2016-04-27",
-     "overview": "Steve Rogers lidera un nuevo equipo de Vengadores en su esfuerzo por proteger a la humanidad. Tras otro incidente internacional relacionado con los Vengadores que ocasiona daños colaterales, la presión política fuerza a crear un sistema de registro y un cuerpo gubernamental para determinar cuándo se requiere los servicios del equipo. El nuevo status quo divide a los Vengadores mientras intentan salvar al mundo de un nuevo y perverso villano.",
-     "vote_average": 7.5,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/jPPy7tCfglppQo6J9nGwU6UmJ8X.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "6aWYmFCRsEI"
-    },
-    {
-     "id": 298618,
-     "title": "Flash",
-     "year": "2023",
-     "release_date": "2023-06-13",
-     "overview": "Cuando su intento de salvar a su familia altera sin darse cuenta el futuro, Barry Allen queda atrapado en una realidad en la que el General Zod ha regresado y no hay superhéroes a quienes recurrir. Para salvar el mundo en el que se encuentra y regresar al futuro que conoce, la única esperanza de Barry es correr por su vida. Pero, ¿será suficiente hacer el sacrificio máximo para restablecer el universo?",
-     "vote_average": 6.6,
-     "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/gNbZNuZ2fBferjJspfmvnskODGc.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/yF1eOkaYvwiORauRCPWznV9xVvi.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/yF1eOkaYvwiORauRCPWznV9xVvi.jpg",
-     "providers": [
-      "HBO Max",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "mUSFzSvsy8A"
-    },
-    {
-     "id": 447365,
-     "title": "Guardianes de la Galaxia: Volumen 3",
-     "year": "2023",
-     "release_date": "2023-05-03",
-     "overview": "La querida banda de los Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos.",
-     "vote_average": 7.9,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6GkKzdNosVAL7UGgwTtCHSxLQ67.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "FTGm7EexNmw"
-    },
-    {
-     "id": 100402,
-     "title": "Capitán América: El Soldado de Invierno",
-     "year": "2014",
-     "release_date": "2014-03-20",
-     "overview": "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.",
-     "vote_average": 7.7,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6QBRnyvJHD7slOlX6aukvMwcEu.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "jwOp9DLfsqk"
-    },
-    {
-     "id": 283995,
-     "title": "Guardianes de la galaxia Vol. 2",
-     "year": "2017",
-     "release_date": "2017-04-25",
-     "overview": "Continúan las aventuras del equipo en su travesía por los confines del cosmos. Los Guardianes deberán luchar para mantener unida a su nueva familia mientras intentan resolver el misterio de los verdaderos orígenes de Peter Quill. Viejos rivales se convertirán en nuevos aliados, y queridos personajes de los cómics clásicos acudirán en ayuda de nuestros héroes a medida que el universo cinematográfico de Marvel continúa expandiéndose.",
-     "vote_average": 7.6,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/kdg6Y06jfq9FV7qknWNcKLYtBJn.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "ISS-a7b0iHw"
-    },
-    {
-     "id": 141052,
-     "title": "Liga de la Justicia",
-     "year": "2017",
-     "release_date": "2017-11-15",
-     "overview": "Motivado por la fe que había recuperado en la humanidad e inspirado por la acción altruista de Superman, Bruce Wayne recluta la ayuda de su nueva aliada, Diana Prince, para enfrentarse a un enemigo aún mayor. Juntos, Batman y Wonder Woman se mueven rápidamente para intentar encontrar y reclutar un equipo de metahumanos que combata esta nueva amenaza. El problema es que a pesar de la formación de esta liga de héroes sin precedentes (Batman, Wonder Woman, Aquaman, Cyborg y Flash) puede que sea demasiado tarde para salvar el planeta de una amenaza de proporciones catastróficas.",
-     "vote_average": 6.1,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/wUWqnavD8iGZ5F4xXhWlrtEzKjV.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/2nyaeISu2xIxIgZYNpX4UayY8PN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/2nyaeISu2xIxIgZYNpX4UayY8PN.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "bv0v2pmLea8"
-    },
-    {
-     "id": 10138,
-     "title": "Iron Man 2",
-     "year": "2010",
-     "release_date": "2010-04-28",
-     "overview": "El mundo sabe que el multimillonario Tony Stark es Iron Man, el superhéroe enmascarado. Sometido a presiones por parte del gobierno, la prensa y la opinión pública para que comparta su tecnología con el ejército, Tony es reacio a desvelar los secretos de la armadura de Iron Man porque teme que esa información pueda caer en manos indeseables.",
-     "vote_average": 6.9,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "HlOQqg8qy70"
-    },
-    {
-     "id": 24428,
-     "title": "Vengadores",
-     "year": "2012",
-     "release_date": "2012-04-25",
-     "overview": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro.",
-     "vote_average": 8.1,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/ugX4WZJO3jEvTOerctAWJLinujo.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-     "providers": [
-      "Disney Plus",
-      "Tivify"
-     ],
-     "trailer": "HQIiYqOVTWo"
-    },
-    {
-     "id": 246655,
-     "title": "X-Men: Apocalipsis",
-     "year": "2016",
-     "release_date": "2016-05-18",
-     "overview": "Desde los albores de la civilización, fue adorado como un dios. Apocalipsis, el primer y más poderoso mutante del universo X-Men, acumuló los poderes de muchos otros mutantes, convirtiéndose en inmortal e invencible. Pero al despertar tras miles de años, se encuentra desilusionado con el mundo en que se encuentra y decide reclutar un equipo de mutantes poderosos, entre ellos a un descorazonado Magneto, con el fin de limpiar la humanidad y crear una nueva orden mundial, sobre la cual él reinará. A medida que el destino de la tierra está en juego, Raven con la ayuda del Profesor X se unirán junto a un equipo de jóvenes X-Men para detener a su mayor enemigo y salvar así a la humanidad de la destrucción total.",
-     "vote_average": 6.5,
-     "genres": [
-      "Ciencia ficción",
-      "Fantasía",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/i5ET4lACwrb97sdPzmIThieasOk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "4BImDtyAIA0"
-    },
-    {
-     "id": 1452,
-     "title": "Superman Returns",
-     "year": "2006",
-     "release_date": "2006-06-28",
-     "overview": "Tras varios años de misteriosa ausencia, Supermán regresa a la Tierra, pero un viejo enemigo intenta arrebatarle sus poderes. Tratando de proteger al mundo de una destrucción masiva, Supermán emprende una aventura épica de redención que lo lleva desde las profundidades del océano a las regiones más remotas del espacio.",
-     "vote_average": 5.8,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/rtRlig4q4kUO1AzN7o7dzRIqzxI.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/8eRscFbRYl681zDfkjv1jjW1KAA.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/8eRscFbRYl681zDfkjv1jjW1KAA.jpg",
-     "providers": [
-      "Netflix",
-      "Amazon Prime Video",
-      "Netflix Standard with Ads",
-      "Tivify",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "zVCozSQj8TQ"
-    }
-   ]
-  },
-  {
-   "titulo": "Porque te gustó Sundays",
-   "base": {
-    "id": 1443576,
-    "title": "Sundays"
-   },
-   "items": [
-    {
-     "id": 309425,
-     "title": "El poder de la cruz",
-     "year": "2015",
-     "release_date": "2015-03-20",
-     "overview": "Relata la historia de 12 personas, cada una en su propio mundo pero todas con el anhelo de encontrar algo más. Uno de los 12, es un pastor local que es sacudido fuertemente cuando un predicador de la calle lo desafía a vivir realmente su fe. De manera milagrosa, que solo Dios puede orquestar, las vidas de estas 12 personas se cruzan inesperadamente y cada uno de ellos se enfrenta a la pregunta: ¿Crees en el poder del sacrificio de Jesús en la Cruz?.",
-     "vote_average": 6.8,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/nRIbvvvrRKR0wJDWyXYQ4qWcn8K.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/ycGFcMLv6xlj0EzxKhbZHhXT1vb.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/pDPzxYD711lHjyNI55q5zgl9Wyt.jpg",
-     "providers": [],
-     "trailer": "ogIX2Q7tEdc"
-    },
-    {
-     "id": 520318,
-     "title": "Fátima, la película",
-     "year": "2020",
-     "release_date": "2020-08-13",
-     "overview": "Portugal, 1917. Tres niños afirman haber visto a la Virgen María en Fátima. Sus revelaciones enfurecen al Gobierno y a la Iglesia que intentan obligarles a retractarse de su historia. Pero a medida que se extiende la noticia de su profecía, miles de peregrinos acuden a Fátima con la esperanza de presenciar un milagro. Lo que allí experimentarán cambiará sus vidas para siempre.",
-     "vote_average": 7.2,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/eRAToGJITHaK6QvfImPaE2ofBwF.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/jrsB8tChsAFTQilhsS8fxNTuear.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/jrsB8tChsAFTQilhsS8fxNTuear.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Amazon Prime Video with Ads",
-      "Diamond Films Plus Amazon Channel"
-     ],
-     "trailer": "PvokEpA439o"
-    },
-    {
-     "id": 345938,
-     "title": "La cabaña",
-     "year": "2017",
-     "release_date": "2017-03-02",
-     "overview": "Después de sufrir una tragedia familiar, Mack Phillips cae en una profunda depresión que le lleva a cuestionar todas sus creencias. Sumido en una crisis de fe, recibe una enigmática carta donde un misterioso personaje le cita en una cabaña abandonada en lo más profundo de los bosques de Oregón. A pesar de sus dudas, Mack viaja a la cabaña, donde se encontrará con alguien inesperado. Este encuentro conducirá a Mack a enfrentarse a importantes verdades, que no sólo transformarán su comprensión de la tragedia sino que harán que su vida cambie para siempre.",
-     "vote_average": 7.5,
-     "genres": [
-      "Drama",
-      "Familia"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/d7qG9sdCTo3uBeWXpxKehplvr8B.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/bAup7FGUlmNVOuhZFlLgmDPo0Eg.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zHfmIQDe1oVFSW2p1ZAnq7j7Fuy.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "Ouc9W0GRlQw"
-    },
-    {
-     "id": 88875,
-     "title": "El efecto de los rayos gamma  sobre las margaritas",
-     "year": "1972",
-     "release_date": "1972-12-20",
-     "overview": "Adaptación de una novela que ganó el premio Pulitzer. Narra la vida de una familia deprimente y depresiva. La madre, Beatrice, es una mujer desequilibrada; sus dos hijas son diametralmente opuestas: Ruth es una adolescente epiléptica y bastante alocada, Mathilda, la pequeña, es una excelente estudiante, muy inteligente y trabajadora. Además, parece estar dotada de una serenidad o de una especie de estoicismo que la inmuniza contra las terribles tormentas domésticas que tiene que soportar.",
-     "vote_average": 7.3,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/hFGpoV5hDewXyBvjd44ajO58Sxw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/oKBF72vHcsKDqGuC8rNyv5EVdCE.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/oKBF72vHcsKDqGuC8rNyv5EVdCE.jpg",
-     "providers": [],
-     "trailer": "9U7z35zbxPk"
-    },
-    {
-     "id": 29697,
-     "title": "Confianza en la cosecha",
-     "year": "2006",
-     "release_date": "2006-10-27",
-     "overview": "Cuando parecía que no había esperanza... su confianza les sacó adelante. Angus Buchan es un granjero que se muda con su familia a Sudáfrica, pero allí sufre una serie de insalvables pérdidas. Gracias a inesperadas amistades descubrirá su objetivo en la vida y éste sostendrá su inquebrantable creencia en el poder de la fe. Basada en una historia real, esta es la historia del proceso vital de un hombre que cultivó su fe.",
-     "vote_average": 7.5,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/aDbCnYtGf850s9EfU3LOh1gejm4.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/AmFI0bO30mOxdqmPrD0swnSxldI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/AmFI0bO30mOxdqmPrD0swnSxldI.jpg",
-     "providers": [],
-     "trailer": "JxTFqsy5Pxs"
-    },
-    {
-     "id": 1585,
-     "title": "¡Qué bello es vivir!",
-     "year": "1946",
-     "release_date": "1946-12-20",
-     "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
-     "vote_average": 8.3,
-     "genres": [
-      "Drama",
-      "Familia",
-      "Fantasía"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "iLR3gZrU2Xo"
-    },
-    {
-     "id": 127373,
-     "title": "¿Qué hacemos con Maisie?",
-     "year": "2013",
-     "release_date": "2013-05-02",
-     "overview": "En Nueva York, la pequeña Maisie, con apenas seis años, se ve involucrada en el amargo divorcio de sus padres, una estrella del rock y un marchante de arte.",
-     "vote_average": 7.1,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/wZigIpIbaYCiXfsdTztOd5oOrKy.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/9KMcLS48tUkyIjgBZ6i1evBev6Z.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/v36OLKH0xM02qPljr8eu2NxvLyv.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "B1xClEljavQ"
-    },
-    {
-     "id": 467433,
-     "title": "Una cuestión de fe",
-     "year": "2017",
-     "release_date": "2017-09-29",
-     "overview": "Cuando la tragedia golpea a tres familias, su destino les obliga a descubrir el amor, la gracia y la compasión de Dios, pues los desafíos del destino pueden hacer que renazcan sus creencias.",
-     "vote_average": 7.5,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/iWAANrMSUsPyEcy9MHcRCyikN4Q.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/slo4uAwTb08rAq99pgLbV30oZzo.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/slo4uAwTb08rAq99pgLbV30oZzo.jpg",
-     "providers": [],
-     "trailer": "QzNuMWxPo80"
-    },
-    {
-     "id": 1217690,
-     "title": "Homestead",
-     "year": "2024",
-     "release_date": "2024-12-19",
-     "overview": "El ex-Green Beret Jeff Eriksson acepta un trabajo como jefe de seguridad en un elaborado complejo de preparación, 'The Homestead', mientras el mundo se desmorona. En el interior se enfrentan a guerras por recursos y conflictos ideológicos, mientras que en el exterior reina el caos. En medio del caos, la unidad y las verdades olvidadas emergen a medida que el amor crece en lugares inesperados y la comunidad se esfuerza por cultivar la tierra y defenderse de la destrucción inminente.",
-     "vote_average": 6.5,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/fKts7WTTP7KWvI6N7WYIuEhmgXP.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7xbAPWP9utLRecydyFSBaQ0PYGZ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7xbAPWP9utLRecydyFSBaQ0PYGZ.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "UdBBjFQYzwA"
-    },
-    {
-     "id": 69557,
-     "title": "Siempre estoy sola",
-     "year": "1964",
-     "release_date": "1964-07-16",
-     "overview": "Jo es una mujer que se ha casado varias veces. Parece que con Jake, su último marido, ha encontrado por fin la estabilidad que necesitaba; pero cuando descubre que Jake le es infiel y, además, está embarazada, todo se vendrá abajo.",
-     "vote_average": 6.6,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5julfooBr6TgRVwNvnzYsXiGtmS.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/jxyLXwFaccE8XzhF62HauyXJi14.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hi6vEbiPtKYDtWuz9l4mS37B19m.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "JCD2382CTN4"
-    },
-    {
-     "id": 793285,
-     "title": "Dios no está muerto 4",
-     "year": "2021",
-     "release_date": "2021-10-04",
-     "overview": "La película se centra en el reverendo Dave, que tiene que defenderse a sí mismo y a un grupo de familias cristianas que educan en el hogar después de una inspección por parte de un funcionario del gobierno local.",
-     "vote_average": 6.7,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/apaFJ4MlhAC4QNlMKk9cgKNE8wE.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/d5joxxmvAFGXtfXIoChbu0z4bxd.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/9ZLpJLIEH3fUWKw9fWfesUvtytU.jpg",
-     "providers": [],
-     "trailer": "YuMBAq-ROh4"
-    },
-    {
-     "id": 1243381,
-     "title": "María",
-     "year": "2024",
-     "release_date": "2024-12-12",
-     "overview": "Una concepción milagrosa. Un rey despiadado. Una persecución mortal. Esta epopeya bíblica sobre el paso a la madurez narra el periplo de María para dar a luz a Jesús.",
-     "vote_average": 6.3,
-     "genres": [
-      "Drama",
-      "Historia",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/oIkS6IRBmj1g2EUUgJOMRwk5hRh.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vfbxysLCXrvcI8NdzeQTR1Kxfky.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vfbxysLCXrvcI8NdzeQTR1Kxfky.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "CvP0RWCsr18"
-    },
-    {
-     "id": 32636,
-     "title": "Vania en la calle 42",
-     "year": "1994",
-     "release_date": "1994-10-19",
-     "overview": "El grupo de teatro de André Gregory se dispone a interpretar El Tio Vania, la famosa obra de Anton Chejov, en una adaptación del dramaturgo David Mamet. El teatro está abandonado y la compañía ha prescindido de la ambientación y del vestuario. Mientras, Louis Malle registra todo con la cámara. Es un planteamiento sencillo que introduce en la magia del teatro, donde los atores pasan de un momento a otro de ser personas a ser personajes, y donde cada línea de diálogo se vive con una intensidad imposible de encontrar en cualquier otro sitio.",
-     "vote_average": 6.7,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2mV0u67LAsFG2F80HCkrD6o6Sru.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/llXsPTScDIdQjgsescQyKaIZA6l.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/wNWP5jnbaHmpBIYIiuZvXRe8VZW.jpg",
-     "providers": [
-      "Filmin",
-      "Acontra Plus"
-     ],
-     "trailer": "hJxvpLrp4yA"
-    },
-    {
-     "id": 25062,
-     "title": "Un sabor a miel",
-     "year": "1961",
-     "release_date": "1961-10-01",
-     "overview": "Una chica de 17 años vive en un barrio obrero inglés con su madre, una mujer alcohólica y promiscua que la ignora por completo. Un día, tras la marcha de la madre con un nuevo novio, se hace amiga de un joven homosexual, que está dispuesto a cuidarla a ella y a su futuro hijo, pues la chica se ha quedado embarazada después de una aventura esporádica con un marinero.",
-     "vote_average": 7.1,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5psrZNVZ9E6Eck7OtpO47A8zTbQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zalZRF7sCtghHFg4xCBJfOqj0h5.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qWdqgsJ1x9zwMwMeQLhkxOzK1Hg.jpg",
-     "providers": [],
-     "trailer": "y7LK_-rUfdU"
-    }
-   ]
-  },
-  {
-   "titulo": "Porque te gustó Marty Supreme",
-   "base": {
-    "id": 1317288,
-    "title": "Marty Supreme"
-   },
-   "items": [
-    {
-     "id": 549509,
-     "title": "The Brutalist",
-     "year": "2024",
-     "release_date": "2024-12-20",
-     "overview": "Cuando el visionario arquitecto László Toth y su esposa Erzsébet huyen de la Europa de posguerra en 1947 para reconstruir su legado y ver el nacimiento de la América moderna, sus vidas cambian a causa de un misterioso y adinerado cliente.",
-     "vote_average": 6.9,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3BwkIAjAdQY5Nn4HqDuXue5IZx6.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hmZnqijPaaACjenDkrbWcCmcADI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hmZnqijPaaACjenDkrbWcCmcADI.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total "
-     ],
-     "trailer": "vna5bN96xJg"
-    },
-    {
-     "id": 1578,
-     "title": "Toro salvaje",
-     "year": "1980",
-     "release_date": "1980-11-14",
-     "overview": "Jake la Motta es un joven boxeador que se entrena duramente, ayudado por su hermano Joey, para convertirse en el número uno de los pesos medios. Pronto consigue ver hecho realidad tan ansiado sueño, pero el triunfo y el éxito convierten su vida en una pesadilla. Por un lado, su matrimonio cada vez marcha peor debido a sus salidas nocturnas con otras mujeres; por otro, la mafia le presiona para que amañe combates. En poco tiempo gasta todo el capital del que dispone, para volver nuevamente a pasar todo tipo de penurias.",
-     "vote_average": 7.9,
-     "genres": [
-      "Drama",
-      "Historia"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/uTrGbVJMcINTZaMW3J6PJ7kZlV6.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/wgq2oA1aJiawBlRDIU8agXk7DQQ.jpg",
-     "providers": [
-      "Filmin",
-      "fuboTV",
-      "MGM Plus Amazon Channel"
-     ],
-     "trailer": "G5RHRg6zEhY"
-    },
-    {
-     "id": 473033,
-     "title": "Diamantes en bruto",
-     "year": "2019",
-     "release_date": "2019-12-13",
-     "overview": "Howard Ratner es el propietario de una joyería ubicada en el barrio de los diamantes de la ciudad de Nueva York que vende en exclusiva a ricos y famosos. Un día se produce un importante robo que le obliga a tener que afrontar una deuda económica que no está preparado para pagar.",
-     "vote_average": 7.2,
-     "genres": [
-      "Drama",
-      "Suspense",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/c3PF6aC1TflMoxckXikRmeV8MLq.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "gIjvydY048w"
-    },
-    {
-     "id": 396371,
-     "title": "Molly's Game",
-     "year": "2017",
-     "release_date": "2017-12-07",
-     "overview": "Molly Bloom, tras perder su oportunidad de entrar en el equipo Olímpico de ski, comienza la carrera de derecho. Una cadena de raras circunstancias, hicieron que Bloom terminase ganando millones de dólares dirigiendo, una de las timbas de póker más famosas del mundo. Su negocio se truncó cuando el FBI entró armado durante una de sus partidas.",
-     "vote_average": 7.2,
-     "genres": [
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/s5HRzV7wlVIfzDJdgqBo7flPQT7.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rHcBZ6ZKCe4FalWHyvBGsyMsh0k.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rHcBZ6ZKCe4FalWHyvBGsyMsh0k.jpg",
-     "providers": [
-      "fuboTV",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "e3U3TrLo3tQ"
-    },
-    {
-     "id": 57784,
-     "title": "La casa de cristal",
-     "year": "2006",
-     "release_date": "2006-10-03",
-     "overview": "Un matrimonio que perdió a su hijo pequeño decide adoptar a dos hermanos para quienes ha llegado la oportunidad de formar una verdadera familia en un buen hogar. Pero el histérico afán de perfección de la madre entorpece la relación con su hija, mientras el padre, por su parte, nunca parece darse cuenta de nada. Un día el hermano pequeño se siente mal y su salud empeora progresivamente ante la pasividad de sus padres adoptivos.",
-     "vote_average": 5.8,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/1ZSXkO2c9y7G9EV5HYuqR5wqJwf.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/8WuQdfvdj5BfoD0NxuBz8Dx0eOU.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/4RVjmEK5PryTjVkMOwWm5a0dXOP.jpg",
-     "providers": [],
-     "trailer": "VzDkftCGLWQ"
-    },
-    {
-     "id": 95608,
-     "title": "Canción de Nueva York",
-     "year": "2017",
-     "release_date": "2017-07-27",
-     "overview": "Un joven (Callum Turner) recién licenciado de Nueva York descubre que su despótico padre (Pierce Brosnan) está teniendo una aventura con una atractiva joven (Kate Beckinsale). Tratando de detenerlo, acabará involucrado sentimentalmente con ella.",
-     "vote_average": 6.3,
-     "genres": [
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/cq9iBxggxWfNoU4avORT32c6rvv.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/orYYkVBbTB7ZAqxmzlQLIHqENqM.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/orYYkVBbTB7ZAqxmzlQLIHqENqM.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "MWkdM2ZGah0"
-    },
-    {
-     "id": 1920,
-     "title": "Delito de pasión",
-     "year": "1956",
-     "release_date": "1956-12-28",
-     "overview": "Kathy (Barbara Stanwyck) es una ambiciosa ex periodista que está casada con un policía (Sterling Hayden). Con el fin de lograr un ascenso para su marido, no duda en coquetear peligrosamente con el jefe de éste (Raymond Burr). Atrapada en una difícil situación que ella misma ha creado, acabará cometiendo un crimen. Lo peor es que su marido será el encargado de investigarlo.",
-     "vote_average": 6.1,
-     "genres": [
-      "Drama",
-      "Crimen",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/pgywwb2wUbkISzkcUSZI3Gbm7HQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/r3Ddxw4v780GzOZdjAT2CMgo0Gn.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/r3Ddxw4v780GzOZdjAT2CMgo0Gn.jpg",
-     "providers": [],
-     "trailer": "jJi9mUp_KeM"
-    },
-    {
-     "id": 928270,
-     "title": "Ola de Calor",
-     "year": "2022",
-     "release_date": "2022-01-17",
-     "overview": "Claire, una joven ambiciosa, comienza a trabajar para un exitoso y rico hombre de negocios, pero sin saberlo, se involucra en una aventura con su esposa.",
-     "vote_average": 6.2,
-     "genres": [
-      "Suspense",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6SlG4YA9RfWwEDXuRrIAVtgEZA8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/wdcSkdKRwiABA5SdNth1uAnErzw.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/wdcSkdKRwiABA5SdNth1uAnErzw.jpg",
-     "providers": [],
-     "trailer": "t-yhbvVpPgI"
-    },
-    {
-     "id": 471506,
-     "title": "La viuda",
-     "year": "2019",
-     "release_date": "2019-02-28",
-     "overview": "Frances es una dulce e ingenua joven que, tras la muerte de su madre, se muda a Manhattan. Cuando encuentra en el metro un bolso extraviado, decide entregárselo a su legítima dueña, Greta, una pianista viuda con una desesperada necesidad de compañía. Rápidamente se convierten en amigas, pero su amistad cambia cuando se descubren las siniestras intenciones de Greta.",
-     "vote_average": 6.5,
-     "genres": [
-      "Suspense",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/vsNUxeOiRDyS3FDJMroRcJOcjXm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/n67gpLtNFXqpGkM2ZdQoPLjTnI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/n67gpLtNFXqpGkM2ZdQoPLjTnI.jpg",
-     "providers": [
-      "Diamond Films Plus Amazon Channel"
-     ],
-     "trailer": "9sLHK4ccHGQ"
-    },
-    {
-     "id": 84338,
-     "title": "Simon Killer",
-     "year": "2012",
-     "release_date": "2012-04-12",
-     "overview": "Un graduado reciente en la universidad va a París después de romper una relación con su novia que duraba 5 años. Una vez allí, se enamora de una joven prostituta y comienza un viaje fatídico.",
-     "vote_average": 5.9,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/32SUAJ7JP9Jvb251J8tf9U2Si6m.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/1MX8edKn2QP71bL2uv03JN3AIxV.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/1MX8edKn2QP71bL2uv03JN3AIxV.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "VJICFO4lbtQ"
-    },
-    {
-     "id": 9357,
-     "title": "Retratos de una obsesión",
-     "year": "2002",
-     "release_date": "2002-08-21",
-     "overview": "Sy Parrish es un hombre anodino y tímido que dirige desde hace años el laboratorio fotográfico de los grandes almacenes “SavMart”. Vive solo, adora su trabajo y es un auténtico perfeccionista a la hora de revelar los negativos. Cientos de fotos, en las que aparece la familia Yorkin, tapizan las paredes de su vivienda. Desde hace años, los Yorkin llevan sus fotos a revelar a SavMart. Son una perfecta familia de los suburbios y Sy no puede resistirse a seguir sus vidas a través de las copias de sus fotos. Pero un día, el director de los grandes almacenes, Bill Owens, lo despide. Sy consigue hacerse con una serie de fotografías donde aparece Will Yorkin en pleno adulterio y, consternado por el comportamiento del padre de esta familia “perfecta”, Sy decide hacer algo al respecto.",
-     "vote_average": 6.7,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/1xynnAiIp20CuXJHN3bqljtWgGO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/uwbp1RJkFR5vhaMJPujoB7Qkkgc.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/uwbp1RJkFR5vhaMJPujoB7Qkkgc.jpg",
-     "providers": [],
-     "trailer": "eWzILZ6wE9Y"
-    },
-    {
-     "id": 1429,
-     "title": "La última noche",
-     "year": "2002",
-     "release_date": "2002-12-19",
-     "overview": "Empieza la cuenta atrás: Monty Brogan está a punto de perder la libertad. En tan sólo 24 horas deberá entrar en prisión, donde pasará siete interminables años. Monty, el que fue en su día el rey de Manhattan, tendrá que decir adiós a las luces de los flashes, a sus sueños de grandeza y al único tren de vida que conoce, una vida que le abrió las puertas de los clubes más elegantes de Nueva York pero que también lo alejó de las personas que más lo querían.",
-     "vote_average": 7.3,
-     "genres": [
-      "Crimen",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/9rSCPAEJ35BK5YbK5Asr0JkjB5n.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/mpfRchw4jh2cEBajB9EJltTnDH2.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/mpfRchw4jh2cEBajB9EJltTnDH2.jpg",
-     "providers": [],
-     "trailer": "5TBu6e1IC_0"
-    },
-    {
-     "id": 1175351,
-     "title": "Bosco",
-     "year": "2024",
-     "release_date": "2024-02-02",
-     "overview": "Cuenta la historia de Quawntay “Bosco” Adams. Sentenciado a 35 años por intento de posesión de marihuana, Adams escapó milagrosamente con la ayuda de una mujer mayor que conoció a través de un anuncio de corazones solitarios.",
-     "vote_average": 6.8,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/dXjSeS3w97setnrNv4m6tlqqXzn.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hHw7qug8ka3eppjwTm2aDpOKAUd.jpg",
-     "providers": [],
-     "trailer": "Pz7s3YPS7nk"
-    },
-    {
-     "id": 235271,
-     "title": "Perversa adicción",
-     "year": "2014",
-     "release_date": "2014-10-10",
-     "overview": "La adicción al sexo de Zoe Reynard, una exitosa mujer de negocios, amenaza con arruinar su vida familiar junto a su marido y sus dos hijos.",
-     "vote_average": 5.9,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/oyxiBAFDXVgy8iUFPLksWwUWtEA.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aqqoDJs8vYp2EZ74aQ1UMY0sjM7.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/aqqoDJs8vYp2EZ74aQ1UMY0sjM7.jpg",
-     "providers": [],
-     "trailer": "ZdZ0lUxunbA"
-    }
-   ]
-  },
-  {
-   "titulo": "Porque te gustó Mulholland Drive",
-   "base": {
-    "id": 1018,
-    "title": "Mulholland Drive"
-   },
-   "items": [
-    {
-     "id": 77,
-     "title": "Memento",
-     "year": "2000",
-     "release_date": "2000-10-11",
-     "overview": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
-     "vote_average": 8.2,
-     "genres": [
-      "Misterio",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "mV9l1enMqvk"
-    },
-    {
-     "id": 638,
-     "title": "Carretera perdida",
-     "year": "1997",
-     "release_date": "1997-01-15",
-     "overview": "Fred Madison, un músico de Jazz, recibe una serie de misteriosas cintas de video en las que aparece con su mujer Renée dentro de su propia casa. En la última, que Fred ve a solas, junto a él aparece su esposa muerta.",
-     "vote_average": 7.6,
-     "genres": [
-      "Drama",
-      "Suspense",
-      "Misterio"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/vFIhGJuUfCSGTFj5fgLCbBAtxt2.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg",
-     "providers": [],
-     "trailer": "TJGd5CUfar8"
-    },
-    {
-     "id": 25690,
-     "title": "The Blackout (Oculto en la memoria)",
-     "year": "1997",
-     "release_date": "1997-06-11",
-     "overview": "Tras ser abandonado por su mujer, Matty (Matthew Modine), una gran estrella cinematográfica, se refugia en un mundo de orgías, corrupción y alcohol, hundiéndose en un oscuro túnel del que no saldrá en mucho tiempo. Dieciocho meses después, está completamente recuperado y se ha casado con Susan (Claudia Schiffer). Todo marcha bien hasta que unos extraños sueños, en los que aparece una mujer asesina, empiezan a torturarlo. Obsesionado por un pasado que no recuerda, vuelve a Miami con la esperanza de desenterrar los recuerdos ocultos en su memoria.",
-     "vote_average": 5.9,
-     "genres": [
-      "Drama",
-      "Misterio"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/r3YvXUgD5yjwVEqSieWfwyR6SS2.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vyT3N9WnldkCfojnCnZzcfVl6ma.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vyT3N9WnldkCfojnCnZzcfVl6ma.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "FlixOlé",
-      "FlixOlé Amazon Channel",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "S2PqjYSirus"
-    },
-    {
-     "id": 242582,
-     "title": "Nightcrawler",
-     "year": "2014",
-     "release_date": "2014-10-23",
-     "overview": "Tras ser testigo de un accidente, Lou Bloom (Jake Gyllenhaal), un apasionado joven que no consigue encontrar empleo, descubre como forma de ganar dinero el mundo del periodismo criminalista en la peligrosa ciudad de Los Ángeles. Su trabajo es llegar al escenario de crímenes o accidentes y fotografiar lo sucedido para venderlos al mejor postor.",
-     "vote_average": 7.7,
-     "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/prNsmrvXbLaFDq8p5XHBMowhd9A.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
-     "providers": [],
-     "trailer": "OGP02DvsqXc"
-    },
-    {
-     "id": 66113,
-     "title": "Una chica perfecta",
-     "year": "2009",
-     "release_date": "2009-03-14",
-     "overview": "La historía del macabro asesinato de una niña Australiana de 15 años que desapareció de un día para otro, y más tarde se descubrió que había sido la niñeria quién la mato.",
-     "vote_average": 6,
-     "genres": [
-      "Drama",
-      "Suspense",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/esMWBFRQKazSK6tyA7J82wqCbTw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/e0NM4QSXJ9wBhijUiZHVIbYQahI.jpg",
-     "providers": [
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel"
-     ],
-     "trailer": "moqWW9plOtQ"
-    },
-    {
-     "id": 793,
-     "title": "Terciopelo azul",
-     "year": "1986",
-     "release_date": "1986-09-19",
-     "overview": "Una mañana, Jeffrey Beaumont, después de visitar a su padre en el hospital, encuentra entre unos arbustos una oreja humana. La guarda en una bolsa de papel y la lleva a la comisaría de policía, donde le atiende el detective Williams, que es vecino suyo. Comienza así una misteriosa intriga que desvelará extraños sucesos acontecidos en una pequeña localidad de Carolina del Norte.",
-     "vote_average": 7.6,
-     "genres": [
-      "Misterio",
-      "Suspense",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/rzcigN8ujeVJiEKGP3y3mJybvii.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
-     "providers": [
-      "Filmin",
-      "MGM Plus Amazon Channel"
-     ],
-     "trailer": "SECSDOK58Vc"
-    },
-    {
-     "id": 68727,
-     "title": "En trance",
-     "year": "2013",
-     "release_date": "2013-03-27",
-     "overview": "Simon (James McAvoy), un empleado de una casa de subastas, se asocia con una banda criminal para robar una valiosa obra de arte. Pero, tras recibir un golpe en la cabeza durante el atraco, descubre, al despertarse, que no recuerda dónde ha escondido el cuadro. Cuando ni las amenazas ni la tortura física logran arrancarle respuesta alguna, el líder de la banda (Vincent Cassel) contrata a una hipnoterapeuta (Rosario Dawson) para que le ayude a recordar.",
-     "vote_average": 6.6,
-     "genres": [
-      "Suspense",
-      "Crimen",
-      "Misterio"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/doqPDahogP1zyjOwdmOygCWTCaO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qqqnNDiQx62xZsVRZnxhP8GguJf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/aMNSPJv7N8BX1sOyTqOFSEqFIVn.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "eU8ox73SWKY"
-    },
-    {
-     "id": 8066,
-     "title": "Tránsito",
-     "year": "2005",
-     "release_date": "2005-09-24",
-     "overview": "Henry (Ryan Gosling), un joven mentalmente perturbado, le anuncia a Sam Forster, su psiquiatra (Ewan McGregor), que piensa suicidarse en un plazo de tres días, cosa que el psiquiatra intentará evitar. Por su parte, Henry se dedica a enturbiar la relación de Sam con su novia Lila (Naomi Watts), pintora y antigua paciente suya. Poco a poco, la sólida y arraigada racionalidad de Sam empieza a tambalearse. Sometido a situaciones cada vez más surrealistas, llega un momento en que ya no puede distinguir entre realidad y ficción, y su yo y el de Henry se confunden.",
-     "vote_average": 6.6,
-     "genres": [
-      "Misterio",
-      "Suspense",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5XuVreI82FlsXmLd6iEA9qFVkxk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qgoDTTit5VfHzDrAKNCfv0meuhV.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qgoDTTit5VfHzDrAKNCfv0meuhV.jpg",
-     "providers": [],
-     "trailer": "wQs35Rka34A"
-    },
-    {
-     "id": 396461,
-     "title": "Lo que esconde Silver Lake",
-     "year": "2018",
-     "release_date": "2018-08-08",
-     "overview": "En su apartamento de urbanización prototipo de Los Angeles, Sam (Andrew Garﬁeld) anda por la vida muerto de aburrimiento. Ningún aliciente hasta ese día en que descubre a una nueva vecina sexy, deslumbrante, inquietante, misteriosa y, de repente, desaparecida. Y aún hay mayores rarezas esperando a Sam, porque por el barrio anda suelto un asesino de perros...",
-     "vote_average": 6.3,
-     "genres": [
-      "Crimen",
-      "Drama",
-      "Misterio"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/x4pN1IVuK0o5Y0nkKWtJQhwJqo8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/44dgugY6wBUFfJdaVOhNfr6E5g3.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/44dgugY6wBUFfJdaVOhNfr6E5g3.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "MUBI"
-     ],
-     "trailer": "U84SbxKc6W8"
-    },
-    {
-     "id": 11644,
-     "title": "Impacto",
-     "year": "1981",
-     "release_date": "1981-07-24",
-     "overview": "El protagonista es un ingeniero de sonido que trabaja en películas de terror baratas. Una noche, mientras graba efectos sonoros, observa cómo un coche en el que viaja una pareja cae desde un puente a un río. A pesar de sus esfuerzos, sólo consigue salvar a la chica. Cuando se entera de que el hombre muerto era un candidato a la Presidencia de la Nación, recuerda haber escuchado un disparo antes del accidente y, entonces, empieza a sospechar que fue un atentado.",
-     "vote_average": 7.3,
-     "genres": [
-      "Crimen",
-      "Misterio",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/vbHo8X0Zpny7rSovAdAEJeXVRwK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/nk87CtgZ7wd86W37oJHGYAJbmLz.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/nk87CtgZ7wd86W37oJHGYAJbmLz.jpg",
-     "providers": [
-      "fuboTV",
-      "MGM Plus Amazon Channel"
-     ],
-     "trailer": "dgWfyFgEsO8"
-    },
-    {
-     "id": 1052,
-     "title": "Blow-Up",
-     "year": "1966",
-     "release_date": "1966-12-18",
-     "overview": "Un fotógrafo realiza unas tomas en un parque londinense y descubre al revelarlas una forma irreconocible que resulta ser un cadáver.",
-     "vote_average": 7.3,
-     "genres": [
-      "Drama",
-      "Misterio",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/bwlz1BnokYtsol8chqVgjG1ICB6.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rWtRkNGkg05rET8taCA96c7heLb.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rWtRkNGkg05rET8taCA96c7heLb.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "PRENEOHlcbw"
-    },
-    {
-     "id": 11761,
-     "title": "El misterio de Peacock",
-     "year": "2010",
-     "release_date": "2010-04-20",
-     "overview": "Un accidente ferroviario que tiene lugar en la localidad de Peacock (Nebraska) entraña, en realidad, un misterio que afecta a John, un empleado de banca (Cillian Murphy) que prefiere pasar desapercibido. Pero John tiene un secreto: padece un problema de doble personalidad.",
-     "vote_average": 6.1,
-     "genres": [
-      "Drama",
-      "Misterio",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/m8jQiUSgFcDtYXx148bIEQ11DJK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/k39ygrzNnTJg1igFCpxZZcpTyBo.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/k39ygrzNnTJg1igFCpxZZcpTyBo.jpg",
-     "providers": [
-      "fuboTV"
-     ],
-     "trailer": "NPEzcAG4E5s"
-    },
-    {
-     "id": 11507,
-     "title": "Doble cuerpo",
-     "year": "1984",
-     "release_date": "1984-10-25",
-     "overview": "Jake es un actor de películas de terror de serie B que sufre claustrofobia. Tras mudarse de casa, descubre que una de sus vecinas se desnuda ante la ventana abierta. En su soledad, la observa cada noche con su telescopio y, en poco tiempo, acaba obsesionado.",
-     "vote_average": 6.7,
-     "genres": [
-      "Crimen",
-      "Misterio",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/kxh2LIMOdEc6CXUwIEwY6WxgfKr.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/h5QkdbRmG2VodOCSB0QMhSGcCkI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/h5QkdbRmG2VodOCSB0QMhSGcCkI.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "UuQN3rTi27I"
-    },
-    {
-     "id": 398181,
-     "title": "En realidad, nunca estuviste aquí",
-     "year": "2017",
-     "release_date": "2017-11-08",
-     "overview": "Joe, ex marine y antiguo veterano de guerra, es un tipo solitario que dedica su tiempo a intentar salvar a mujeres que son explotadas sexualmente. No se permite ni amigos ni amantes y se gana la vida rescatando jóvenes de las garras de los tratantes de blancas. Un día recibe la llamada de un político porque su hija ha sido secuestrada.",
-     "vote_average": 6.5,
-     "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/505AFHvK3BoHC2zwWXBWkevRTYF.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/g2yZ1kiGwLO5AUSmtsEJeFEWghJ.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "fQyDaGWQ43w"
-    }
-   ]
-  },
-  {
-   "titulo": "Porque te gustó May God Save Us",
-   "base": {
-    "id": 394684,
-    "title": "May God Save Us"
-   },
-   "items": [
-    {
-     "id": 613092,
-     "title": "El crack cero",
-     "year": "2019",
-     "release_date": "2019-10-04",
-     "overview": "Madrid, España, 1975; poco después del fin de la dictadura franquista. Seis meses después de la misteriosa muerte de su amante, un prestigioso sastre, una mujer casada visita la oficina del joven Germán Areta, expolicía convertido en detective privado, para solicitar sus servicios profesionales.",
-     "vote_average": 6.7,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/kzgPu2CMxBr4YZZxC1Off4cUfR9.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/JeGkRdNsOuMrgwBdtB0hp763MU.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/JeGkRdNsOuMrgwBdtB0hp763MU.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "nYcq_Dy-EWw"
-    },
-    {
-     "id": 364615,
-     "title": "Toro",
-     "year": "2016",
-     "release_date": "2016-04-22",
-     "overview": "Dos hermanos se reencuentran después de cinco años. Uno ha estado en la cárcel. El otro, tras robar a un peligroso perista, huye con su pequeña hija Diana. Los tres emprenden un viaje por una Andalucía mítica, violenta y salvaje. Un viaje en el que reaparecen las viejas heridas del pasado y en el que los hermanos se ven obligados a reconciliarse para poder salvar la vida.",
-     "vote_average": 6,
-     "genres": [
-      "Drama",
-      "Crimen",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/4VTgL6uCdR90w1qKInmidWSd3OB.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/410blM5fXyd6EbKUjVw5xtz7pK4.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/410blM5fXyd6EbKUjVw5xtz7pK4.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "s81KeWlio-I"
-    },
-    {
-     "id": 19621,
-     "title": "La venganza (The Hit)",
-     "year": "1984",
-     "release_date": "1984-09-07",
-     "overview": "Willie Parker, un antiguo gángster inglés que se convirtió en delator, vive desde hace diez años con una identidad falsa en una remota aldea española. Pero, cuando los mafiosos a los que traicionó descubren su paradero, le encargan a dos asesinos a sueldo que lo secuestren y lo trasladen a París. El plan se complica cuando, tras el rapto de Parker, la policía española empieza a perseguir a los criminales.",
-     "vote_average": 6.5,
-     "genres": [
-      "Drama",
-      "Suspense",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/n8P13rEyvy6vPFmPaqUWAfbOZpk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/ylrd1QeNvaRXSmXwDLqhaGJ6S9K.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/ylrd1QeNvaRXSmXwDLqhaGJ6S9K.jpg",
-     "providers": [
-      "Filmin",
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel"
-     ],
-     "trailer": "xyNVTkemjgQ"
-    },
-    {
-     "id": 46041,
-     "title": "Conspiración en Berlín",
-     "year": "1966",
-     "release_date": "1966-11-10",
-     "overview": "Las organizaciones neonazis tienen cada vez más fuerza en la capital germana. El servicio de Inteligencia británico envía a Berlín al agente Quiller para que reemplace a un colega que acaba de ser asesinado. Quiller tendrá que detener a Oktober, el jefe de la banda, y a sus peligrosos secuaces. Para ello, contará con la ayuda de Inge, una maestra de escuela.",
-     "vote_average": 5.9,
-     "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/AmzzSnoUtayySsi7cNUa0Vg4DcS.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vF1ykw0QKK9X9o7Ki199GJGwlcR.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vF1ykw0QKK9X9o7Ki199GJGwlcR.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "FlixOlé",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "yakSWyVSNUs"
-    },
-    {
-     "id": 36373,
-     "title": "M",
-     "year": "1951",
-     "release_date": "1951-03-01",
-     "overview": "Un criminal cuyas víctimas son niños es perseguido incansablemente por la policía, pero también por el mundo del hampa. Remake de la impresionante película de Fritz Lang de 1931",
-     "vote_average": 6.5,
-     "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/jJWNGF5FxbKyk8EyH4Ad8FA0WK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/aFjR7ELSqn50QAqteNehpw5Z6jG.jpg",
-     "providers": [],
-     "trailer": "IovfalMQ6lQ"
-    },
-    {
-     "id": 1084409,
-     "title": "Talento para matar",
-     "year": "2026",
-     "release_date": "2026-10-23",
-     "overview": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
-     "vote_average": 7.2,
-     "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/gqDV7JMDGjcdcrhMWh1N2sPK1Fj.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-     "providers": [],
-     "trailer": "2AMYg6UmmjM"
-    },
-    {
-     "id": 651589,
-     "title": "Hasta el cielo",
-     "year": "2020",
-     "release_date": "2020-12-18",
-     "overview": "El día que Ángel habló con Estrella en aquella discoteca, su vida cambió para siempre. Tras una pelea con Poli, el posesivo novio de la chica, éste descubre que Ángel tiene talento para meterse en problemas y, lo más importante, para salir de ellos. Por eso, le anima a unirse a una banda de atracadores que tiene en jaque a toda la policía de Madrid. Ángel comienza a escalar rápidamente en una pirámide de atracos, dinero negro, negocios turbios y abogados corruptos que le llevarán a ser acorralado por Duque, un incansable detective que no parará hasta acabar con su carrera. Desoyendo los consejos de su gente, Ángel consigue ascender hasta convertirse en el protegido de Rogelio, uno de los tipos que controla el mercado negro de la ciudad. Con éste y Sole, hija del capo, Ángel descubrirá que el precio del poder es alto y que pronto tendrá que decidir entre su futuro como atracador y el amor de su vida, Estrella.",
-     "vote_average": 6.1,
-     "genres": [
-      "Acción",
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/4wBsYozsXBlG7Lx4NO7ycDWnnUs.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vx4bevtt3ZVgezPZsuiVxm90l5E.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vx4bevtt3ZVgezPZsuiVxm90l5E.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "I-wlmGEXJAM"
-    },
-    {
-     "id": 587986,
-     "title": "Ventajas de viajar en tren",
-     "year": "2019",
-     "release_date": "2019-11-08",
-     "overview": "Después de internar a su trastornado marido en un remoto hospital psiquiátrico, la editora de libros Helga Pato regresa a casa en tren, donde conoce a un hombre misterioso que dice ser psiquiatra.",
-     "vote_average": 6.5,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6C8uJnxoBZVYY7iueExVL423RLI.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "SkyShowtime",
-      "Amazon Prime Video with Ads",
-      "Sky Showtime Amazon Channel"
-     ],
-     "trailer": "FgS_tWjkLN4"
-    },
-    {
-     "id": 127521,
-     "title": "6 balas",
-     "year": "2012",
-     "release_date": "2012-09-11",
-     "overview": "El veterano mercenario Samson Gaul sabe que en el fragor de la batalla cada bala cuenta. Cuando sus acciones dieron como resultado la muerte de víctimas indefensas se retiró pero ahora es la última esperanza de Andrew Fayden un padre desesperado. Fayden sabe luchar pero solo no está preparado para encontrar a su hija en las corruptas calles de un país extranjero. Juntos, ambos guerreros, no se detendrán ante nada para destrozar la red criminal que se aprovecha de los inocentes.",
-     "vote_average": 6.3,
-     "genres": [
-      "Suspense",
-      "Acción",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/1ArlTk9TosvIJVmy9fwpD9XFRkw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zQXo8qMCd0Oial7Ped5746uHR7N.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zQXo8qMCd0Oial7Ped5746uHR7N.jpg",
-     "providers": [],
-     "trailer": "ioIknR8KQmk"
-    },
-    {
-     "id": 1659087,
-     "title": "180",
-     "year": "2026",
-     "release_date": "2026-04-16",
-     "overview": "Un inesperado incidente de tráfico deja a su hijo en estado crítico. El padre, enfurecido, se adentra en una oscura espiral de confusión emocional y venganza.",
-     "vote_average": 5.9,
-     "genres": [
-      "Suspense",
-      "Crimen",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/4nNuv41aosADsoQYYJDg7Y829YK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/iQSXJs6RbTumcwxMjCedDoK99rx.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "jHtGZS-TFOI"
-    },
-    {
-     "id": 30014,
-     "title": "La casa del río",
-     "year": "1950",
-     "release_date": "1950-03-23",
-     "overview": "Stephen Byrne, un escritor fracasado, aprovechando la ausencia de su mujer, intenta seducir a una criada, a la que mata involuntariamente. A continuación convence a su hermano para que le ayude a deshacerse del cadáver. (FILMAFFINITY)",
-     "vote_average": 6.8,
-     "genres": [
-      "Suspense",
-      "Crimen",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/yvHfKSDYIxRVDpOnM3yqOjtnTzK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/yQDWlXBCECuRASzegi3LfPx8riX.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/yQDWlXBCECuRASzegi3LfPx8riX.jpg",
-     "providers": [
-      "Filmin",
-      "MUBI",
-      "MUBI Amazon Channel"
-     ],
-     "trailer": ""
-    },
-    {
-     "id": 60794,
-     "title": "El crack",
-     "year": "1981",
-     "release_date": "1981-03-26",
-     "overview": "El detective privado Germán Areta el Piojo es contratado por un cliente moribundo que antes de morir desea ver a su hija, perdida hace tiempo.",
-     "vote_average": 7.1,
-     "genres": [
-      "Drama",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/thPZa2lHHV8wJu71kOHTR90OQ3p.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/p5cbr6otCjYv0WQlNbi8WNE133q.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/p5cbr6otCjYv0WQlNbi8WNE133q.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Acontra Plus",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": ""
-    },
-    {
-     "id": 20637,
-     "title": "Pánico",
-     "year": "2000",
-     "release_date": "2000-12-01",
-     "overview": "Alex está pasando por una crisis de mediana edad y se ha convertido en un momento muy difícil para él. Su matrimonio está luchando, está preocupado por su hijo, y su trabajo de matar gente para su familia se ha convertido en la parte más estresante de su vida. Busca la ayuda de un terapeuta y se encuentra con una mujer en la sala de espera con la que se conecta.",
-     "vote_average": 6.2,
-     "genres": [
-      "Crimen",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/gCaWBW6qQ0otWliRi0Gs4bAzgDX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/lcZPwn4zCLQWLsFPAk9MrpRskku.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/lcZPwn4zCLQWLsFPAk9MrpRskku.jpg",
-     "providers": [],
-     "trailer": "h6qvVd-jg4Y"
-    },
-    {
-     "id": 862552,
-     "title": "El asesino del ritual",
-     "year": "2023",
-     "release_date": "2023-03-09",
-     "overview": "Un detective al borde de la jubilación se une a un profesor de estudios africanos para localizar a un asesino en serie que está realizando la antigua práctica de magia negra de Muti.",
-     "vote_average": 5.8,
-     "genres": [
-      "Misterio",
-      "Suspense",
-      "Acción",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/dv1V0r6p9PeaOZlvaITDhTTyVKs.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/int6tqvL97k6S9JCSPAVnwebg0F.jpg",
-     "providers": [],
-     "trailer": "DIa__DpZX9U"
     }
    ]
   }
@@ -1852,6 +417,23 @@
       "Movistar Plus+ Ficción Total "
      ],
      "trailer": "LW6dpj1uCK8"
+    },
+    {
+     "id": 1339713,
+     "title": "Obsession",
+     "year": "2026",
+     "release_date": "2026-05-13",
+     "overview": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+     "vote_average": 8.1,
+     "genres": [
+      "Terror",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+     "providers": [],
+     "trailer": "WbziExW1-i4"
     },
     {
      "id": 1091,
@@ -1998,29 +580,6 @@
       "Filmin"
      ],
      "trailer": "3qFYjkFCxiE"
-    },
-    {
-     "id": 805,
-     "title": "La semilla del diablo",
-     "year": "1968",
-     "release_date": "1968-06-12",
-     "overview": "Una joven pareja, Rosemary y Guy, se muda a un infame edificio de apartamentos de Nueva York, conocido por aterradoras leyendas y misteriosos sucesos, con el propósito de formar una familia.",
-     "vote_average": 7.8,
-     "genres": [
-      "Drama",
-      "Terror",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/1PbbUmtP8SnGRCTvTzqfj5aj0xK.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "fuboTV",
-      "SkyShowtime"
-     ],
-     "trailer": "pwLKIcB0zDw"
     }
    ]
   },
@@ -2227,6 +786,27 @@
      "trailer": "tXploxlYWL4"
     },
     {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.4,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "IRKGIuL3728"
+    },
+    {
      "id": 1419406,
      "title": "Escuadrón letal",
      "year": "2025",
@@ -2249,27 +829,6 @@
      "trailer": "HZXVnn6GnVM"
     },
     {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.4,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "IRKGIuL3728"
-    },
-    {
      "id": 274,
      "title": "El silencio de los corderos",
      "year": "1991",
@@ -2287,6 +846,7 @@
      "providers": [
       "Filmin",
       "fuboTV",
+      "Tivify",
       "MGM Plus Amazon Channel"
      ],
      "trailer": "5SKgu_gXPQ4"
@@ -2361,6 +921,24 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "UoSSbmD9vqc"
+    },
+    {
+     "id": 969681,
+     "title": "Spider-Man: Brand New Day",
+     "year": "2026",
+     "release_date": "2026-07-29",
+     "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+     "vote_average": 8.4,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "providers": [],
+     "trailer": "o8EccyRIwQQ"
     },
     {
      "id": 324857,
@@ -2622,26 +1200,6 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "DHoXum3M9eE"
-    },
-    {
-     "id": 11,
-     "title": "La guerra de las galaxias",
-     "year": "1977",
-     "release_date": "1977-05-25",
-     "overview": "La princesa Leia, líder del movimiento rebelde que desea reinstaurar la República en la galaxia en los tiempos ominosos del Imperio, es capturada por las malévolas Fuerzas Imperiales, capitaneadas por el implacable Darth Vader, el sirviente más fiel del emperador. El intrépido Luke Skywalker, ayudado por Han Solo, capitán de la nave espacial \"El Halcón Milenario\", y los androides, R2D2 y C3PO, serán los encargados de luchar contra el enemigo y rescatar a la princesa para volver a instaurar la justicia en el seno de la Galaxia.",
-     "vote_average": 8.2,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/4hOUzmButYUeON0prG3RpbqS7ag.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "beAH5vea99k"
     }
    ]
   },
@@ -2932,6 +1490,24 @@
      "trailer": "h-9RYiqyqjk"
     },
     {
+     "id": 969681,
+     "title": "Spider-Man: Brand New Day",
+     "year": "2026",
+     "release_date": "2026-07-29",
+     "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+     "vote_average": 8.4,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "providers": [],
+     "trailer": "o8EccyRIwQQ"
+    },
+    {
      "id": 620249,
      "title": "La leyenda de Hei",
      "year": "2019",
@@ -2952,30 +1528,6 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "NC9M8QYRZpE"
-    },
-    {
-     "id": 324857,
-     "title": "Spider-Man: Un nuevo universo",
-     "year": "2018",
-     "release_date": "2018-12-06",
-     "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
-     "vote_average": 8.4,
-     "genres": [
-      "Animación",
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-     "providers": [
-      "Disney Plus",
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "qLObEn9IK20"
     }
    ]
   },
@@ -3014,7 +1566,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/2CAL2433ZeIihfX1Hb2139CX0pW.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/84beTJf26mfhoasUlKSOiNSutyS.jpg",
      "providers": [
       "Netflix",
       "Netflix Standard with Ads"
@@ -3433,6 +1985,28 @@
      "trailer": "ijaLan082S8"
     },
     {
+     "id": 936075,
+     "title": "Michael",
+     "year": "2026",
+     "release_date": "2026-04-22",
+     "overview": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+     "vote_average": 8.5,
+     "genres": [
+      "Música",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+     "providers": [
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "o1HQSh6zZ8s"
+    },
+    {
      "id": 1630423,
      "title": "Sangre asesina",
      "year": "2026",
@@ -3485,7 +2059,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/2CAL2433ZeIihfX1Hb2139CX0pW.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/84beTJf26mfhoasUlKSOiNSutyS.jpg",
      "providers": [
       "Netflix",
       "Netflix Standard with Ads"
@@ -3560,29 +2134,6 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "-PtU49Aol00"
-    },
-    {
-     "id": 14537,
-     "title": "Harakiri",
-     "year": "1962",
-     "release_date": "1962-09-16",
-     "overview": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
-     "vote_average": 8.5,
-     "genres": [
-      "Acción",
-      "Drama",
-      "Historia"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Filmin",
-      "Acontra Plus",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "d4XmPZvKh0g"
     }
    ]
   }
@@ -3715,7 +2266,6 @@
      "Netflix",
      "Amazon Prime Video",
      "SkyShowtime",
-     "Tivify",
      "Amazon Prime Video with Ads",
      "AMC Channels Amazon Channel",
      "Sky Showtime Amazon Channel"
@@ -3882,7 +2432,6 @@
     "fondo": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
     "providers": [
      "Amazon Prime Video",
-     "fuboTV",
      "Amazon Prime Video with Ads"
     ],
     "trailer": "RcER0_lZ2F4"
@@ -3902,7 +2451,6 @@
     "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
     "providers": [
      "Amazon Prime Video",
-     "fuboTV",
      "Amazon Prime Video with Ads"
     ],
     "trailer": "tLVd4ipC5Lc"
@@ -4000,7 +2548,7 @@
     ],
     "poster": "https://image.tmdb.org/t/p/w342/2CAL2433ZeIihfX1Hb2139CX0pW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/84beTJf26mfhoasUlKSOiNSutyS.jpg",
     "providers": [
      "Netflix",
      "Netflix Standard with Ads"
@@ -4097,25 +2645,6 @@
     "trailer": "HK0FizurLk0"
    },
    {
-    "id": 40096,
-    "title": "O Auto da Compadecida",
-    "year": "2000",
-    "release_date": "2000-09-15",
-    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
-    "vote_average": 8.4,
-    "genres": [
-     "Comedia",
-     "Drama",
-     "Fantasía",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "providers": [],
-    "trailer": "wDVdgnhiNlY"
-   },
-   {
     "id": 378064,
     "title": "A Silent Voice",
     "year": "2016",
@@ -4135,6 +2664,25 @@
      "Crunchyroll Amazon Channel"
     ],
     "trailer": "JLixtembASE"
+   },
+   {
+    "id": 40096,
+    "title": "O Auto da Compadecida",
+    "year": "2000",
+    "release_date": "2000-09-15",
+    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
+    "vote_average": 8.4,
+    "genres": [
+     "Comedia",
+     "Drama",
+     "Fantasía",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "providers": [],
+    "trailer": "wDVdgnhiNlY"
    },
    {
     "id": 696374,
@@ -4275,116 +2823,6 @@
    ],
    "trailer": "sw48gC8810I",
    "rating": 2.5,
-   "liked": false
-  },
-  {
-   "id": 1339713,
-   "title": "Obsession",
-   "year": "2026",
-   "release_date": "2026-05-13",
-   "overview": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-   "vote_average": 8.1,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "providers": [],
-   "trailer": "WbziExW1-i4",
-   "rating": 4,
-   "liked": false
-  },
-  {
-   "id": 1242011,
-   "title": "Together",
-   "year": "2025",
-   "release_date": "2025-07-14",
-   "overview": "Una pareja con problemas en su relación se muda al campo, donde descubren una cueva con una fuerza sobrenatural. Al beber agua de la cueva, comienzan a experimentar transformaciones físicas y emocionales que reflejan su codependencia.",
-   "vote_average": 6.9,
-   "genres": [
-    "Terror",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/pp2ho64ah9W9jCCIHavXUCuqISr.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
-   "providers": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "6IPy6h8vrko",
-   "rating": 2.5,
-   "liked": false
-  },
-  {
-   "id": 1078605,
-   "title": "Weapons",
-   "year": "2025",
-   "release_date": "2025-08-04",
-   "overview": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
-   "vote_average": 7.2,
-   "genres": [
-    "Terror",
-    "Misterio"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-   "providers": [
-    "Netflix",
-    "Movistar Plus+ Ficción Total ",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "lZyASo3yaTA",
-   "rating": 3.5,
-   "liked": false
-  },
-  {
-   "id": 1233413,
-   "title": "Los pecadores",
-   "year": "2025",
-   "release_date": "2025-04-16",
-   "overview": "Tratando de dejar atrás sus problemáticas vidas, dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.",
-   "vote_average": 7.5,
-   "genres": [
-    "Terror",
-    "Acción",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/zdClwqpYQXBSCGGDMdtvsuggwec.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
-   "providers": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "trailer": "XufPTI4PDLg",
-   "rating": 3,
-   "liked": false
-  },
-  {
-   "id": 762441,
-   "title": "Un lugar tranquilo: Día uno",
-   "year": "2024",
-   "release_date": "2024-06-26",
-   "overview": "Una mujer llamada Sam trata de sobrevivir a una invasión en la ciudad de Nueva York por criaturas alienígenas sedientas de sangre con oídos ultrasónicos. Tercera entrega de la saga y precuela de las dos anteriores.",
-   "vote_average": 6.6,
-   "genres": [
-    "Terror",
-    "Ciencia ficción",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/6efQJ7pu9GPketUDBAhJtgZLkvD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6XjMwQTvnICBz6TguiDKkDVHvgS.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/6XjMwQTvnICBz6TguiDKkDVHvgS.jpg",
-   "providers": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "iUQ8eULI_Vk",
-   "rating": 3,
    "liked": false
   }
  ]
