@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T06:09:26.268Z",
+ "actualizado": "2026-12-17T13:29:35.242Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,7 +7,7 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 6.9,
+   "vote_average": 6.8,
    "genres": [
     "Ciencia ficción",
     "Acción",
@@ -108,7 +108,7 @@
    "title": "Victorian Psycho",
    "release_date": "2026-11-13",
    "overview": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "vote_average": 6.8,
+   "vote_average": 6.7,
    "genres": [
     "Terror",
     "Suspense"
@@ -358,23 +358,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
   },
   {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
-   "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.3,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-   "providers": [],
-   "trailer": "TPJgDh_ZU4Y",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
-  },
-  {
    "id": 1777750,
    "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
@@ -391,6 +374,23 @@
    "providers": [],
    "trailer": "j7avfamNcXE",
    "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
+  },
+  {
+   "id": 1499546,
+   "title": "Sucederá esta noche",
+   "release_date": "2026-12-25",
+   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+   "vote_average": 6.4,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+   "providers": [],
+   "trailer": "TPJgDh_ZU4Y",
+   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
   },
   {
    "id": 1157869,
