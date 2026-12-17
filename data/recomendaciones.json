@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:29:49.620Z",
+ "actualizado": "2026-12-17T22:16:12.509Z",
  "usuario": "marcus_cus",
  "porque": [],
  "generos": [
@@ -596,6 +596,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
      "providers": [
       "Acontra Plus",
+      "Tivify",
       "Animebox Channel Amazon Channel"
      ],
      "trailer": "RS3fB6KLz8A"
@@ -824,27 +825,6 @@
      "trailer": "J8t48KMGCo4"
     },
     {
-     "id": 299534,
-     "title": "Vengadores: Endgame",
-     "year": "2019",
-     "release_date": "2019-04-24",
-     "overview": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-     "vote_average": 8.2,
-     "genres": [
-      "Aventura",
-      "Ciencia ficción",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-     "providers": [
-      "Disney Plus",
-      "fuboTV"
-     ],
-     "trailer": "Ib847Q7C9AU"
-    },
-    {
      "id": 299536,
      "title": "Vengadores: Infinity War",
      "year": "2018",
@@ -865,6 +845,27 @@
       "Tivify"
      ],
      "trailer": "-f5PwE_Q8Fs"
+    },
+    {
+     "id": 299534,
+     "title": "Vengadores: Endgame",
+     "year": "2019",
+     "release_date": "2019-04-24",
+     "overview": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+     "vote_average": 8.2,
+     "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+     "providers": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "trailer": "Ib847Q7C9AU"
     },
     {
      "id": 283566,
@@ -1121,30 +1122,6 @@
      "trailer": "d4XmPZvKh0g"
     },
     {
-     "id": 346,
-     "title": "Los siete samuráis",
-     "year": "1954",
-     "release_date": "1954-04-26",
-     "overview": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
-     "vote_average": 8.5,
-     "genres": [
-      "Acción",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-     "providers": [
-      "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Filmin",
-      "Acontra Plus",
-      "Acontra Plus Amazon Channel",
-      "Red Carpet Amazon Channel"
-     ],
-     "trailer": "RsRN65PlaIM"
-    },
-    {
      "id": 120,
      "title": "El señor de los anillos: La comunidad del anillo",
      "year": "2001",
@@ -1168,6 +1145,30 @@
       "HBO Max Amazon Channel"
      ],
      "trailer": "3GJp6p_mgPo"
+    },
+    {
+     "id": 346,
+     "title": "Los siete samuráis",
+     "year": "1954",
+     "release_date": "1954-04-26",
+     "overview": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
+     "vote_average": 8.5,
+     "genres": [
+      "Acción",
+      "Drama"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+     "providers": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Red Carpet Amazon Channel"
+     ],
+     "trailer": "RsRN65PlaIM"
     },
     {
      "id": 121,
@@ -1675,23 +1676,6 @@
      "trailer": "0Z9cLiliBh0"
     },
     {
-     "id": 1232449,
-     "title": "Young Hearts",
-     "year": "2024",
-     "release_date": "2024-10-26",
-     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
-     "vote_average": 8.5,
-     "genres": [
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "providers": [],
-     "trailer": "ijaLan082S8"
-    },
-    {
      "id": 936075,
      "title": "Michael",
      "year": "2026",
@@ -1712,6 +1696,23 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "o1HQSh6zZ8s"
+    },
+    {
+     "id": 1232449,
+     "title": "Young Hearts",
+     "year": "2024",
+     "release_date": "2024-10-26",
+     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
+     "vote_average": 8.5,
+     "genres": [
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "providers": [],
+     "trailer": "ijaLan082S8"
     },
     {
      "id": 1630423,
@@ -1862,8 +1863,7 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "providers": [
-     "Disney Plus",
-     "fuboTV"
+     "Disney Plus"
     ],
     "trailer": "sptc2IcHnc4"
    },
@@ -2088,7 +2088,6 @@
      "Netflix",
      "Amazon Prime Video",
      "Disney Plus",
-     "fuboTV",
      "Netflix Standard with Ads",
      "Tivify",
      "Amazon Prime Video with Ads"
@@ -2120,6 +2119,28 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
+    "id": 845781,
+    "title": "Red One",
+    "year": "2024",
+    "release_date": "2024-10-31",
+    "overview": "Tras el secuestro de Papá Noel (nombre en clave: RED ONE), el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe formar equipo con el cazarrecompensas más infame del mundo (Chris Evans) en una misión trotamundos llena de acción para salvar la Navidad.",
+    "vote_average": 6.9,
+    "genres": [
+     "Acción",
+     "Aventura",
+     "Comedia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/dpskAcm71w5v8zQ8RmPmJiP31Om.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "RcER0_lZ2F4"
+   },
+   {
     "id": 672,
     "title": "Harry Potter y la cámara secreta",
     "year": "2002",
@@ -2141,30 +2162,6 @@
      "HBO Max Amazon Channel"
     ],
     "trailer": "0BVdmRbey-o"
-   },
-   {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
-    "genres": [
-     "Aventura",
-     "Animación",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "providers": [
-     "Netflix",
-     "Disney Plus",
-     "fuboTV",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "4XkHPphBN_Q"
    }
   ],
   "romance": [

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:29:35.242Z",
+ "actualizado": "2026-12-17T22:15:56.981Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,7 +7,7 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 6.8,
+   "vote_average": 6.7,
    "genres": [
     "Ciencia ficción",
     "Acción",
@@ -31,10 +31,10 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
    "providers": [],
    "trailer": "71wxo7pAKVE",
-   "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
   },
   {
    "id": 1437511,
@@ -605,22 +605,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/gPTHVWTLHq8i2KwfGnJpgvcU4Sw.jpg"
   },
   {
-   "id": 1704914,
-   "title": "Carta blanca",
-   "release_date": "2027-01-06",
-   "overview": "Juan Faura se alista en la Legión para ser enviado a la Guerra de Marruecos. Allí queda atrapado en la venganza personal del jefe de pelotón, el sargento Antonio Bermejo, cuyo hermano acaba de ser torturado y asesinado en el Desastre de Annual. Ciego de ira, Bermejo arrastra a sus hombres a una misión suicida contra un poblado bereber que acabará en violencia desatada, locura y muerte.",
-   "vote_average": 0,
-   "genres": [
-    "Bélica",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
    "id": 1421903,
    "title": "Licantropo",
    "release_date": "2027-01-08",
@@ -666,6 +650,21 @@
    "providers": [],
    "trailer": "AhsA9ZqRAXQ",
    "fondo": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
+  },
+  {
+   "id": 1455247,
+   "title": "Veo caer edificios como rayos",
+   "release_date": "2027-01-08",
+   "overview": "",
+   "vote_average": 5,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+   "providers": [],
+   "trailer": "sk7NF_LWhLs",
+   "fondo": "https://image.tmdb.org/t/p/original/l4h2Z7FIJDpAW8j06FV09SOd2pU.jpg"
   }
  ],
  "region": "ES"
