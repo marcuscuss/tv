@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:16:12.509Z",
+ "actualizado": "2026-12-18T13:02:00.544Z",
  "usuario": "marcus_cus",
  "porque": [],
  "generos": [
@@ -309,7 +309,7 @@
       "Suspense"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/raVBwQY4Ru5yt0FDE4zDYSIlFgd.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/raVBwQY4Ru5yt0FDE4zDYSIlFgd.jpg",
      "providers": [
       "Netflix",
@@ -382,9 +382,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "HBO Max",
-      "HBO Max Amazon Channel"
+      "fuboTV"
      ],
      "trailer": "Yydi7TMo5n0"
     },
@@ -996,7 +994,7 @@
       "Suspense"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/raVBwQY4Ru5yt0FDE4zDYSIlFgd.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/raVBwQY4Ru5yt0FDE4zDYSIlFgd.jpg",
      "providers": [
       "Netflix",
@@ -1320,9 +1318,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "HBO Max",
-      "HBO Max Amazon Channel"
+      "fuboTV"
      ],
      "trailer": "Yydi7TMo5n0"
     },
@@ -1928,26 +1924,10 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
     "providers": [
-     "Disney Plus"
+     "Disney Plus",
+     "fuboTV"
     ],
     "trailer": "VfBCYaGu7Ts"
-   },
-   {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 8871,
@@ -1976,6 +1956,23 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "SL0YugjtkiI"
+   },
+   {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 1581,
@@ -2114,6 +2111,7 @@
      "Movistar Plus+",
      "Movistar Plus+ Ficción Total ",
      "Filmin",
+     "fuboTV",
      "Amazon Prime Video with Ads"
     ],
     "trailer": "r3mJrSA1x5s"
