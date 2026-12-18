@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:02:00.544Z",
+ "actualizado": "2026-12-18T22:12:32.653Z",
  "usuario": "marcus_cus",
  "porque": [],
  "generos": [
@@ -24,6 +24,29 @@
      "fondo": "https://image.tmdb.org/t/p/original/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
      "providers": [],
      "trailer": "mC2gOyWuSEY"
+    },
+    {
+     "id": 18491,
+     "title": "Neon Genesis Evangelion: The End of Evangelion",
+     "year": "1997",
+     "release_date": "1997-07-19",
+     "overview": "Seele ordena un ataque sin cuartel contra NERV con el objetivo de destruir los Evas antes de que Gendo pueda provocar el Tercer Impacto y la unión de las almas humanas.",
+     "vote_average": 8.3,
+     "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Drama",
+      "Fantasía",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "J8t48KMGCo4"
     },
     {
      "id": 92060,
@@ -270,25 +293,6 @@
       "MUBI Amazon Channel"
      ],
      "trailer": "Luuw4yTTtRU"
-    },
-    {
-     "id": 10242,
-     "title": "¿Qué fue de Baby Jane?",
-     "year": "1962",
-     "release_date": "1962-10-31",
-     "overview": "Baby Jane fue una niña estrella en su juventud, años despues su carrera fracasa mientras su hermana Blanche triunfa como actriz. En el presente ambas hermanas, ya de avanzada edad, viven juntas. Blanche, que está paralítica por un extraño accidente que sucedió en el pasado, vive prácticamente secuestrada y maltratada por Jane, que sufre grandes transtornos psicológicos.",
-     "vote_average": 7.9,
-     "genres": [
-      "Terror",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/hNvM9dKmWlbLTXR92D3ASpQsm8K.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "3qFYjkFCxiE"
     }
    ]
   },
@@ -491,27 +495,6 @@
      "trailer": "tXploxlYWL4"
     },
     {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.4,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "IRKGIuL3728"
-    },
-    {
      "id": 1419406,
      "title": "Escuadrón letal",
      "year": "2025",
@@ -532,6 +515,27 @@
       "Movistar Plus+ Ficción Total "
      ],
      "trailer": "HZXVnn6GnVM"
+    },
+    {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.4,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "IRKGIuL3728"
     },
     {
      "id": 274,
@@ -1050,27 +1054,6 @@
      "trailer": "_PZpmTj1Q8Q"
     },
     {
-     "id": 1630423,
-     "title": "Sangre asesina",
-     "year": "2026",
-     "release_date": "2026-05-06",
-     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
-     "vote_average": 8.5,
-     "genres": [
-      "Acción",
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": ""
-    },
-    {
      "id": 122,
      "title": "El señor de los anillos: El retorno del rey",
      "year": "2003",
@@ -1095,6 +1078,27 @@
       "HBO Max Amazon Channel"
      ],
      "trailer": "h-9RYiqyqjk"
+    },
+    {
+     "id": 1630423,
+     "title": "Sangre asesina",
+     "year": "2026",
+     "release_date": "2026-05-06",
+     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
+     "vote_average": 8.5,
+     "genres": [
+      "Acción",
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": ""
     },
     {
      "id": 14537,
@@ -1571,9 +1575,7 @@
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel"
+      "Amazon Prime Video with Ads"
      ],
      "trailer": "4u87tmlj4oE"
     },
@@ -1640,6 +1642,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
      "providers": [
       "Netflix",
+      "Movistar Plus+",
       "Movistar Plus+ Ficción Total ",
       "Filmin",
       "fuboTV",
@@ -1859,7 +1862,8 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
     "providers": [
-     "Disney Plus"
+     "Disney Plus",
+     "fuboTV"
     ],
     "trailer": "sptc2IcHnc4"
    },
@@ -2047,49 +2051,45 @@
     "trailer": "_UOh0UX3alI"
    },
    {
-    "id": 1551025,
-    "title": "Guardaespaldas por navidad",
-    "year": "2026",
-    "release_date": "2026-11-18",
-    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.7,
+    "id": 38580,
+    "title": "La pequeña cerillera",
+    "year": "2006",
+    "release_date": "2006-09-07",
+    "overview": "Una niña intenta vender sus cerillas durante una noche nevada. Desesperada por mantenerse caliente, enciende los fósforos y las llamas le muestran una vida diferente para ella.",
+    "vote_average": 7.4,
     "genres": [
-     "Romance",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "providers": [
-     "Netflix",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "mFvtVPMa5ak"
-   },
-   {
-    "id": 10719,
-    "title": "Elf",
-    "year": "2003",
-    "release_date": "2003-11-07",
-    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
-    "vote_average": 6.7,
-    "genres": [
-     "Comedia",
+     "Animación",
+     "Drama",
      "Familia",
      "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/m1GLcysY6lucc6loGEGgYlyeWDJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dcGTfPk5NYqDmCP01ddzwl5m2V1.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/dcGTfPk5NYqDmCP01ddzwl5m2V1.jpg",
     "providers": [
-     "Netflix",
+     "Disney Plus"
+    ],
+    "trailer": ""
+   },
+   {
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
+    "genres": [
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "providers": [
      "Amazon Prime Video",
-     "Disney Plus",
-     "Netflix Standard with Ads",
-     "Tivify",
+     "fuboTV",
      "Amazon Prime Video with Ads"
     ],
-    "trailer": "14o38xfHlXc"
+    "trailer": "tLVd4ipC5Lc"
    },
    {
     "id": 508,
@@ -2117,49 +2117,50 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 845781,
-    "title": "Red One",
-    "year": "2024",
-    "release_date": "2024-10-31",
-    "overview": "Tras el secuestro de Papá Noel (nombre en clave: RED ONE), el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe formar equipo con el cazarrecompensas más infame del mundo (Chris Evans) en una misión trotamundos llena de acción para salvar la Navidad.",
-    "vote_average": 6.9,
+    "id": 10719,
+    "title": "Elf",
+    "year": "2003",
+    "release_date": "2003-11-07",
+    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+    "vote_average": 6.7,
     "genres": [
-     "Acción",
-     "Aventura",
      "Comedia",
+     "Familia",
      "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/dpskAcm71w5v8zQ8RmPmJiP31Om.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
     "providers": [
+     "Netflix",
      "Amazon Prime Video",
+     "Disney Plus",
+     "fuboTV",
+     "Netflix Standard with Ads",
+     "Tivify",
      "Amazon Prime Video with Ads"
     ],
-    "trailer": "RcER0_lZ2F4"
+    "trailer": "14o38xfHlXc"
    },
    {
-    "id": 672,
-    "title": "Harry Potter y la cámara secreta",
-    "year": "2002",
-    "release_date": "2002-11-13",
-    "overview": "Harry regresa a su segundo año a Hogwarts, pero descubre que cosas malas ocurren debido a que un sitio llamado la Cámara de los Secretos ha sido abierto por el heredero de Slytherin y hará que los hijos de muggles, los impuros, aparezcan petrificados misteriosamente por un animal monstruoso.",
-    "vote_average": 7.7,
+    "id": 1551025,
+    "title": "Guardaespaldas por navidad",
+    "year": "2026",
+    "release_date": "2026-11-18",
+    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+    "vote_average": 6.7,
     "genres": [
-     "Aventura",
-     "Fantasía"
+     "Romance",
+     "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/3nvGqfZE3yrsqehpF107byUdUSq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
     "providers": [
-     "Amazon Prime Video",
-     "Movistar Plus+ Ficción Total ",
-     "HBO Max",
-     "Amazon Prime Video with Ads",
-     "HBO Max Amazon Channel"
+     "Netflix",
+     "Netflix Standard with Ads"
     ],
-    "trailer": "0BVdmRbey-o"
+    "trailer": "mFvtVPMa5ak"
    }
   ],
   "romance": [
@@ -2351,6 +2352,25 @@
     "trailer": "HK0FizurLk0"
    },
    {
+    "id": 40096,
+    "title": "O Auto da Compadecida",
+    "year": "2000",
+    "release_date": "2000-09-15",
+    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
+    "vote_average": 8.4,
+    "genres": [
+     "Comedia",
+     "Drama",
+     "Fantasía",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "providers": [],
+    "trailer": "wDVdgnhiNlY"
+   },
+   {
     "id": 378064,
     "title": "A Silent Voice",
     "year": "2016",
@@ -2370,25 +2390,6 @@
      "Crunchyroll Amazon Channel"
     ],
     "trailer": "JLixtembASE"
-   },
-   {
-    "id": 40096,
-    "title": "O Auto da Compadecida",
-    "year": "2000",
-    "release_date": "2000-09-15",
-    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
-    "vote_average": 8.4,
-    "genres": [
-     "Comedia",
-     "Drama",
-     "Fantasía",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "providers": [],
-    "trailer": "wDVdgnhiNlY"
    },
    {
     "id": 696374,

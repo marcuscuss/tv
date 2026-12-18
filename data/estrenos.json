@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:01:50.849Z",
+ "actualizado": "2026-12-18T22:12:25.018Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,7 +7,7 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 6.8,
+   "vote_average": 6.7,
    "genres": [
     "Ciencia ficción",
     "Acción",
@@ -250,7 +250,9 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [],
+   "providers": [
+    "fuboTV"
+   ],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -345,7 +347,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 6,
+   "vote_average": 8,
    "genres": [
     "Aventura",
     "Comedia",
@@ -625,9 +627,10 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 0,
+   "vote_average": 6,
    "genres": [
-    "Terror"
+    "Terror",
+    "Fantasía"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
