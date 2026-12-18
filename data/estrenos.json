@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:15:56.981Z",
+ "actualizado": "2026-12-18T05:38:31.638Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -18,6 +18,22 @@
    "providers": [],
    "trailer": "Za9hdie_SPg",
    "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+  },
+  {
+   "id": 1170608,
+   "title": "Dune: Parte tres",
+   "release_date": "2026-12-18",
+   "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "vote_average": 7.2,
+   "genres": [
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "providers": [],
+   "trailer": "qdfXYN5kMBY",
+   "fondo": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
   },
   {
    "id": 1300968,
@@ -276,7 +292,7 @@
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
    "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-   "vote_average": 7.7,
+   "vote_average": 7.8,
    "genres": [
     "Animación",
     "Drama",
@@ -321,22 +337,6 @@
    ],
    "trailer": "vsXs3Km6UDw",
    "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
-  },
-  {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 6.1,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   }
  ],
  "upcoming": [
@@ -345,13 +345,13 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 0,
+   "vote_average": 6,
    "genres": [
     "Aventura",
     "Comedia",
     "Fantasía"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
    "providers": [],
    "trailer": "5cbwuO5ZM_w",
@@ -605,6 +605,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/gPTHVWTLHq8i2KwfGnJpgvcU4Sw.jpg"
   },
   {
+   "id": 1704914,
+   "title": "Carta blanca",
+   "release_date": "2027-01-06",
+   "overview": "Juan Faura se alista en la Legión para ser enviado a la Guerra de Marruecos. Allí queda atrapado en la venganza personal del jefe de pelotón, el sargento Antonio Bermejo, cuyo hermano acaba de ser torturado y asesinado en el Desastre de Annual. Ciego de ira, Bermejo arrastra a sus hombres a una misión suicida contra un poblado bereber que acabará en violencia desatada, locura y muerte.",
+   "vote_average": 0,
+   "genres": [
+    "Bélica",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
+  },
+  {
    "id": 1421903,
    "title": "Licantropo",
    "release_date": "2027-01-08",
@@ -650,21 +666,6 @@
    "providers": [],
    "trailer": "AhsA9ZqRAXQ",
    "fondo": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
-  },
-  {
-   "id": 1455247,
-   "title": "Veo caer edificios como rayos",
-   "release_date": "2027-01-08",
-   "overview": "",
-   "vote_average": 5,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
-   "providers": [],
-   "trailer": "sk7NF_LWhLs",
-   "fondo": "https://image.tmdb.org/t/p/original/l4h2Z7FIJDpAW8j06FV09SOd2pU.jpg"
   }
  ],
  "region": "ES"
