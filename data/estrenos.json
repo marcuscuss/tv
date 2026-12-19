@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T05:28:55.120Z",
+ "actualizado": "2026-12-19T12:33:01.848Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -85,6 +85,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
   },
   {
+   "id": 1567605,
+   "title": "Scrooge y los fantasmas de la Navidad",
+   "release_date": "2026-11-13",
+   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+   "vote_average": 7.5,
+   "genres": [
+    "Fantasía",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+   "providers": [],
+   "trailer": "D-n-lqKVr78",
+   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
+  },
+  {
    "id": 1538497,
    "title": "Hechizo: Bienvenidos a Hexe",
    "release_date": "2026-11-27",
@@ -104,38 +120,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
-   "id": 1567605,
-   "title": "Scrooge y los fantasmas de la Navidad",
-   "release_date": "2026-11-13",
-   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "vote_average": 7.5,
-   "genres": [
-    "Fantasía",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "providers": [],
-   "trailer": "D-n-lqKVr78",
-   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-  },
-  {
-   "id": 1400336,
-   "title": "Ahora los suegros son ellos",
-   "release_date": "2026-11-27",
-   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 6.9,
-   "genres": [
-    "Comedia",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-   "providers": [],
-   "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
-  },
-  {
    "id": 1379486,
    "title": "Victorian Psycho",
    "release_date": "2026-11-13",
@@ -150,6 +134,22 @@
    "providers": [],
    "trailer": "sDiFol_2j2I",
    "fondo": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg"
+  },
+  {
+   "id": 1400336,
+   "title": "Ahora los suegros son ellos",
+   "release_date": "2026-11-27",
+   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+   "vote_average": 7,
+   "genres": [
+    "Comedia",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "providers": [],
+   "trailer": "j0MROuSV-pA",
+   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
   },
   {
    "id": 1078446,
@@ -184,23 +184,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg"
   },
   {
-   "id": 891621,
-   "title": "Wild Horse Nine",
-   "release_date": "2026-11-13",
-   "overview": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-   "vote_average": 7.9,
-   "genres": [
-    "Comedia",
-    "Crimen",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "providers": [],
-   "trailer": "kqxuamKxRTo",
-   "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
-  },
-  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -219,6 +202,23 @@
    ],
    "trailer": "mtLd5CWuwbo",
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
+  },
+  {
+   "id": 891621,
+   "title": "Wild Horse Nine",
+   "release_date": "2026-11-13",
+   "overview": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
+   "vote_average": 7.9,
+   "genres": [
+    "Comedia",
+    "Crimen",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "providers": [],
+   "trailer": "kqxuamKxRTo",
+   "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
   },
   {
    "id": 1514026,
@@ -250,9 +250,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [
-    "fuboTV"
-   ],
+   "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -308,6 +306,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
+   "id": 1506401,
+   "title": "El niño",
+   "release_date": "2026-11-13",
+   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+   "vote_average": 7.6,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+   "providers": [
+    "Netflix"
+   ],
+   "trailer": "vsXs3Km6UDw",
+   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
+  },
+  {
    "id": 1433583,
    "title": "Oro sin ley",
    "release_date": "2026-11-27",
@@ -322,22 +337,6 @@
    "providers": [],
    "trailer": "7YpuMymmiJ8",
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
-  },
-  {
-   "id": 1124142,
-   "title": "Los rivales de Amziah King",
-   "release_date": "2026-11-13",
-   "overview": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
-   "vote_average": 6.6,
-   "genres": [
-    "Drama",
-    "Crimen"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/b2H3p1HnsA1oM79VbTPDsnstGcE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
-   "providers": [],
-   "trailer": "1RprmXBZOxk",
-   "fondo": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
   }
  ],
  "upcoming": [
@@ -353,7 +352,7 @@
     "Fantasía"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
    "providers": [],
    "trailer": "5cbwuO5ZM_w",
    "fondo": "https://image.tmdb.org/t/p/original/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T05:29:05.387Z",
+ "actualizado": "2026-12-19T12:33:11.120Z",
  "usuario": "marcus_cus",
  "porque": [],
  "generos": [
@@ -22,7 +22,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
-     "providers": [],
+     "providers": [
+      "Filmin"
+     ],
      "trailer": "mC2gOyWuSEY"
     },
     {
@@ -136,7 +138,7 @@
      "year": "2026",
      "release_date": "2026-05-21",
      "overview": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
-     "vote_average": 8.1,
+     "vote_average": 8.2,
      "genres": [
       "Terror",
       "Acción",
@@ -426,7 +428,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
-     "providers": [],
+     "providers": [
+      "Filmin"
+     ],
      "trailer": "mC2gOyWuSEY"
     },
     {
@@ -845,8 +849,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
      "providers": [
       "Disney Plus",
-      "fuboTV",
-      "Tivify"
+      "fuboTV"
      ],
      "trailer": "-f5PwE_Q8Fs"
     },
@@ -1751,7 +1754,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
-     "providers": [],
+     "providers": [
+      "Filmin"
+     ],
      "trailer": "hBtSF4-cnzk"
     },
     {
@@ -1875,7 +1880,7 @@
     "year": "2026",
     "release_date": "2026-12-02",
     "overview": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-    "vote_average": 6.5,
+    "vote_average": 6.6,
     "genres": [
      "Familia",
      "Comedia",
@@ -1936,6 +1941,23 @@
     "trailer": "VfBCYaGu7Ts"
    },
    {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
+   },
+   {
     "id": 8871,
     "title": "El Grinch",
     "year": "2000",
@@ -1964,21 +1986,24 @@
     "trailer": "SL0YugjtkiI"
    },
    {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
     "genres": [
-     "Fantasía",
-     "Comedia"
+     "Acción",
+     "Suspense"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 1581,
@@ -2003,26 +2028,6 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "8j9RVBBMHLU"
-   },
-   {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 360920,
