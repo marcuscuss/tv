@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:12:25.018Z",
+ "actualizado": "2026-12-19T05:28:55.120Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -24,12 +24,12 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 7.2,
+   "vote_average": 7.3,
    "genres": [
     "Ciencia ficción",
     "Aventura"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "providers": [],
    "trailer": "qdfXYN5kMBY",
@@ -124,7 +124,7 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 7,
+   "vote_average": 6.9,
    "genres": [
     "Comedia",
     "Romance"
@@ -140,7 +140,7 @@
    "title": "Victorian Psycho",
    "release_date": "2026-11-13",
    "overview": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "vote_average": 6.4,
+   "vote_average": 6.5,
    "genres": [
     "Terror",
     "Suspense"
@@ -156,7 +156,7 @@
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
    "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 6.9,
+   "vote_average": 7,
    "genres": [
     "Acción",
     "Comedia"
@@ -232,10 +232,10 @@
     "Fantasía"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
    "providers": [],
    "trailer": "bj7LulOkqUM",
-   "fondo": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/kghxBvN7f3vUt377yjO4ygbefYN.jpg"
   },
   {
    "id": 1288059,
@@ -324,21 +324,20 @@
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
-   "id": 1506401,
-   "title": "El niño",
+   "id": 1124142,
+   "title": "Los rivales de Amziah King",
    "release_date": "2026-11-13",
-   "overview": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-   "vote_average": 7.6,
+   "overview": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
+   "vote_average": 6.6,
    "genres": [
-    "Drama"
+    "Drama",
+    "Crimen"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-   "providers": [
-    "Netflix"
-   ],
-   "trailer": "vsXs3Km6UDw",
-   "fondo": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/b2H3p1HnsA1oM79VbTPDsnstGcE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+   "providers": [],
+   "trailer": "1RprmXBZOxk",
+   "fondo": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
   }
  ],
  "upcoming": [
@@ -627,7 +626,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 6,
+   "vote_average": 8,
    "genres": [
     "Terror",
     "Fantasía"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:12:32.653Z",
+ "actualizado": "2026-12-19T05:29:05.387Z",
  "usuario": "marcus_cus",
  "porque": [],
  "generos": [
@@ -37,7 +37,8 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción"
+      "Acción",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
@@ -135,7 +136,7 @@
      "year": "2026",
      "release_date": "2026-05-21",
      "overview": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
-     "vote_average": 8.2,
+     "vote_average": 8.1,
      "genres": [
       "Terror",
       "Acción",
@@ -815,7 +816,8 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción"
+      "Acción",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
@@ -1873,7 +1875,7 @@
     "year": "2026",
     "release_date": "2026-12-02",
     "overview": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-    "vote_average": 6.6,
+    "vote_average": 6.5,
     "genres": [
      "Familia",
      "Comedia",
