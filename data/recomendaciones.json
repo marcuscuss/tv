@@ -1,12 +1,353 @@
 {
- "actualizado": "2026-12-19T12:33:11.120Z",
+ "actualizado": "2026-12-19T21:30:19.762Z",
  "usuario": "marcus_cus",
- "porque": [],
+ "porque": [
+  {
+   "titulo": "Porque te gustó Dune: Part Three",
+   "base": {
+    "id": 1170608,
+    "title": "Dune: Part Three"
+   },
+   "items": [
+    {
+     "id": 693134,
+     "title": "Dune: Parte dos",
+     "year": "2024",
+     "release_date": "2024-02-27",
+     "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+     "vote_average": 8.1,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "trailer": "nWzes49-2DA"
+    },
+    {
+     "id": 188927,
+     "title": "Star Trek III. Más allá",
+     "year": "2016",
+     "release_date": "2016-07-07",
+     "overview": "El USS Enterprise, la nave insignia de la Flota Estelar, liderada por el capitán James T. Kirk, vuelve a surcar el universo, para proteger la Tierra y el resto de planetas aliados. Pero la tranquilidad durará poco y el peligro acecha. La primera etapa de su misión les llevará a un territorio desconocido, y su travesía pronto se convertirá en una carrera por la supervivencia, cuando se enfrenten a un nuevo y fiero enemigo, Krall, de una especie alienígena avanzada. A la vez que intentan encontrar el modo de volver a la Tierra, su objetivo será proteger el futuro de la raza humana y preservar la armonía entre especies...",
+     "vote_average": 6.8,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2yfbpstJY4Fan8DSfPFDl05jx9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+     "providers": [
+      "Netflix",
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Netflix Standard with Ads",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "t0jgLoLAr-E"
+    },
+    {
+     "id": 934632,
+     "title": "Rebel Moon (Parte dos): La guerrera que deja marcas",
+     "year": "2024",
+     "release_date": "2024-04-19",
+     "overview": "Los rebeldes se preparan para luchar contra las implacables fuerzas del Mundomadre mientras se forjan vínculos inquebrantables, surgen nuevos héroes y nacen las leyendas.",
+     "vote_average": 6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/ivhOeG5S2CzKjcKhureKAtfonHg.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "zUTQ8atM_9U"
+    },
+    {
+     "id": 348350,
+     "title": "Han Solo: Una historia de Star Wars",
+     "year": "2018",
+     "release_date": "2018-05-15",
+     "overview": "Precuela de la saga Star Wars, en la que se conocerán los primeros pasos que dio el personaje de Han Solo, desde joven hasta convertirse en el antihéroe que vimos en \"Una nueva esperanza\", antes de que se encontrase con Luke y Obi-Wan en la cantina de Mos Eisley.",
+     "vote_average": 6.5,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/zBKHsO4kCIZOT8hRlGagKDL8sSF.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "C-YZiAXcbY8"
+    },
+    {
+     "id": 181812,
+     "title": "Star Wars: El ascenso de Skywalker",
+     "year": "2019",
+     "release_date": "2019-12-18",
+     "overview": "Los restos de la Resistencia se enfrentan una vez más a la Primera Orden, involucrando conflictos del pasado y del presente. Mientras tanto, el antiguo conflicto entre los Jedi y los Sith llegará a su clímax, lo que llevará a la saga de los Skywalker a un final definitivo.",
+     "vote_average": 6.2,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/oeQxq6If4DcW6ADIYCF9SQwKov.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "82R2u7OuGOA"
+    },
+    {
+     "id": 438631,
+     "title": "Dune",
+     "year": "2021",
+     "release_date": "2021-09-15",
+     "overview": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+     "vote_average": 7.8,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+     "providers": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "HBO Max",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "trailer": "kPjOcWHVNGo"
+    },
+    {
+     "id": 330459,
+     "title": "Rogue One: Una historia de Star Wars",
+     "year": "2016",
+     "release_date": "2016-12-14",
+     "overview": "El Imperio Galáctico ha terminado de construir el arma más poderosa de todas, la Estrella de la muerte, pero un grupo de rebeldes decide realizar una misión de muy alto riesgo: robar los planos de dicha estación antes de que entre en operaciones, mientras se enfrentan también al poderoso Lord Sith conocido como Darth Vader, discípulo del despiadado Emperador Palpatine.",
+     "vote_average": 7.5,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/mAqgFQxaBaLkcQBRQf9YnAz9sNQ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "Xcs4OpUJWrM"
+    },
+    {
+     "id": 841,
+     "title": "Dune",
+     "year": "1984",
+     "release_date": "1984-12-14",
+     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
+     "vote_average": 6.2,
+     "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+     "providers": [
+      "Filmin",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "mtLd5CWuwbo"
+    },
+    {
+     "id": 848326,
+     "title": "Rebel Moon (Parte uno): La niña del fuego",
+     "year": "2023",
+     "release_date": "2023-12-15",
+     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "vote_average": 6.2,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "fk9UKHyKxU8"
+    },
+    {
+     "id": 339964,
+     "title": "Valerian y la ciudad de los mil planetas",
+     "year": "2017",
+     "release_date": "2017-07-19",
+     "overview": "Una fuerza oscura amenaza a Alpha, una vasta metrópolis y hogar de especies de mil planetas. Los agentes especiales Valerian y Laureline deben correr para identificar la amenaza y salvaguardar no solo a Alpha, sino al futuro del universo.",
+     "vote_average": 6.7,
+     "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2LCXydoQK4dRE0jT2RHTQfWVBcx.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+     "providers": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "O-ZfU8QfqgE"
+    },
+    {
+     "id": 54138,
+     "title": "Star Trek II. En la oscuridad",
+     "year": "2013",
+     "release_date": "2013-05-05",
+     "overview": "Cuando a la tripulación de la nave Enterprise le ordenan que regrese a casa, en la Tierra se enfrentan a una terrorífica fuerza que, aparentemente desde dentro, ha perpetrado un ataque a la cúpula de la Federación y todo lo que ésta representa, sumiendo a la flota en una profunda crisis. Para intentar solucionar el problema, y con un asunto personal que resolver, el capitán Kirk encabeza una incursión a un planeta en guerra, para capturar a un hombre que es un arma de destrucción masiva. A medida que nuestros héroes se van sumergiendo en una épica partida de ajedrez a vida o muerte, la lealtad se verá puesta a prueba, las amistades se romperán, y habrá que hacer ciertos sacrificios por la única familia que le queda a Kirk: su tripulación.",
+     "vote_average": 7.3,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/7ncnBVignnCQ4vFNxiSLWDpFUcs.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/npDrIM6ZbuD7nUxI7ZzNBxs4IRF.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/npDrIM6ZbuD7nUxI7ZzNBxs4IRF.jpg",
+     "providers": [
+      "Netflix",
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Netflix Standard with Ads",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "FFAiOtL_rNo"
+    },
+    {
+     "id": 299687,
+     "title": "La quinta ola",
+     "year": "2016",
+     "release_date": "2016-01-14",
+     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+     "vote_average": 6,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "providers": [
+      "Netflix"
+     ],
+     "trailer": "kmxLybfGNC4"
+    },
+    {
+     "id": 262504,
+     "title": "La serie Divergente: Leal",
+     "year": "2016",
+     "release_date": "2016-03-09",
+     "overview": "Tras las revelaciones trascendentales de 'Insurgente', Tris debe escapar con Cuatro e ir más allá del muro que rodea Chicago. Por primera vez dejarán la única ciudad y familia que conocen. Una vez fuera, todo aquello que presuponían como cierto, pierde cualquier sentido tras la revelación de nuevas verdades. Tris y Cuatro deben decidir rápidamente en quién confiar mientras se inicia una guerra despiadada que amenaza a toda la humanidad. Para sobrevivir, Tris se verá forzada a tomar decisiones imposibles sobre el coraje, la lealtad, el sacrificio y el amor.",
+     "vote_average": 6.1,
+     "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/mrzK6fJY6sCNjBdD3JY1AHGQWKS.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
+     "providers": [
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "ESJBomF-9Y8"
+    },
+    {
+     "id": 1895,
+     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
+     "year": "2005",
+     "release_date": "2005-05-17",
+     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
+     "vote_average": 7.5,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "kqkfjBKmWc4"
+    }
+   ]
+  }
+ ],
  "generos": [
   {
    "id": 27,
    "nombre": "Terror",
    "items": [
+    {
+     "id": 1311031,
+     "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+     "year": "2025",
+     "release_date": "2025-07-18",
+     "overview": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+     "vote_average": 8.8,
+     "genres": [
+      "Animación",
+      "Acción",
+      "Fantasía",
+      "Drama",
+      "Terror"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+     "providers": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Disney Plus",
+      "Netflix Standard with Ads",
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "X3E4zogzWsY"
+    },
     {
      "id": 539,
      "title": "Psicosis",
@@ -188,6 +529,7 @@
      "providers": [
       "Movistar Plus+",
       "Movistar Plus+ Ficción Total ",
+      "Filmin",
       "SkyShowtime",
       "Sky Showtime Amazon Channel"
      ],
@@ -274,28 +616,6 @@
       "Artiflix"
      ],
      "trailer": "6_uvMK0dbMY"
-    },
-    {
-     "id": 10728,
-     "title": "Fausto",
-     "year": "1926",
-     "release_date": "1926-10-14",
-     "overview": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
-     "vote_average": 7.9,
-     "genres": [
-      "Fantasía",
-      "Drama",
-      "Terror"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/lj4g6zt8oSE9YU9zO1zpolmluDW.jpg",
-     "providers": [
-      "Filmin",
-      "MUBI",
-      "MUBI Amazon Channel"
-     ],
-     "trailer": "Luuw4yTTtRU"
     }
    ]
   },
@@ -500,6 +820,25 @@
      "trailer": "tXploxlYWL4"
     },
     {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.4,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "IRKGIuL3728"
+    },
+    {
      "id": 1419406,
      "title": "Escuadrón letal",
      "year": "2025",
@@ -520,27 +859,6 @@
       "Movistar Plus+ Ficción Total "
      ],
      "trailer": "HZXVnn6GnVM"
-    },
-    {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.4,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "IRKGIuL3728"
     },
     {
      "id": 274,
@@ -582,6 +900,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
+      "Filmin",
       "SkyShowtime",
       "Sky Showtime Amazon Channel"
      ],
@@ -745,7 +1064,7 @@
     },
     {
      "id": 105,
-     "title": "Regreso al futuro",
+     "title": "Regreso al Futuro",
      "year": "1985",
      "release_date": "1985-07-03",
      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
@@ -755,12 +1074,13 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/owk40tn1sFJmC7bhamEpmhdZPKa.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
+      "Filmin",
       "SkyShowtime",
       "Amazon Prime Video with Ads",
       "Sky Showtime Amazon Channel"
@@ -891,6 +1211,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/1EAxNqdkVnp48a7NUuNBHGflowM.jpg",
      "providers": [
+      "Netflix",
+      "Netflix Standard with Ads",
       "Animebox Channel Amazon Channel"
      ],
      "trailer": "Vjl9ApttZE8"
@@ -974,7 +1296,9 @@
      "genres": [
       "Animación",
       "Acción",
-      "Fantasía"
+      "Fantasía",
+      "Drama",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -1165,8 +1489,8 @@
       "Drama"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/h4qelr0ZuCLoXZZSgaSa28z2fBO.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/h4qelr0ZuCLoXZZSgaSa28z2fBO.jpg",
      "providers": [
       "Movistar Plus+",
       "Movistar Plus+ Ficción Total ",
@@ -1412,7 +1736,7 @@
     },
     {
      "id": 105,
-     "title": "Regreso al futuro",
+     "title": "Regreso al Futuro",
      "year": "1985",
      "release_date": "1985-07-03",
      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
@@ -1422,12 +1746,13 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/owk40tn1sFJmC7bhamEpmhdZPKa.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
+      "Filmin",
       "SkyShowtime",
       "Amazon Prime Video with Ads",
       "Sky Showtime Amazon Channel"
@@ -1564,6 +1889,34 @@
      "trailer": "90HAqMk7qv0"
     },
     {
+     "id": 1311031,
+     "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+     "year": "2025",
+     "release_date": "2025-07-18",
+     "overview": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+     "vote_average": 8.8,
+     "genres": [
+      "Animación",
+      "Acción",
+      "Fantasía",
+      "Drama",
+      "Terror"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+     "providers": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Disney Plus",
+      "Netflix Standard with Ads",
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "X3E4zogzWsY"
+    },
+    {
      "id": 278,
      "title": "Cadena perpetua",
      "year": "1994",
@@ -1674,10 +2027,28 @@
      "providers": [
       "Movistar Plus+",
       "Movistar Plus+ Ficción Total ",
+      "Filmin",
       "SkyShowtime",
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "0Z9cLiliBh0"
+    },
+    {
+     "id": 1232449,
+     "title": "Young Hearts",
+     "year": "2024",
+     "release_date": "2024-10-26",
+     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
+     "vote_average": 8.5,
+     "genres": [
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "providers": [],
+     "trailer": "ijaLan082S8"
     },
     {
      "id": 936075,
@@ -1700,23 +2071,6 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "o1HQSh6zZ8s"
-    },
-    {
-     "id": 1232449,
-     "title": "Young Hearts",
-     "year": "2024",
-     "release_date": "2024-10-26",
-     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
-     "vote_average": 8.5,
-     "genres": [
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "providers": [],
-     "trailer": "ijaLan082S8"
     },
     {
      "id": 1630423,
@@ -1825,29 +2179,6 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "TYku4P7MHdo"
-    },
-    {
-     "id": 496243,
-     "title": "Parásitos",
-     "year": "2019",
-     "release_date": "2019-05-30",
-     "overview": "Tanto Gi Taek (Song Kang-ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo-sik), empieza a dar clases particulares en casa de Park (Lee Seon-gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.",
-     "vote_average": 8.5,
-     "genres": [
-      "Comedia",
-      "Suspense",
-      "Drama"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/4N55tgxDW0RRATyrZHbx0q9HUKv.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
-     "providers": [
-      "Netflix",
-      "Amazon Prime Video",
-      "Netflix Standard with Ads",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "-PtU49Aol00"
     }
    ]
   }
@@ -1880,7 +2211,7 @@
     "year": "2026",
     "release_date": "2026-12-02",
     "overview": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-    "vote_average": 6.6,
+    "vote_average": 6.5,
     "genres": [
      "Familia",
      "Comedia",
@@ -1977,6 +2308,7 @@
      "Amazon Prime Video",
      "Disney Plus",
      "Movistar Plus+ Ficción Total ",
+     "Filmin",
      "fuboTV",
      "SkyShowtime",
      "Netflix Standard with Ads",
@@ -1984,50 +2316,6 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "SL0YugjtkiI"
-   },
-   {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
-   },
-   {
-    "id": 1581,
-    "title": "The Holiday (Vacaciones)",
-    "year": "2006",
-    "release_date": "2006-12-05",
-    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-    "vote_average": 7.1,
-    "genres": [
-     "Comedia",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "SkyShowtime",
-     "Amazon Prime Video with Ads",
-     "AMC Channels Amazon Channel",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "8j9RVBBMHLU"
    },
    {
     "id": 360920,
@@ -2058,45 +2346,74 @@
     "trailer": "_UOh0UX3alI"
    },
    {
-    "id": 38580,
-    "title": "La pequeña cerillera",
+    "id": 1581,
+    "title": "The Holiday (Vacaciones)",
     "year": "2006",
-    "release_date": "2006-09-07",
-    "overview": "Una niña intenta vender sus cerillas durante una noche nevada. Desesperada por mantenerse caliente, enciende los fósforos y las llamas le muestran una vida diferente para ella.",
-    "vote_average": 7.4,
+    "release_date": "2006-12-05",
+    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "vote_average": 7.1,
     "genres": [
-     "Animación",
-     "Drama",
+     "Comedia",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "Filmin",
+     "SkyShowtime",
+     "Amazon Prime Video with Ads",
+     "AMC Channels Amazon Channel",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "8j9RVBBMHLU"
+   },
+   {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
+   },
+   {
+    "id": 10719,
+    "title": "Elf",
+    "year": "2003",
+    "release_date": "2003-11-07",
+    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+    "vote_average": 6.7,
+    "genres": [
+     "Comedia",
      "Familia",
      "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/m1GLcysY6lucc6loGEGgYlyeWDJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/dcGTfPk5NYqDmCP01ddzwl5m2V1.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/dcGTfPk5NYqDmCP01ddzwl5m2V1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
     "providers": [
-     "Disney Plus"
-    ],
-    "trailer": ""
-   },
-   {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
-    "genres": [
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "providers": [
+     "Netflix",
      "Amazon Prime Video",
+     "Disney Plus",
      "fuboTV",
+     "Netflix Standard with Ads",
      "Amazon Prime Video with Ads"
     ],
-    "trailer": "tLVd4ipC5Lc"
+    "trailer": "14o38xfHlXc"
    },
    {
     "id": 508,
@@ -2124,30 +2441,28 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 10719,
-    "title": "Elf",
-    "year": "2003",
-    "release_date": "2003-11-07",
-    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+    "id": 5255,
+    "title": "Polar Express",
+    "year": "2004",
+    "release_date": "2004-11-10",
+    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
     "vote_average": 6.7,
     "genres": [
-     "Comedia",
+     "Aventura",
+     "Animación",
      "Familia",
      "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
     "providers": [
      "Netflix",
-     "Amazon Prime Video",
      "Disney Plus",
      "fuboTV",
-     "Netflix Standard with Ads",
-     "Tivify",
-     "Amazon Prime Video with Ads"
+     "Netflix Standard with Ads"
     ],
-    "trailer": "14o38xfHlXc"
+    "trailer": "4XkHPphBN_Q"
    },
    {
     "id": 1551025,
@@ -2168,6 +2483,26 @@
      "Netflix Standard with Ads"
     ],
     "trailer": "mFvtVPMa5ak"
+   },
+   {
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
+    "genres": [
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "fuboTV",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "tLVd4ipC5Lc"
    }
   ],
   "romance": [

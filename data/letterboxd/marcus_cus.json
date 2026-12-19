@@ -1,8 +1,20 @@
 {
- "actualizado": "2026-12-18T22:12:16.268Z",
+ "actualizado": "2026-12-19T21:29:47.730Z",
  "user": "marcus_cus",
  "profile": "https://letterboxd.com/marcus_cus/",
  "diary": [
+  {
+   "title": "Dune: Part Three",
+   "year": "2026",
+   "rating": 5,
+   "watched": "2026-12-19",
+   "rewatch": false,
+   "liked": true,
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-300-0-450-crop.jpg?v=f577c5b9e7",
+   "tmdbId": 1170608,
+   "review": "",
+   "url": "https://letterboxd.com/marcus_cus/film/dune-part-three/"
+  },
   {
    "title": "The Iron Giant",
    "year": "1999",
@@ -110,18 +122,6 @@
    "tmdbId": 687163,
    "review": "",
    "url": "https://letterboxd.com/marcus_cus/film/project-hail-mary/"
-  },
-  {
-   "title": "God's Crooked Lines",
-   "year": "2022",
-   "rating": 3,
-   "watched": "2026-08-26",
-   "rewatch": false,
-   "liked": false,
-   "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/2/1/1/802211-god-s-crooked-lines-0-300-0-450-crop.jpg?v=77ed5f3e51",
-   "tmdbId": 890980,
-   "review": "",
-   "url": "https://letterboxd.com/marcus_cus/film/gods-crooked-lines-2022/"
   }
  ],
  "lists": []
