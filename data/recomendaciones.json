@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:30:19.762Z",
+ "actualizado": "2026-12-20T05:20:07.509Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -479,7 +479,7 @@
      "year": "2026",
      "release_date": "2026-05-21",
      "overview": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
-     "vote_average": 8.2,
+     "vote_average": 8.1,
      "genres": [
       "Terror",
       "Acción",
@@ -961,7 +961,7 @@
      "title": "Spider-Man: Brand New Day",
      "year": "2026",
      "release_date": "2026-07-29",
-     "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+     "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
      "vote_average": 8.4,
      "genres": [
       "Ciencia ficción",
@@ -979,7 +979,7 @@
      "title": "Spider-Man: Un nuevo universo",
      "year": "2018",
      "release_date": "2018-12-06",
-     "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
+     "overview": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
      "vote_average": 8.4,
      "genres": [
       "Animación",
@@ -1046,7 +1046,7 @@
      "title": "Spider-Man: Cruzando el Multiverso",
      "year": "2023",
      "release_date": "2023-05-31",
-     "overview": "Tras reencontrarse con Gwen Stacy, el amigable vecindario de Spider-Man de Brooklyn al completo es catapultado a través del Multiverso, donde se encuentra con un equipo de Spidermans encargados de proteger su propia existencia. Pero cuando los héroes se enfrentan sobre cómo manejar una nueva amenaza, Miles se encuentra enfrentado a las otras Arañas y debe redefinir lo que significa ser un héroe para poder salvar a la gente que más quiere.",
+     "overview": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
      "vote_average": 8.3,
      "genres": [
       "Animación",
@@ -1528,24 +1528,6 @@
      "trailer": "h-9RYiqyqjk"
     },
     {
-     "id": 969681,
-     "title": "Spider-Man: Brand New Day",
-     "year": "2026",
-     "release_date": "2026-07-29",
-     "overview": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-     "vote_average": 8.4,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "providers": [],
-     "trailer": "o8EccyRIwQQ"
-    },
-    {
      "id": 620249,
      "title": "La leyenda de Hei",
      "year": "2019",
@@ -1566,6 +1548,24 @@
       "Amazon Prime Video with Ads"
      ],
      "trailer": "NC9M8QYRZpE"
+    },
+    {
+     "id": 969681,
+     "title": "Spider-Man: Brand New Day",
+     "year": "2026",
+     "release_date": "2026-07-29",
+     "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+     "vote_average": 8.4,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "providers": [],
+     "trailer": "o8EccyRIwQQ"
     }
    ]
   },
@@ -2470,7 +2470,7 @@
     "year": "2026",
     "release_date": "2026-11-18",
     "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.7,
+    "vote_average": 6.6,
     "genres": [
      "Romance",
      "Comedia"
