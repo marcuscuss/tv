@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:38:59.215Z",
+ "actualizado": "2026-12-20T21:47:05.664Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -706,7 +706,6 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "providers": [
-      "Movistar Plus+ Ficción Total ",
       "fuboTV"
      ],
      "trailer": "Yydi7TMo5n0"
@@ -1074,7 +1073,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
@@ -1648,7 +1647,6 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
      "providers": [
-      "Movistar Plus+ Ficción Total ",
       "fuboTV"
      ],
      "trailer": "Yydi7TMo5n0"
@@ -1746,7 +1744,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
@@ -1930,7 +1928,6 @@
      "fondo": "https://image.tmdb.org/t/p/original/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
      "providers": [
       "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "4u87tmlj4oE"
@@ -2032,23 +2029,6 @@
      "trailer": "0Z9cLiliBh0"
     },
     {
-     "id": 1232449,
-     "title": "Young Hearts",
-     "year": "2024",
-     "release_date": "2024-10-26",
-     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
-     "vote_average": 8.5,
-     "genres": [
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "providers": [],
-     "trailer": "ijaLan082S8"
-    },
-    {
      "id": 936075,
      "title": "Michael",
      "year": "2026",
@@ -2071,25 +2051,21 @@
      "trailer": "o1HQSh6zZ8s"
     },
     {
-     "id": 1630423,
-     "title": "Sangre asesina",
-     "year": "2026",
-     "release_date": "2026-05-06",
-     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
+     "id": 1232449,
+     "title": "Young Hearts",
+     "year": "2024",
+     "release_date": "2024-10-26",
+     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
      "vote_average": 8.5,
      "genres": [
-      "Acción",
       "Drama",
       "Romance"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": ""
+     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "providers": [],
+     "trailer": "ijaLan082S8"
     },
     {
      "id": 497,
@@ -2110,6 +2086,27 @@
       "Filmin"
      ],
      "trailer": "hBtSF4-cnzk"
+    },
+    {
+     "id": 1630423,
+     "title": "Sangre asesina",
+     "year": "2026",
+     "release_date": "2026-05-06",
+     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
+     "vote_average": 8.5,
+     "genres": [
+      "Acción",
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": ""
     },
     {
      "id": 19404,
@@ -2226,27 +2223,21 @@
     "trailer": "PEVkJHLq4rQ"
    },
    {
-    "id": 671,
-    "title": "Harry Potter y la piedra filosofal",
-    "year": "2001",
-    "release_date": "2001-11-16",
-    "overview": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
-    "vote_average": 7.9,
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
     "genres": [
-     "Aventura",
-     "Fantasía"
+     "Fantasía",
+     "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "Movistar Plus+ Ficción Total ",
-     "HBO Max",
-     "Amazon Prime Video with Ads",
-     "HBO Max Amazon Channel"
-    ],
-    "trailer": "WE4AJuIvG1Y"
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 772,
@@ -2268,23 +2259,6 @@
      "fuboTV"
     ],
     "trailer": "VfBCYaGu7Ts"
-   },
-   {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 8871,
@@ -2439,28 +2413,24 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
     "genres": [
-     "Aventura",
-     "Animación",
-     "Familia",
-     "Fantasía"
+     "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
     "providers": [
-     "Netflix",
-     "Disney Plus",
+     "Amazon Prime Video",
      "fuboTV",
-     "Netflix Standard with Ads"
+     "Amazon Prime Video with Ads"
     ],
-    "trailer": "4XkHPphBN_Q"
+    "trailer": "tLVd4ipC5Lc"
    },
    {
     "id": 1551025,
@@ -2483,24 +2453,48 @@
     "trailer": "mFvtVPMa5ak"
    },
    {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
+    "id": 1585,
+    "title": "¡Qué bello es vivir!",
+    "year": "1946",
+    "release_date": "1946-12-20",
+    "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+    "vote_average": 8.3,
     "genres": [
-     "Comedia"
+     "Drama",
+     "Familia",
+     "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
     "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
+     "Filmin"
     ],
-    "trailer": "tLVd4ipC5Lc"
+    "trailer": "iLR3gZrU2Xo"
+   },
+   {
+    "id": 5255,
+    "title": "Polar Express",
+    "year": "2004",
+    "release_date": "2004-11-10",
+    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+    "vote_average": 6.7,
+    "genres": [
+     "Aventura",
+     "Animación",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "providers": [
+     "Netflix",
+     "Disney Plus",
+     "fuboTV",
+     "Netflix Standard with Ads"
+    ],
+    "trailer": "4XkHPphBN_Q"
    }
   ],
   "romance": [

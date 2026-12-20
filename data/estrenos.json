@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:38:47.221Z",
+ "actualizado": "2026-12-20T21:46:55.847Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -14,10 +14,10 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
   },
   {
    "id": 1170608,
@@ -27,7 +27,7 @@
    "vote_average": 7.4,
    "genres": [
     "Ciencia ficción",
-    "Aventura"
+    "Drama"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
@@ -259,7 +259,7 @@
    "title": "Fatherland",
    "release_date": "2026-12-04",
    "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7.1,
+   "vote_average": 7,
    "genres": [
     "Drama",
     "Historia"
@@ -462,7 +462,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 0,
+   "vote_average": 10,
    "genres": [
     "Aventura",
     "Animación",
