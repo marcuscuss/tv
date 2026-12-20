@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T05:20:07.509Z",
+ "actualizado": "2026-12-20T12:38:59.215Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -164,25 +164,22 @@
      "trailer": "Xcs4OpUJWrM"
     },
     {
-     "id": 841,
-     "title": "Dune",
-     "year": "1984",
-     "release_date": "1984-12-14",
-     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-     "vote_average": 6.2,
+     "id": 80274,
+     "title": "El juego de Ender",
+     "year": "2013",
+     "release_date": "2013-10-24",
+     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
+     "vote_average": 6.6,
      "genres": [
-      "Acción",
       "Ciencia ficción",
+      "Acción",
       "Aventura"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "providers": [
-      "Filmin",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "mtLd5CWuwbo"
+     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "providers": [],
+     "trailer": "5YM5f9YU3V0"
     },
     {
      "id": 848326,
@@ -250,26 +247,6 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
-     "id": 299687,
-     "title": "La quinta ola",
-     "year": "2016",
-     "release_date": "2016-01-14",
-     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
-     "vote_average": 6,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "providers": [
-      "Netflix"
-     ],
-     "trailer": "kmxLybfGNC4"
-    },
-    {
      "id": 262504,
      "title": "La serie Divergente: Leal",
      "year": "2016",
@@ -311,6 +288,27 @@
       "Disney Plus"
      ],
      "trailer": "kqkfjBKmWc4"
+    },
+    {
+     "id": 559581,
+     "title": "Polizón",
+     "year": "2021",
+     "release_date": "2021-06-24",
+     "overview": "La tripulación de una nave espacial que se dirige a Marte descubre inesperadamente la presencia de un polizón a bordo que provoca accidentalmente daños graves en los sistemas de soporte vital de la nave. Sin combustible para regresar a la Tierra y sin medios suficientes para sobrevivir mucho tiempo a la deriva, los tripulantes deciden \"acabar\" con la presencia del intruso a cualquier precio. Sólo una investigadora médica (Kendrick) que viaja con ellos se opone a una decisión que traerá consecuencias funestas para sus tripulantes.",
+     "vote_average": 6,
+     "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/5wEKcx7g3YRocecq18MwZd4dTyd.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/cBGQMVohebbWfmEGdezjyOdW7MO.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/4FPP2n1uazvlWvzIqn8ysaOpEID.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "k4lBpjhwJsA"
     }
    ]
   }
