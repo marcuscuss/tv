@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T05:55:20.958Z",
+ "actualizado": "2026-12-21T15:49:26.681Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -13,11 +13,11 @@
     "Acción",
     "Aventura"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   },
   {
    "id": 1170608,
@@ -124,7 +124,7 @@
    "title": "Victorian Psycho",
    "release_date": "2026-11-13",
    "overview": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "vote_average": 6.6,
+   "vote_average": 6.5,
    "genres": [
     "Terror",
     "Suspense"
@@ -354,6 +354,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
   },
   {
+   "id": 1408207,
+   "title": "Año Cero: El Nacimiento De Cristo",
+   "release_date": "2026-12-25",
+   "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+   "vote_average": 7.8,
+   "genres": [
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+   "providers": [],
+   "trailer": "lRF1Etsd4wo",
+   "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
+  },
+  {
    "id": 1777750,
    "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
@@ -459,7 +475,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 10,
+   "vote_average": 8,
    "genres": [
     "Aventura",
     "Animación",
@@ -648,21 +664,6 @@
    "providers": [],
    "trailer": "Gn_fnZku2XU",
    "fondo": "https://image.tmdb.org/t/p/original/m992n3hkPkncKK2n2UDi5FJabRv.jpg"
-  },
-  {
-   "id": 1341138,
-   "title": "Relajadas y muy peligrosas",
-   "release_date": "2027-01-08",
-   "overview": "Tres amigas se van a pasar el fin de semana a un spa, pero la estancia se convierte en un caos cuando se les une otra amiga, muy juerguista.",
-   "vote_average": 6.4,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/5iuGOFh2qRChIKEwdyLiyhIRQv3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
-   "providers": [],
-   "trailer": "AhsA9ZqRAXQ",
-   "fondo": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
   }
  ],
  "region": "ES"
