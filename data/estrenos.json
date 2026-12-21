@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:46:55.847Z",
+ "actualizado": "2026-12-21T05:55:20.958Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -7,14 +7,14 @@
    "title": "Vengadores: Doomsday",
    "release_date": "2026-12-17",
    "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "vote_average": 6.7,
+   "vote_average": 6.6,
    "genres": [
     "Ciencia ficción",
     "Acción",
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
    "fondo": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
@@ -47,10 +47,10 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "providers": [],
    "trailer": "71wxo7pAKVE",
-   "fondo": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
   },
   {
    "id": 1765072,
@@ -65,7 +65,23 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "providers": [],
    "trailer": "-B-gh1BlS4w",
-   "fondo": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg"
+  },
+  {
+   "id": 1567605,
+   "title": "Scrooge y los fantasmas de la Navidad",
+   "release_date": "2026-11-13",
+   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+   "vote_average": 7.5,
+   "genres": [
+    "Fantasía",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+   "providers": [],
+   "trailer": "D-n-lqKVr78",
+   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
   },
   {
    "id": 1437511,
@@ -83,22 +99,6 @@
    "providers": [],
    "trailer": "tKtg0S1rm2M",
    "fondo": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
-  },
-  {
-   "id": 1567605,
-   "title": "Scrooge y los fantasmas de la Navidad",
-   "release_date": "2026-11-13",
-   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "vote_average": 7.5,
-   "genres": [
-    "Fantasía",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "providers": [],
-   "trailer": "D-n-lqKVr78",
-   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
   },
   {
    "id": 1538497,
@@ -156,7 +156,7 @@
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
    "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 7,
+   "vote_average": 7.1,
    "genres": [
     "Acción",
     "Comedia"
@@ -320,22 +320,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
-   "id": 822653,
-   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
-   "release_date": "2026-11-27",
-   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-   "vote_average": 7.8,
+   "id": 1315657,
+   "title": "Cartas de estado",
+   "release_date": "2026-12-18",
+   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+   "vote_average": 7,
    "genres": [
-    "Animación",
-    "Drama",
-    "Misterio",
-    "Fantasía"
+    "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
    "providers": [],
-   "trailer": "xfniSyRH-CM",
-   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
+   "trailer": "WcXLKPI-Yb4",
+   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
   }
  ],
  "upcoming": [
@@ -344,7 +341,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 8,
+   "vote_average": 8.5,
    "genres": [
     "Aventura",
     "Comedia",
@@ -379,7 +376,7 @@
    "title": "Sucederá esta noche",
    "release_date": "2026-12-25",
    "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.5,
+   "vote_average": 6.4,
    "genres": [
     "Drama",
     "Romance",
@@ -624,7 +621,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7,
+   "vote_average": 7.8,
    "genres": [
     "Terror",
     "Fantasía"

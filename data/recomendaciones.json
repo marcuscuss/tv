@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:47:05.664Z",
+ "actualizado": "2026-12-21T05:55:30.033Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -57,27 +57,6 @@
      "trailer": "t0jgLoLAr-E"
     },
     {
-     "id": 934632,
-     "title": "Rebel Moon (Parte dos): La guerrera que deja marcas",
-     "year": "2024",
-     "release_date": "2024-04-19",
-     "overview": "Los rebeldes se preparan para luchar contra las implacables fuerzas del Mundomadre mientras se forjan vínculos inquebrantables, surgen nuevos héroes y nacen las leyendas.",
-     "vote_average": 6,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/ivhOeG5S2CzKjcKhureKAtfonHg.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "zUTQ8atM_9U"
-    },
-    {
      "id": 348350,
      "title": "Han Solo: Una historia de Star Wars",
      "year": "2018",
@@ -118,6 +97,26 @@
      "trailer": "82R2u7OuGOA"
     },
     {
+     "id": 330459,
+     "title": "Rogue One: Una historia de Star Wars",
+     "year": "2016",
+     "release_date": "2016-12-14",
+     "overview": "El Imperio Galáctico ha terminado de construir el arma más poderosa de todas, la Estrella de la muerte, pero un grupo de rebeldes decide realizar una misión de muy alto riesgo: robar los planos de dicha estación antes de que entre en operaciones, mientras se enfrentan también al poderoso Lord Sith conocido como Darth Vader, discípulo del despiadado Emperador Palpatine.",
+     "vote_average": 7.5,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/mAqgFQxaBaLkcQBRQf9YnAz9sNQ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "Xcs4OpUJWrM"
+    },
+    {
      "id": 438631,
      "title": "Dune",
      "year": "2021",
@@ -144,85 +143,6 @@
      "trailer": "kPjOcWHVNGo"
     },
     {
-     "id": 330459,
-     "title": "Rogue One: Una historia de Star Wars",
-     "year": "2016",
-     "release_date": "2016-12-14",
-     "overview": "El Imperio Galáctico ha terminado de construir el arma más poderosa de todas, la Estrella de la muerte, pero un grupo de rebeldes decide realizar una misión de muy alto riesgo: robar los planos de dicha estación antes de que entre en operaciones, mientras se enfrentan también al poderoso Lord Sith conocido como Darth Vader, discípulo del despiadado Emperador Palpatine.",
-     "vote_average": 7.5,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/mAqgFQxaBaLkcQBRQf9YnAz9sNQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "Xcs4OpUJWrM"
-    },
-    {
-     "id": 80274,
-     "title": "El juego de Ender",
-     "year": "2013",
-     "release_date": "2013-10-24",
-     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
-     "vote_average": 6.6,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "providers": [],
-     "trailer": "5YM5f9YU3V0"
-    },
-    {
-     "id": 848326,
-     "title": "Rebel Moon (Parte uno): La niña del fuego",
-     "year": "2023",
-     "release_date": "2023-12-15",
-     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
-     "vote_average": 6.2,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "fk9UKHyKxU8"
-    },
-    {
-     "id": 339964,
-     "title": "Valerian y la ciudad de los mil planetas",
-     "year": "2017",
-     "release_date": "2017-07-19",
-     "overview": "Una fuerza oscura amenaza a Alpha, una vasta metrópolis y hogar de especies de mil planetas. Los agentes especiales Valerian y Laureline deben correr para identificar la amenaza y salvaguardar no solo a Alpha, sino al futuro del universo.",
-     "vote_average": 6.7,
-     "genres": [
-      "Aventura",
-      "Ciencia ficción",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2LCXydoQK4dRE0jT2RHTQfWVBcx.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
-     "providers": [
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "O-ZfU8QfqgE"
-    },
-    {
      "id": 54138,
      "title": "Star Trek II. En la oscuridad",
      "year": "2013",
@@ -245,6 +165,68 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "FFAiOtL_rNo"
+    },
+    {
+     "id": 934632,
+     "title": "Rebel Moon (Parte dos): La guerrera que deja marcas",
+     "year": "2024",
+     "release_date": "2024-04-19",
+     "overview": "Los rebeldes se preparan para luchar contra las implacables fuerzas del Mundomadre mientras se forjan vínculos inquebrantables, surgen nuevos héroes y nacen las leyendas.",
+     "vote_average": 6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/ivhOeG5S2CzKjcKhureKAtfonHg.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "zUTQ8atM_9U"
+    },
+    {
+     "id": 339964,
+     "title": "Valerian y la ciudad de los mil planetas",
+     "year": "2017",
+     "release_date": "2017-07-19",
+     "overview": "Una fuerza oscura amenaza a Alpha, una vasta metrópolis y hogar de especies de mil planetas. Los agentes especiales Valerian y Laureline deben correr para identificar la amenaza y salvaguardar no solo a Alpha, sino al futuro del universo.",
+     "vote_average": 6.7,
+     "genres": [
+      "Aventura",
+      "Ciencia ficción",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2LCXydoQK4dRE0jT2RHTQfWVBcx.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
+     "providers": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "O-ZfU8QfqgE"
+    },
+    {
+     "id": 848326,
+     "title": "Rebel Moon (Parte uno): La niña del fuego",
+     "year": "2023",
+     "release_date": "2023-12-15",
+     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "vote_average": 6.2,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "fk9UKHyKxU8"
     },
     {
      "id": 262504,
@@ -288,6 +270,24 @@
       "Disney Plus"
      ],
      "trailer": "kqkfjBKmWc4"
+    },
+    {
+     "id": 80274,
+     "title": "El juego de Ender",
+     "year": "2013",
+     "release_date": "2013-10-24",
+     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
+     "vote_average": 6.6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "providers": [],
+     "trailer": "5YM5f9YU3V0"
     },
     {
      "id": 559581,
@@ -1072,7 +1072,7 @@
       "Ciencia ficción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
       "Amazon Prime Video",
@@ -1743,7 +1743,7 @@
       "Ciencia ficción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
       "Amazon Prime Video",
@@ -2438,7 +2438,7 @@
     "year": "2026",
     "release_date": "2026-11-18",
     "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.6,
+    "vote_average": 6.7,
     "genres": [
      "Romance",
      "Comedia"
