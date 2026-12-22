@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T00:49:41.016Z",
+ "actualizado": "2026-12-22T14:22:51.600Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -139,6 +139,29 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
+     "id": 154,
+     "title": "Star Trek II. La ira de Khan",
+     "year": "1982",
+     "release_date": "1982-06-04",
+     "overview": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
+     "vote_average": 7.5,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/8k93s37Z87eKboyU4n3k32HCH65.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
+     "providers": [
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "JjjPwogbT9o"
+    },
+    {
      "id": 339964,
      "title": "Valerian y la ciudad de los mil planetas",
      "year": "2017",
@@ -157,27 +180,6 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "O-ZfU8QfqgE"
-    },
-    {
-     "id": 841,
-     "title": "Dune",
-     "year": "1984",
-     "release_date": "1984-12-14",
-     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-     "vote_average": 6.2,
-     "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "providers": [
-      "Filmin",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "mtLd5CWuwbo"
     },
     {
      "id": 262504,
@@ -968,7 +970,7 @@
       "Aventura"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
@@ -991,9 +993,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
      "providers": [
       "Disney Plus",
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "HBO Max Amazon Channel"
+      "Movistar Plus+ Ficción Total "
      ],
      "trailer": "qLObEn9IK20"
     },
@@ -1561,7 +1561,7 @@
       "Aventura"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
@@ -1816,6 +1816,7 @@
      "providers": [
       "Amazon Prime Video",
       "Acontra Plus",
+      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "Mg2JD7HQr8g"
@@ -1925,8 +1926,8 @@
       "Crimen"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
      "providers": [
       "Amazon Prime Video",
       "Amazon Prime Video with Ads"
@@ -2202,6 +2203,23 @@
     "trailer": "sptc2IcHnc4"
    },
    {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
+   },
+   {
     "id": 1137888,
     "title": "En busca del saco mágico",
     "year": "2026",
@@ -2222,23 +2240,6 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "PEVkJHLq4rQ"
-   },
-   {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 772,
@@ -2291,31 +2292,6 @@
     "trailer": "SL0YugjtkiI"
    },
    {
-    "id": 1581,
-    "title": "The Holiday (Vacaciones)",
-    "year": "2006",
-    "release_date": "2006-12-05",
-    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-    "vote_average": 7.1,
-    "genres": [
-     "Comedia",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Filmin",
-     "SkyShowtime",
-     "Amazon Prime Video with Ads",
-     "AMC Channels Amazon Channel",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "8j9RVBBMHLU"
-   },
-   {
     "id": 360920,
     "title": "El Grinch",
     "year": "2018",
@@ -2342,6 +2318,31 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "_UOh0UX3alI"
+   },
+   {
+    "id": 1581,
+    "title": "The Holiday (Vacaciones)",
+    "year": "2006",
+    "release_date": "2006-12-05",
+    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "vote_average": 7.1,
+    "genres": [
+     "Comedia",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "Filmin",
+     "SkyShowtime",
+     "Amazon Prime Video with Ads",
+     "AMC Channels Amazon Channel",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "8j9RVBBMHLU"
    },
    {
     "id": 562,
@@ -2384,6 +2385,26 @@
     "trailer": "iLR3gZrU2Xo"
    },
    {
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
+    "genres": [
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "fuboTV",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "tLVd4ipC5Lc"
+   },
+   {
     "id": 508,
     "title": "Love Actually",
     "year": "2003",
@@ -2409,26 +2430,6 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
-    "genres": [
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "tLVd4ipC5Lc"
-   },
-   {
     "id": 5255,
     "title": "Polar Express",
     "year": "2004",
@@ -2447,6 +2448,7 @@
     "providers": [
      "Netflix",
      "Disney Plus",
+     "fuboTV",
      "Netflix Standard with Ads"
     ],
     "trailer": "4XkHPphBN_Q"
@@ -2686,25 +2688,6 @@
     "trailer": "HK0FizurLk0"
    },
    {
-    "id": 40096,
-    "title": "O Auto da Compadecida",
-    "year": "2000",
-    "release_date": "2000-09-15",
-    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
-    "vote_average": 8.4,
-    "genres": [
-     "Comedia",
-     "Drama",
-     "Fantasía",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
-    "providers": [],
-    "trailer": "wDVdgnhiNlY"
-   },
-   {
     "id": 378064,
     "title": "A Silent Voice",
     "year": "2016",
@@ -2724,6 +2707,25 @@
      "Crunchyroll Amazon Channel"
     ],
     "trailer": "JLixtembASE"
+   },
+   {
+    "id": 40096,
+    "title": "O Auto da Compadecida",
+    "year": "2000",
+    "release_date": "2000-09-15",
+    "overview": "En el interior del estado de Paríba, en el pueblo de Taperoá, viven João Grilo y Chicó, dos tipos muy pobres que van anunciando por las calles la mejor película del mundo, 'La Pasión de Cristo'. La sesión tiene éxito y ellos ganan algo de dinero pero siguen luchando por la supervivencia. João Grilo y Chicó planean nuevas tretas para conseguir algún dinero y se enfrentan a numeroso desafíos provocando múltiples confusiones causadas por la astucia de João Grilo, siempre acompañado de Chicó.",
+    "vote_average": 8.4,
+    "genres": [
+     "Comedia",
+     "Drama",
+     "Fantasía",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/y3IhuITELtprMhUd7bccu629rba.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/alQqTpmEkxSLgajfEYTsTH6nAKB.jpg",
+    "providers": [],
+    "trailer": "wDVdgnhiNlY"
    },
    {
     "id": 696374,
