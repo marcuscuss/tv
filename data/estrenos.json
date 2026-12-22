@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:22:39.203Z",
+ "actualizado": "2026-12-22T23:20:01.571Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -73,7 +73,7 @@
    "title": "Scrooge y los fantasmas de la Navidad",
    "release_date": "2026-11-13",
    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Fantasía",
     "Comedia"
@@ -344,7 +344,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Aventura",
     "Comedia",
@@ -373,22 +373,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
   },
   {
-   "id": 1777750,
-   "title": "Detective Conan: El caso especial número 30",
+   "id": 1499546,
+   "title": "Sucederá esta noche",
    "release_date": "2026-12-25",
-   "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
-   "vote_average": 6,
+   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+   "vote_average": 6.4,
    "genres": [
-    "Animación",
-    "Acción",
-    "Misterio",
-    "Crimen"
+    "Drama",
+    "Romance",
+    "Comedia"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
    "providers": [],
-   "trailer": "j7avfamNcXE",
-   "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
+   "trailer": "TPJgDh_ZU4Y",
+   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
   },
   {
    "id": 1157869,
@@ -408,21 +407,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg"
   },
   {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
+   "id": 1777750,
+   "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.4,
+   "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
+   "vote_average": 6,
    "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
+    "Animación",
+    "Acción",
+    "Misterio",
+    "Crimen"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
    "providers": [],
-   "trailer": "TPJgDh_ZU4Y",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
+   "trailer": "j7avfamNcXE",
+   "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
   },
   {
    "id": 1301844,
@@ -506,7 +506,7 @@
    "poster": "https://image.tmdb.org/t/p/w342/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
    "providers": [],
-   "trailer": "wF_pSyIW8I0",
+   "trailer": "J8SRHXrQSb8",
    "fondo": "https://image.tmdb.org/t/p/original/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg"
   },
   {

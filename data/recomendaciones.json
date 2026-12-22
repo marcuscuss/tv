@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:22:51.600Z",
+ "actualizado": "2026-12-22T23:20:18.304Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -371,30 +371,6 @@
      "trailer": "mC2gOyWuSEY"
     },
     {
-     "id": 18491,
-     "title": "Neon Genesis Evangelion: The End of Evangelion",
-     "year": "1997",
-     "release_date": "1997-07-19",
-     "overview": "Seele ordena un ataque sin cuartel contra NERV con el objetivo de destruir los Evas antes de que Gendo pueda provocar el Tercer Impacto y la unión de las almas humanas.",
-     "vote_average": 8.3,
-     "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Drama",
-      "Fantasía",
-      "Acción",
-      "Terror"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "J8t48KMGCo4"
-    },
-    {
      "id": 92060,
      "title": "Michael Jackson's Thriller",
      "year": "1983",
@@ -619,6 +595,28 @@
       "Artiflix"
      ],
      "trailer": "6_uvMK0dbMY"
+    },
+    {
+     "id": 10728,
+     "title": "Fausto",
+     "year": "1926",
+     "release_date": "1926-10-14",
+     "overview": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
+     "vote_average": 7.9,
+     "genres": [
+      "Fantasía",
+      "Drama",
+      "Terror"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/lj4g6zt8oSE9YU9zO1zpolmluDW.jpg",
+     "providers": [
+      "Filmin",
+      "MUBI",
+      "MUBI Amazon Channel"
+     ],
+     "trailer": "Luuw4yTTtRU"
     }
    ]
   },
@@ -1073,7 +1071,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
@@ -1139,8 +1137,7 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción",
-      "Terror"
+      "Acción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
@@ -1399,6 +1396,7 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "Atres Player",
       "HBO Max",
       "Amazon Prime Video with Ads",
@@ -1519,6 +1517,7 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "Atres Player",
       "HBO Max",
       "Amazon Prime Video with Ads",
@@ -1744,7 +1743,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
