@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:49:26.681Z",
+ "actualizado": "2026-12-22T00:49:30.075Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -27,7 +27,8 @@
    "vote_average": 7.4,
    "genres": [
     "Ciencia ficción",
-    "Drama"
+    "Drama",
+    "Acción"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
@@ -250,7 +251,9 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [],
+   "providers": [
+    "fuboTV"
+   ],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -341,7 +344,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 8.5,
+   "vote_average": 8.7,
    "genres": [
     "Aventura",
     "Comedia",
@@ -370,6 +373,23 @@
    "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
   },
   {
+   "id": 1499546,
+   "title": "Sucederá esta noche",
+   "release_date": "2026-12-25",
+   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+   "vote_average": 6.4,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+   "providers": [],
+   "trailer": "TPJgDh_ZU4Y",
+   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
+  },
+  {
    "id": 1777750,
    "title": "Detective Conan: El caso especial número 30",
    "release_date": "2026-12-25",
@@ -386,23 +406,6 @@
    "providers": [],
    "trailer": "j7avfamNcXE",
    "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
-  },
-  {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
-   "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.4,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-   "providers": [],
-   "trailer": "TPJgDh_ZU4Y",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
   },
   {
    "id": 1157869,
@@ -475,7 +478,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 8,
+   "vote_average": 6,
    "genres": [
     "Aventura",
     "Animación",
@@ -488,22 +491,6 @@
    "providers": [],
    "trailer": "-EFxXA0mPII",
    "fondo": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
-  },
-  {
-   "id": 1532610,
-   "title": "Ink. El escándalo es noticia",
-   "release_date": "2027-01-01",
-   "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-   "vote_average": 6.1,
-   "genres": [
-    "Historia",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-   "providers": [],
-   "trailer": "XrOn_qbKCMs",
-   "fondo": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg"
   },
   {
    "id": 1437981,
@@ -521,6 +508,22 @@
    "providers": [],
    "trailer": "T1SAZTIZnrQ",
    "fondo": "https://image.tmdb.org/t/p/original/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg"
+  },
+  {
+   "id": 1532610,
+   "title": "Ink. El escándalo es noticia",
+   "release_date": "2027-01-01",
+   "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+   "vote_average": 6.1,
+   "genres": [
+    "Historia",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+   "providers": [],
+   "trailer": "XrOn_qbKCMs",
+   "fondo": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg"
   },
   {
    "id": 1783068,
@@ -639,8 +642,7 @@
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
    "vote_average": 7.8,
    "genres": [
-    "Terror",
-    "Fantasía"
+    "Terror"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",

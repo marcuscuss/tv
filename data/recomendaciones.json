@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:49:37.652Z",
+ "actualizado": "2026-12-22T00:49:41.016Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -9,29 +9,6 @@
     "title": "Dune: Part Three"
    },
    "items": [
-    {
-     "id": 693134,
-     "title": "Dune: Parte dos",
-     "year": "2024",
-     "release_date": "2024-02-27",
-     "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-     "vote_average": 8.1,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel"
-     ],
-     "trailer": "nWzes49-2DA"
-    },
     {
      "id": 188927,
      "title": "Star Trek III. Más allá",
@@ -117,51 +94,25 @@
      "trailer": "Xcs4OpUJWrM"
     },
     {
-     "id": 438631,
-     "title": "Dune",
-     "year": "2021",
-     "release_date": "2021-09-15",
-     "overview": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-     "vote_average": 7.8,
+     "id": 934632,
+     "title": "Rebel Moon (Parte dos): La guerrera que deja marcas",
+     "year": "2024",
+     "release_date": "2024-04-19",
+     "overview": "Los rebeldes se preparan para luchar contra las implacables fuerzas del Mundomadre mientras se forjan vínculos inquebrantables, surgen nuevos héroes y nacen las leyendas.",
+     "vote_average": 6,
      "genres": [
       "Ciencia ficción",
+      "Acción",
       "Aventura"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ivhOeG5S2CzKjcKhureKAtfonHg.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
      "providers": [
       "Netflix",
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "HBO Max",
-      "Netflix Standard with Ads",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel"
+      "Netflix Standard with Ads"
      ],
-     "trailer": "kPjOcWHVNGo"
-    },
-    {
-     "id": 841,
-     "title": "Dune",
-     "year": "1984",
-     "release_date": "1984-12-14",
-     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-     "vote_average": 6.2,
-     "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "providers": [
-      "Filmin",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "mtLd5CWuwbo"
+     "trailer": "zUTQ8atM_9U"
     },
     {
      "id": 54138,
@@ -188,27 +139,6 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
-     "id": 934632,
-     "title": "Rebel Moon (Parte dos): La guerrera que deja marcas",
-     "year": "2024",
-     "release_date": "2024-04-19",
-     "overview": "Los rebeldes se preparan para luchar contra las implacables fuerzas del Mundomadre mientras se forjan vínculos inquebrantables, surgen nuevos héroes y nacen las leyendas.",
-     "vote_average": 6,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/ivhOeG5S2CzKjcKhureKAtfonHg.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/FUnAVgaTs5xZWXcVzPJNxd9qGA.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "zUTQ8atM_9U"
-    },
-    {
      "id": 339964,
      "title": "Valerian y la ciudad de los mil planetas",
      "year": "2017",
@@ -227,6 +157,27 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "O-ZfU8QfqgE"
+    },
+    {
+     "id": 841,
+     "title": "Dune",
+     "year": "1984",
+     "release_date": "1984-12-14",
+     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
+     "vote_average": 6.2,
+     "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+     "providers": [
+      "Filmin",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "mtLd5CWuwbo"
     },
     {
      "id": 262504,
@@ -250,6 +201,24 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "ESJBomF-9Y8"
+    },
+    {
+     "id": 80274,
+     "title": "El juego de Ender",
+     "year": "2013",
+     "release_date": "2013-10-24",
+     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
+     "vote_average": 6.6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "providers": [],
+     "trailer": "5YM5f9YU3V0"
     },
     {
      "id": 1895,
@@ -293,22 +262,55 @@
      "trailer": "k4lBpjhwJsA"
     },
     {
-     "id": 80274,
-     "title": "El juego de Ender",
+     "id": 101299,
+     "title": "Los Juegos del Hambre: En llamas",
      "year": "2013",
-     "release_date": "2013-10-24",
-     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
-     "vote_average": 6.6,
+     "release_date": "2013-11-15",
+     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+     "vote_average": 7.4,
      "genres": [
-      "Ciencia ficción",
+      "Aventura",
       "Acción",
-      "Aventura"
+      "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "providers": [],
-     "trailer": "5YM5f9YU3V0"
+     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "Atres Player",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "0KKwAWsh9TQ"
+    },
+    {
+     "id": 131634,
+     "title": "Los Juegos del Hambre: Sinsajo - Parte 2",
+     "year": "2015",
+     "release_date": "2015-11-18",
+     "overview": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
+     "vote_average": 6.9,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel"
+     ],
+     "trailer": "SoKIqLEGhI0"
     }
    ]
   }
@@ -662,7 +664,6 @@
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
-      "Tivify",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -811,7 +812,7 @@
       "Música",
       "Suspense"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/pRCQP8FcuemW7ltqtIpmxTUqYBM.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/yIPBzo2xF6M8bkytzIikiz18XTg.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
      "providers": [],
@@ -916,8 +917,8 @@
       "Suspense"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/kk8p22JheV6MB0fBXOOUgZK9UWQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
      "providers": [
       "Acontra Plus",
       "Tivify",
@@ -968,7 +969,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
     },
@@ -1116,7 +1117,7 @@
       "Ciencia ficción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/8rT9kG2EYkZpJmYCuTJNnPDEube.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
      "providers": [
       "Amazon Prime Video",
@@ -1155,7 +1156,7 @@
      "title": "Vengadores: Infinity War",
      "year": "2018",
      "release_date": "2018-04-25",
-     "overview": "El todopoderoso Thanos ha despertado con la promesa de arrasar con todo a su paso, portando el Guantelete del Infinito, que le confiere un poder incalculable. Los únicos capaces de pararle los pies son los Vengadores y el resto de superhéroes de la galaxia, que deberán estar dispuestos a sacrificarlo todo por un bien mayor. Capitán América e Ironman deberán limar sus diferencias, Black Panther apoyará con sus tropas desde Wakanda, Thor y los Guardianes de la Galaxia e incluso Spider-Man se unirán antes de que los planes de devastación y ruina pongan fin al universo. ¿Serán capaces de frenar el avance del titán del caos?",
+     "overview": "Una nueva amenaza pone en peligro el universo con la llegada de Thanos, un poderoso tirano intergaláctico decidido a reunir las seis Gemas del Infinito para controlar toda la existencia. Ante semejante peligro, los Vengadores y sus aliados deberán unir sus fuerzas para impedir que consiga su objetivo. Sin embargo, esta vez se enfrentarán a un enemigo mucho más poderoso que cualquier otro al que hayan combatido. Mientras algunos héroes arriesgan sus vidas para proteger las gemas, Thanos avanza implacablemente con sus planes. Una batalla épica en la que el destino de la Tierra y del universo entero estará en juego.",
      "vote_average": 8.2,
      "genres": [
       "Aventura",
@@ -1176,7 +1177,7 @@
      "title": "Vengadores: Endgame",
      "year": "2019",
      "release_date": "2019-04-24",
-     "overview": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+     "overview": "Tras la devastadora victoria de Thanos, el universo ha quedado sumido en el caos y los Vengadores deben afrontar las consecuencias de su derrota. Mientras Iron Man permanece perdido en el espacio, los héroes que aún quedan en la Tierra buscan la manera de revertir la catástrofe y recuperar todo lo que han perdido. Para lograrlo, deberán reunirse una vez más y contar con la ayuda de antiguos aliados, como Ojo de Halcón, Ant-Man y Capitana Marvel. Unidos por un último objetivo, los Vengadores se prepararán para librar la batalla definitiva contra Thanos, en una misión en la que estarán dispuestos a sacrificarlo todo para devolver la esperanza al universo.",
      "vote_average": 8.2,
      "genres": [
       "Aventura",
@@ -1347,8 +1348,8 @@
       "Fantasía"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
      "providers": [
       "Crunchyroll",
       "Crunchyroll Amazon Channel"
@@ -1374,7 +1375,6 @@
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
-      "Tivify",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -1562,7 +1562,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
     }
@@ -2529,8 +2529,8 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
     "providers": [
      "Crunchyroll",
      "Crunchyroll Amazon Channel"
