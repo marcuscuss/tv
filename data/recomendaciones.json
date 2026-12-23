@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:03:47.919Z",
+ "actualizado": "2026-12-23T23:16:20.727Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -295,22 +295,28 @@
      "trailer": "SoKIqLEGhI0"
     },
     {
-     "id": 1003596,
-     "title": "Vengadores: Doomsday",
-     "year": "2026",
-     "release_date": "2026-12-16",
-     "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-     "vote_average": 6.6,
+     "id": 13475,
+     "title": "Star Trek",
+     "year": "2009",
+     "release_date": "2009-05-06",
+     "overview": "Todo está preparado para el viaje inaugural de la nave más moderna que jamás se haya creado: la USS Enterprise. Su joven tripulación tiene una importante misión: encontrar una manera de detener al malvado Nero que, movido por la venganza, amenaza a toda la humanidad. Pero el destino de la galaxia está en manos de dos jóvenes rivales, que nacieron en mundos diferentes. Uno de ellos, Tiberius James Kirk, humano, busca emociones y es un líder nato. El otro, Spock, medio humano y medio vulcaniano, es menospreciado por los vulcanianos, por sus emociones humanas.",
+     "vote_average": 7.4,
      "genres": [
       "Ciencia ficción",
       "Acción",
       "Aventura"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-     "providers": [],
-     "trailer": "Za9hdie_SPg"
+     "poster": "https://image.tmdb.org/t/p/w342/axuw64XX2mWG0okoNCzjlGc4yVp.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+     "providers": [
+      "Netflix",
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Netflix Standard with Ads",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "xftdFugdA70"
     }
    ]
   }
@@ -725,7 +731,8 @@
      "fondo": "https://image.tmdb.org/t/p/original/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
      "providers": [
       "Netflix",
-      "Netflix Standard with Ads"
+      "Netflix Standard with Ads",
+      "Tivify"
      ],
      "trailer": "aIo4Adm96EA"
     },
@@ -792,7 +799,6 @@
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "fuboTV",
-      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "Z86bQ-Arguc"
@@ -816,25 +822,6 @@
      "trailer": "tXploxlYWL4"
     },
     {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.4,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "fuboTV"
-     ],
-     "trailer": "IRKGIuL3728"
-    },
-    {
      "id": 1419406,
      "title": "Escuadrón letal",
      "year": "2025",
@@ -855,6 +842,25 @@
       "Movistar Plus+ Ficción Total "
      ],
      "trailer": "HZXVnn6GnVM"
+    },
+    {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.4,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "IRKGIuL3728"
     },
     {
      "id": 274,
@@ -1067,7 +1073,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
@@ -1226,6 +1232,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
      "providers": [
       "Amazon Prime Video",
+      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "DHoXum3M9eE"
@@ -1341,7 +1348,7 @@
       "Fantasía"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
      "providers": [
       "Crunchyroll",
@@ -1740,7 +1747,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
@@ -2216,6 +2223,27 @@
     "trailer": "D-n-lqKVr78"
    },
    {
+    "id": 772,
+    "title": "Solo en casa 2: Perdido en Nueva York",
+    "year": "1992",
+    "release_date": "1992-11-15",
+    "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+    "vote_average": 6.8,
+    "genres": [
+     "Comedia",
+     "Familia",
+     "Aventura"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "VfBCYaGu7Ts"
+   },
+   {
     "id": 1137888,
     "title": "En busca del saco mágico",
     "year": "2026",
@@ -2236,27 +2264,6 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "PEVkJHLq4rQ"
-   },
-   {
-    "id": 772,
-    "title": "Solo en casa 2: Perdido en Nueva York",
-    "year": "1992",
-    "release_date": "1992-11-15",
-    "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-    "vote_average": 6.8,
-    "genres": [
-     "Comedia",
-     "Familia",
-     "Aventura"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "VfBCYaGu7Ts"
    },
    {
     "id": 8871,
@@ -2361,46 +2368,6 @@
     "trailer": "8j9RVBBMHLU"
    },
    {
-    "id": 1585,
-    "title": "¡Qué bello es vivir!",
-    "year": "1946",
-    "release_date": "1946-12-20",
-    "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
-    "vote_average": 8.3,
-    "genres": [
-     "Drama",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-    "providers": [
-     "Filmin"
-    ],
-    "trailer": "iLR3gZrU2Xo"
-   },
-   {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
-    "genres": [
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "tLVd4ipC5Lc"
-   },
-   {
     "id": 508,
     "title": "Love Actually",
     "year": "2003",
@@ -2424,6 +2391,27 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "r3mJrSA1x5s"
+   },
+   {
+    "id": 1585,
+    "title": "¡Qué bello es vivir!",
+    "year": "1946",
+    "release_date": "1946-12-20",
+    "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+    "vote_average": 8.3,
+    "genres": [
+     "Drama",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "providers": [
+     "Filmin",
+     "fuboTV"
+    ],
+    "trailer": "iLR3gZrU2Xo"
    },
    {
     "id": 5255,
@@ -2473,6 +2461,26 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "14o38xfHlXc"
+   },
+   {
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
+    "genres": [
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "fuboTV",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "tLVd4ipC5Lc"
    },
    {
     "id": 1551025,
@@ -2527,7 +2535,7 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "providers": [
      "Crunchyroll",

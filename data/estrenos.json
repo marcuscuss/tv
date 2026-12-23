@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:03:37.214Z",
+ "actualizado": "2026-12-23T23:16:03.412Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -73,7 +73,7 @@
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 8,
+   "vote_average": 7.9,
    "genres": [
     "Drama",
     "Comedia"
@@ -118,6 +118,23 @@
    "providers": [],
    "trailer": "j0MROuSV-pA",
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+  },
+  {
+   "id": 1457866,
+   "title": "Las nuevas desventuras de Cliff Booth",
+   "release_date": "2026-11-26",
+   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "vote_average": 7.6,
+   "genres": [
+    "Suspense",
+    "Comedia",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "providers": [],
+   "trailer": "fJH-wfSXnWg",
+   "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
   },
   {
    "id": 1078446,
@@ -184,9 +201,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [
-    "fuboTV"
-   ],
+   "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -271,28 +286,6 @@
    "providers": [],
    "trailer": "IIoEnagIMpI",
    "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
-  },
-  {
-   "id": 1456349,
-   "title": "Un simple accidente",
-   "release_date": "2025-10-17",
-   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-   "vote_average": 7.1,
-   "genres": [
-    "Misterio",
-    "Crimen",
-    "Drama",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-   "providers": [
-    "Movistar Plus+",
-    "Movistar Plus+ Ficción Total ",
-    "Filmin"
-   ],
-   "trailer": "-xtwtUwxwNE",
-   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
   },
   {
    "id": 1291375,
@@ -400,21 +393,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg"
   },
   {
-   "id": 1783068,
-   "title": "Vaya tropa",
-   "release_date": "2027-01-01",
-   "overview": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
    "id": 1509676,
    "title": "El mar",
    "release_date": "2027-01-01",
@@ -430,6 +408,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/gz92Sw14IOSpe86gXc61rx8W2zv.jpg"
   },
   {
+   "id": 1783068,
+   "title": "Vaya tropa",
+   "release_date": "2027-01-01",
+   "overview": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
+  },
+  {
    "id": 1548560,
    "title": "Perfectos conocidos",
    "release_date": "2027-01-01",
@@ -442,7 +435,7 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/u3yyNct5hjGadkJNhmQSgBEVhxu.jpg",
    "providers": [],
    "trailer": "LkwzsTG9KoA",
-   "fondo": "https://image.tmdb.org/t/p/original/u3yyNct5hjGadkJNhmQSgBEVhxu.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/oi3lXUsncy2Po3Ef3vpm6S8VoNe.jpg"
   },
   {
    "id": 1377237,
@@ -514,7 +507,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 8.2,
+   "vote_average": 7.8,
    "genres": [
     "Terror"
    ],
@@ -617,7 +610,9 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
-   "providers": [],
+   "providers": [
+    "Filmin"
+   ],
    "trailer": "frg59VOungA",
    "fondo": "https://image.tmdb.org/t/p/original/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
   },
