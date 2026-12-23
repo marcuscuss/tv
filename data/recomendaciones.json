@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T06:17:39.229Z",
+ "actualizado": "2026-12-23T14:03:47.919Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -139,29 +139,6 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
-     "id": 154,
-     "title": "Star Trek II. La ira de Khan",
-     "year": "1982",
-     "release_date": "1982-06-04",
-     "overview": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
-     "vote_average": 7.5,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/8k93s37Z87eKboyU4n3k32HCH65.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "SkyShowtime",
-      "Sky Showtime Amazon Channel"
-     ],
-     "trailer": "JjjPwogbT9o"
-    },
-    {
      "id": 339964,
      "title": "Valerian y la ciudad de los mil planetas",
      "year": "2017",
@@ -180,6 +157,27 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "O-ZfU8QfqgE"
+    },
+    {
+     "id": 848326,
+     "title": "Rebel Moon (Parte uno): La niña del fuego",
+     "year": "2023",
+     "release_date": "2023-12-15",
+     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "vote_average": 6.2,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "fk9UKHyKxU8"
     },
     {
      "id": 262504,
@@ -203,24 +201,6 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "ESJBomF-9Y8"
-    },
-    {
-     "id": 80274,
-     "title": "El juego de Ender",
-     "year": "2013",
-     "release_date": "2013-10-24",
-     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
-     "vote_average": 6.6,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "providers": [],
-     "trailer": "5YM5f9YU3V0"
     },
     {
      "id": 1895,
@@ -313,6 +293,24 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "SoKIqLEGhI0"
+    },
+    {
+     "id": 1003596,
+     "title": "Vengadores: Doomsday",
+     "year": "2026",
+     "release_date": "2026-12-16",
+     "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+     "vote_average": 6.6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+     "providers": [],
+     "trailer": "Za9hdie_SPg"
     }
    ]
   }
@@ -662,6 +660,7 @@
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
+      "Tivify",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -988,8 +987,7 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
      "providers": [
-      "Disney Plus",
-      "Movistar Plus+ Ficción Total "
+      "Disney Plus"
      ],
      "trailer": "qLObEn9IK20"
     },
@@ -1006,8 +1004,8 @@
       "Ciencia ficción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/eU7KcNAOeZj9PBIcGUMSsuJz8qj.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/mHqT2YbPHcVtuZIIi8KrbZiLPKp.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/mHqT2YbPHcVtuZIIi8KrbZiLPKp.jpg",
      "providers": [
       "Disney Plus"
      ],
@@ -1344,7 +1342,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
      "providers": [
       "Crunchyroll",
       "Crunchyroll Amazon Channel"
@@ -1370,6 +1368,7 @@
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
+      "Tivify",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -2317,6 +2316,26 @@
     "trailer": "_UOh0UX3alI"
    },
    {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
+   },
+   {
     "id": 1581,
     "title": "The Holiday (Vacaciones)",
     "year": "2006",
@@ -2340,26 +2359,6 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "8j9RVBBMHLU"
-   },
-   {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 1585,
@@ -2529,7 +2528,7 @@
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "providers": [
      "Crunchyroll",
      "Crunchyroll Amazon Channel"
@@ -2815,6 +2814,7 @@
    "fondo": "https://image.tmdb.org/t/p/original/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
    "providers": [
     "Movistar Plus+ Ficción Total ",
+    "fuboTV",
     "HBO Max",
     "HBO Max Amazon Channel"
    ],

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T06:17:27.557Z",
+ "actualizado": "2026-12-23T14:03:37.214Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -24,7 +24,7 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 7.4,
+   "vote_average": 7.5,
    "genres": [
     "Ciencia ficción",
     "Drama",
@@ -79,10 +79,10 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
    "providers": [],
    "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg"
   },
   {
    "id": 1538497,
@@ -279,10 +279,10 @@
    "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
    "vote_average": 7.1,
    "genres": [
-    "Drama",
-    "Suspense",
+    "Misterio",
     "Crimen",
-    "Misterio"
+    "Drama",
+    "Suspense"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
@@ -348,27 +348,11 @@
  ],
  "upcoming": [
   {
-   "id": 1300610,
-   "title": "Oca",
-   "release_date": "2026-12-25",
-   "overview": "",
-   "vote_average": 0,
-   "genres": [
-    "Comedia",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-   "providers": [],
-   "trailer": "Cwp1_t25ljg",
-   "fondo": "https://image.tmdb.org/t/p/original/ualI43I6fttjofqJcw4Ihj9gD0K.jpg"
-  },
-  {
    "id": 1300926,
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 6.2,
+   "vote_average": 6.4,
    "genres": [
     "Aventura",
     "Animación",
@@ -410,10 +394,10 @@
     "Drama"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
    "providers": [],
    "trailer": "XrOn_qbKCMs",
-   "fondo": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg"
   },
   {
    "id": 1783068,
@@ -670,6 +654,25 @@
    "providers": [],
    "trailer": "YTpGt4nM9J8",
    "fondo": "https://image.tmdb.org/t/p/original/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg"
+  },
+  {
+   "id": 1084728,
+   "title": "Astérix: El reino de Nubia",
+   "release_date": "2027-01-15",
+   "overview": "Astérix y los habitantes de la aldea se convierten en niños después de que un extraño elixir de la juventud caiga accidentalmente en la poción mágica. Para encontrar el antídoto y salvar la aldea de los ataques romanos, Astérix y Obélix se embarcan en una disparatada aventura al lejano Reino de Nubia.",
+   "vote_average": 6,
+   "genres": [
+    "Animación",
+    "Aventura",
+    "Comedia",
+    "Familia",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/pWkmxt1VrLNMx0vaXvsTEbKDR8d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+   "providers": [],
+   "trailer": "yv4T3KSyUlE",
+   "fondo": "https://image.tmdb.org/t/p/original/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg"
   }
  ],
  "region": "ES"
