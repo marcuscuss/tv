@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:20:18.304Z",
+ "actualizado": "2026-12-23T06:17:39.229Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -411,27 +411,6 @@
      "trailer": "A3q03BBwMp4"
     },
     {
-     "id": 25237,
-     "title": "Masacre (Ven y mira)",
-     "year": "1985",
-     "release_date": "1985-10-17",
-     "overview": "Tras encontrar un viejo rifle, un joven se une a las fuerzas de la resistencia soviética, que lucha por expulsar a las fuerzas nazis del frente oriental. Allí, será testigo de algunos los mayores horrores cometidos en la Segunda Guerra Mundial.",
-     "vote_average": 8.2,
-     "genres": [
-      "Drama",
-      "Bélica",
-      "Terror",
-      "Historia"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-     "providers": [
-      "Filmin"
-     ],
-     "trailer": "38jQFZ00Cwo"
-    },
-    {
      "id": 348,
      "title": "Alien: El octavo pasajero",
      "year": "1979",
@@ -617,6 +596,25 @@
       "MUBI Amazon Channel"
      ],
      "trailer": "Luuw4yTTtRU"
+    },
+    {
+     "id": 10242,
+     "title": "¿Qué fue de Baby Jane?",
+     "year": "1962",
+     "release_date": "1962-10-31",
+     "overview": "Baby Jane fue una niña estrella en su juventud, años despues su carrera fracasa mientras su hermana Blanche triunfa como actriz. En el presente ambas hermanas, ya de avanzada edad, viven juntas. Blanche, que está paralítica por un extraño accidente que sucedió en el pasado, vive prácticamente secuestrada y maltratada por Jane, que sufre grandes transtornos psicológicos.",
+     "vote_average": 7.9,
+     "genres": [
+      "Terror",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/hNvM9dKmWlbLTXR92D3ASpQsm8K.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": "3qFYjkFCxiE"
     }
    ]
   },

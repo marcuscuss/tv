@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:20:01.571Z",
+ "actualizado": "2026-12-23T06:17:27.557Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -69,37 +69,20 @@
    "fondo": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg"
   },
   {
-   "id": 1567605,
-   "title": "Scrooge y los fantasmas de la Navidad",
-   "release_date": "2026-11-13",
-   "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "vote_average": 7.4,
+   "id": 1585239,
+   "title": "Club Kid",
+   "release_date": "2026-12-04",
+   "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+   "vote_average": 8,
    "genres": [
-    "Fantasía",
+    "Drama",
     "Comedia"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
    "providers": [],
-   "trailer": "D-n-lqKVr78",
-   "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-  },
-  {
-   "id": 1437511,
-   "title": "Cómo robar un banco",
-   "release_date": "2026-11-13",
-   "overview": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-   "vote_average": 6.7,
-   "genres": [
-    "Acción",
-    "Crimen",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-   "providers": [],
-   "trailer": "tKtg0S1rm2M",
-   "fondo": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+   "trailer": "guKEdb_iRXw",
+   "fondo": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg"
   },
   {
    "id": 1538497,
@@ -135,22 +118,6 @@
    "providers": [],
    "trailer": "j0MROuSV-pA",
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
-  },
-  {
-   "id": 1379486,
-   "title": "Victorian Psycho",
-   "release_date": "2026-11-13",
-   "overview": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "vote_average": 6.3,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-   "providers": [],
-   "trailer": "sDiFol_2j2I",
-   "fondo": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg"
   },
   {
    "id": 1078446,
@@ -189,54 +156,20 @@
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
   },
   {
-   "id": 891621,
-   "title": "Wild Horse Nine",
-   "release_date": "2026-11-13",
-   "overview": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-   "vote_average": 7.9,
-   "genres": [
-    "Comedia",
-    "Crimen",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "providers": [],
-   "trailer": "kqxuamKxRTo",
-   "fondo": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
-  },
-  {
-   "id": 1514026,
-   "title": "Buddy",
-   "release_date": "2026-11-16",
-   "overview": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-   "vote_average": 6.7,
-   "genres": [
-    "Terror",
-    "Comedia",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
-   "providers": [],
-   "trailer": "bj7LulOkqUM",
-   "fondo": "https://image.tmdb.org/t/p/original/kghxBvN7f3vUt377yjO4ygbefYN.jpg"
-  },
-  {
-   "id": 1585239,
-   "title": "Club Kid",
+   "id": 1437696,
+   "title": "Fatherland",
    "release_date": "2026-12-04",
-   "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 8,
+   "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+   "vote_average": 7,
    "genres": [
-    "Comedia",
-    "Drama"
+    "Drama",
+    "Historia"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
    "providers": [],
-   "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg"
+   "trailer": "52zHLYf25M0",
+   "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   },
   {
    "id": 1288059,
@@ -256,22 +189,6 @@
    ],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
-  },
-  {
-   "id": 1437696,
-   "title": "Fatherland",
-   "release_date": "2026-12-04",
-   "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7,
-   "genres": [
-    "Drama",
-    "Historia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-   "providers": [],
-   "trailer": "52zHLYf25M0",
-   "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   },
   {
    "id": 1240889,
@@ -322,126 +239,114 @@
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
-   "id": 1124142,
-   "title": "Los rivales de Amziah King",
-   "release_date": "2026-11-13",
-   "overview": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
-   "vote_average": 6.6,
-   "genres": [
-    "Drama",
-    "Crimen"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/b2H3p1HnsA1oM79VbTPDsnstGcE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
-   "providers": [],
-   "trailer": "1RprmXBZOxk",
-   "fondo": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg"
-  }
- ],
- "upcoming": [
-  {
-   "id": 1260649,
-   "title": "Jumanji: Mundo abierto",
-   "release_date": "2026-12-25",
-   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 7.4,
-   "genres": [
-    "Aventura",
-    "Comedia",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-   "providers": [],
-   "trailer": "5cbwuO5ZM_w",
-   "fondo": "https://image.tmdb.org/t/p/original/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
-  },
-  {
-   "id": 1408207,
-   "title": "Año Cero: El Nacimiento De Cristo",
-   "release_date": "2026-12-25",
-   "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+   "id": 822653,
+   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+   "release_date": "2026-11-27",
+   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
    "vote_average": 7.8,
    "genres": [
+    "Animación",
     "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+   "providers": [],
+   "trailer": "xfniSyRH-CM",
+   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
+  },
+  {
+   "id": 1376400,
+   "title": "Crawlers (Arácnidos)",
+   "release_date": "2026-12-04",
+   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+   "vote_average": 5.9,
+   "genres": [
+    "Terror",
     "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
    "providers": [],
-   "trailer": "lRF1Etsd4wo",
-   "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
+   "trailer": "IIoEnagIMpI",
+   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   },
   {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
-   "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.4,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-   "providers": [],
-   "trailer": "TPJgDh_ZU4Y",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
-  },
-  {
-   "id": 1157869,
-   "title": "Historias paralelas",
-   "release_date": "2026-12-25",
-   "overview": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
-   "vote_average": 5.8,
+   "id": 1456349,
+   "title": "Un simple accidente",
+   "release_date": "2025-10-17",
+   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+   "vote_average": 7.1,
    "genres": [
     "Drama",
     "Suspense",
+    "Crimen",
     "Misterio"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-   "providers": [],
-   "trailer": "y3BV9KeJzGM",
-   "fondo": "https://image.tmdb.org/t/p/original/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+   "providers": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total ",
+    "Filmin"
+   ],
+   "trailer": "-xtwtUwxwNE",
+   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
   },
   {
-   "id": 1777750,
-   "title": "Detective Conan: El caso especial número 30",
-   "release_date": "2026-12-25",
-   "overview": "Mientras el público se entusiasma con la emisión del nuevo billete de 10.000 yenes con el diseño de la «Torre Toto», Conan y la Liga de Detectives Juveniles, junto con el Profesor Agasa, Ran y Sonoko, visitan la fábrica de Nagano de la Oficina de Impresión de Billetes de Japón. Mientras tanto, en el Departamento de Policía Metropolitana, se reúnen el Superintendente Kuroda, Megure, Sato, Takagi y otros miembros de la Primera División de Investigación. Una técnica de tasación de documentos determina que el billete de 10.000 yenes hallado en un caso de asesinato investigado por Sato y Takagi es falso, y se establece una sede para la investigación.",
-   "vote_average": 6,
+   "id": 1291375,
+   "title": "Virginia Woolf: Noche y Día",
+   "release_date": "2026-11-20",
+   "overview": "Katharine Hilbery, una astrónoma apasionada que vive en la Inglaterra de principios del siglo XX y hace todo lo posible por evitar el amor romántico, el matrimonio y las expectativas sociales tradicionales. En un momento en que el patriarcado eduardiano aún domina, Katharine desafía con audacia esas normas, equilibrando su carrera científica con la lucha por definir lo que realmente quiere de la vida.",
+   "vote_average": 6.1,
+   "genres": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
+   "providers": [
+    "Filmin"
+   ],
+   "trailer": "aCMWYfgvrVQ",
+   "fondo": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
+  },
+  {
+   "id": 947493,
+   "title": "Chico de hierro",
+   "release_date": "2026-11-20",
+   "overview": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
+   "vote_average": 8.1,
    "genres": [
     "Animación",
-    "Acción",
-    "Misterio",
-    "Crimen"
+    "Drama",
+    "Familia"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/pGHbVn6fewqMUZfiEg3HHRaJ5hK.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
    "providers": [],
-   "trailer": "j7avfamNcXE",
-   "fondo": "https://image.tmdb.org/t/p/original/oOTK35O5J9XdSiVgxRPMzCLNWjZ.jpg"
+   "trailer": "b0wfPCB5XY8",
+   "fondo": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg"
   },
   {
-   "id": 1301844,
-   "title": "Belén",
-   "release_date": "2026-12-25",
-   "overview": "En la provincia de Tucumán, Argentina, siguen Julieta, una joven acusada de infanticidio, y Soledad Deza, la audaz abogada que lo arriesga todo para asumir su caso altamente controvertido y que sienta precedentes. A medida que se desarrolla el juicio, la difícil situación de Julieta se convierte en un punto álgido en la batalla contra un sistema legal conservador, lo que provoca una oleada de indignación y una creciente ola de solidaridad que trasciende las fronteras.",
-   "vote_average": 7.4,
+   "id": 1176962,
+   "title": "Rose",
+   "release_date": "2026-11-20",
+   "overview": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
+   "vote_average": 7.7,
    "genres": [
     "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
-   "providers": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "gQQdv9k6t0w",
-   "fondo": "https://image.tmdb.org/t/p/original/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg"
-  },
+   "poster": "https://image.tmdb.org/t/p/w342/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+   "providers": [],
+   "trailer": "ZLyQudmbc0o",
+   "fondo": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg"
+  }
+ ],
+ "upcoming": [
   {
    "id": 1300610,
    "title": "Oca",
@@ -457,21 +362,6 @@
    "providers": [],
    "trailer": "Cwp1_t25ljg",
    "fondo": "https://image.tmdb.org/t/p/original/ualI43I6fttjofqJcw4Ihj9gD0K.jpg"
-  },
-  {
-   "id": 1591675,
-   "title": "Look Back",
-   "release_date": "2026-12-29",
-   "overview": "Dos artistas de manga, el temerario Fujino y el solitario Kyomoto, se conocen y desarrollan un vínculo para crear manga.",
-   "vote_average": 8.5,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
-   "providers": [],
-   "trailer": "DeIUm7m_4q4",
-   "fondo": "https://image.tmdb.org/t/p/original/ceOdqFmZy5kKImbGThuDHuifGpm.jpg"
   },
   {
    "id": 1300926,
@@ -666,6 +556,120 @@
    "providers": [],
    "trailer": "Gn_fnZku2XU",
    "fondo": "https://image.tmdb.org/t/p/original/m992n3hkPkncKK2n2UDi5FJabRv.jpg"
+  },
+  {
+   "id": 1341138,
+   "title": "Relajadas y muy peligrosas",
+   "release_date": "2027-01-08",
+   "overview": "Tres amigas se van a pasar el fin de semana a un spa, pero la estancia se convierte en un caos cuando se les une otra amiga, muy juerguista.",
+   "vote_average": 6.4,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/5iuGOFh2qRChIKEwdyLiyhIRQv3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
+   "providers": [],
+   "trailer": "AhsA9ZqRAXQ",
+   "fondo": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
+  },
+  {
+   "id": 1455247,
+   "title": "Veo caer edificios como rayos",
+   "release_date": "2027-01-08",
+   "overview": "",
+   "vote_average": 6.5,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+   "providers": [],
+   "trailer": "sk7NF_LWhLs",
+   "fondo": "https://image.tmdb.org/t/p/original/l4h2Z7FIJDpAW8j06FV09SOd2pU.jpg"
+  },
+  {
+   "id": 587357,
+   "title": "Miss Moxy",
+   "release_date": "2027-01-08",
+   "overview": "",
+   "vote_average": 7.6,
+   "genres": [
+    "Aventura",
+    "Animación",
+    "Comedia",
+    "Familia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ol2xAdFJa9Lvf70HtaBIiapMC7x.jpg",
+   "providers": [],
+   "trailer": "AsMmKpKIvfk",
+   "fondo": "https://image.tmdb.org/t/p/original/ol2xAdFJa9Lvf70HtaBIiapMC7x.jpg"
+  },
+  {
+   "id": 1860785,
+   "title": "Rootless!",
+   "release_date": "2027-01-14",
+   "overview": "",
+   "vote_average": 0,
+   "genres": [
+    "Drama",
+    "Música",
+    "Familia"
+   ],
+   "poster": "",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
+  },
+  {
+   "id": 1401459,
+   "title": "Fjord",
+   "release_date": "2027-01-15",
+   "overview": "Los Gheorghius, una pareja rumano‑noruega muy devota, se instala en un pueblo remoto junto a un fiordo, donde entablan una estrecha amistad con sus vecinos, los Halbergs. Sus hijos se hacen amigos pese a haber sido educados de forma muy distinta. Todo cambia cuando la adolescente Elia Gheorghiu aparece en el colegio con moratones, y la comunidad se pregunta si la educación tradicional que reciben los hijos de los Gheorghiu puede estar relacionada.",
+   "vote_average": 7.3,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+   "providers": [],
+   "trailer": "frg59VOungA",
+   "fondo": "https://image.tmdb.org/t/p/original/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
+  },
+  {
+   "id": 1440769,
+   "title": "Beekeeper 2",
+   "release_date": "2027-01-15",
+   "overview": "Ahora, convertido en un hombre buscado por la justicia, el exasesino del gobierno Adam Clay continúa su venganza contra quienes le hicieron daño.",
+   "vote_average": 0,
+   "genres": [
+    "Acción",
+    "Crimen",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9BdDBd1SN9twZuyZA97v6bzjC1s.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+   "providers": [],
+   "trailer": "5HK3wimDxBI",
+   "fondo": "https://image.tmdb.org/t/p/original/zdZmiPdzrBlioFVvROuA57kPs4G.jpg"
+  },
+  {
+   "id": 621304,
+   "title": "Hijos de Sangre y Hueso",
+   "release_date": "2027-01-15",
+   "overview": "Una mujer bendecida por los dioses con poderes mágicos vive en un lugar en el que está prohibido usarlos y decide formar equipo con una princesa para convocar a los dioses y derrocar a este régimen opresivo.",
+   "vote_average": 0,
+   "genres": [
+    "Fantasía",
+    "Acción",
+    "Aventura"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/rLFfv5izHaV4SsQ50lC3V6OzF99.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
+   "providers": [],
+   "trailer": "YTpGt4nM9J8",
+   "fondo": "https://image.tmdb.org/t/p/original/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg"
   }
  ],
  "region": "ES"
