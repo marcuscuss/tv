@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:24:57.796Z",
+ "actualizado": "2026-12-24T18:57:55.773Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -24,7 +24,7 @@
    "title": "Dune: Parte tres",
    "release_date": "2026-12-18",
    "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Ciencia ficción",
     "Drama",
@@ -35,6 +35,26 @@
    "providers": [],
    "trailer": "qdfXYN5kMBY",
    "fondo": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+  },
+  {
+   "id": 1457866,
+   "title": "Las nuevas desventuras de Cliff Booth",
+   "release_date": "2026-11-26",
+   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "vote_average": 7.4,
+   "genres": [
+    "Suspense",
+    "Comedia",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "providers": [
+    "Netflix",
+    "Netflix Standard with Ads"
+   ],
+   "trailer": "fJH-wfSXnWg",
+   "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
   },
   {
    "id": 1300968,
@@ -120,39 +140,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
   },
   {
-   "id": 1457866,
-   "title": "Las nuevas desventuras de Cliff Booth",
-   "release_date": "2026-11-26",
-   "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.6,
-   "genres": [
-    "Suspense",
-    "Comedia",
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "providers": [],
-   "trailer": "fJH-wfSXnWg",
-   "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
-  },
-  {
-   "id": 1078446,
-   "title": "Noche de paz 2",
-   "release_date": "2026-12-04",
-   "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 7.1,
-   "genres": [
-    "Acción",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "providers": [],
-   "trailer": "kAExvESKk1c",
-   "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
-  },
-  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -177,7 +164,7 @@
    "title": "किंग",
    "release_date": "2026-12-24",
    "overview": "",
-   "vote_average": 0,
+   "vote_average": 8.2,
    "genres": [
     "Acción",
     "Suspense"
@@ -187,6 +174,22 @@
    "providers": [],
    "trailer": "6AEju7_sZxg",
    "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
+   "id": 1078446,
+   "title": "Noche de paz 2",
+   "release_date": "2026-12-04",
+   "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+   "vote_average": 7.1,
+   "genres": [
+    "Acción",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "providers": [],
+   "trailer": "kAExvESKk1c",
+   "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
   },
   {
    "id": 1437696,
@@ -205,23 +208,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   },
   {
-   "id": 1288059,
-   "title": "I Want Your Sex",
-   "release_date": "2026-12-04",
-   "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-   "vote_average": 5.8,
-   "genres": [
-    "Comedia",
-    "Suspense",
-    "Misterio"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [],
-   "trailer": "q5oWCPS3akw",
-   "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
-  },
-  {
    "id": 1240889,
    "title": "Adolescencia, sexo y muerte en campamento Miasma",
    "release_date": "2026-11-20",
@@ -237,6 +223,23 @@
    "providers": [],
    "trailer": "UsIpCaOBCIQ",
    "fondo": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg"
+  },
+  {
+   "id": 1288059,
+   "title": "I Want Your Sex",
+   "release_date": "2026-12-04",
+   "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+   "vote_average": 5.8,
+   "genres": [
+    "Comedia",
+    "Suspense",
+    "Misterio"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+   "providers": [],
+   "trailer": "q5oWCPS3akw",
+   "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
    "id": 1315657,
@@ -270,6 +273,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
+   "id": 1376400,
+   "title": "Crawlers (Arácnidos)",
+   "release_date": "2026-12-04",
+   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+   "vote_average": 5.9,
+   "genres": [
+    "Terror",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+   "providers": [],
+   "trailer": "IIoEnagIMpI",
+   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
+  },
+  {
    "id": 822653,
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
@@ -286,22 +305,6 @@
    "providers": [],
    "trailer": "xfniSyRH-CM",
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
-  },
-  {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 5.9,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   },
   {
    "id": 1291375,
@@ -370,7 +373,7 @@
    "title": "Cobarde",
    "release_date": "2027-01-01",
    "overview": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Drama",
     "Romance",
@@ -470,7 +473,7 @@
     "Historia",
     "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/6nhUrNotsIM2c9ByoAeveh2N5WK.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
    "providers": [],
    "trailer": "ZbgC0LKrAFY",
@@ -513,7 +516,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.8,
+   "vote_average": 7.6,
    "genres": [
     "Terror"
    ],
@@ -616,9 +619,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
-   "providers": [
-    "Filmin"
-   ],
+   "providers": [],
    "trailer": "frg59VOungA",
    "fondo": "https://image.tmdb.org/t/p/original/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg"
   },
