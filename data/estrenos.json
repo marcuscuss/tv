@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:16:03.412Z",
+ "actualizado": "2026-12-24T06:24:57.796Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -173,6 +173,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
   },
   {
+   "id": 1145110,
+   "title": "किंग",
+   "release_date": "2026-12-24",
+   "overview": "",
+   "vote_average": 0,
+   "genres": [
+    "Acción",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+   "providers": [],
+   "trailer": "6AEju7_sZxg",
+   "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
    "id": 1437696,
    "title": "Fatherland",
    "release_date": "2026-12-04",
@@ -307,36 +323,26 @@
    "fondo": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
   },
   {
-   "id": 947493,
-   "title": "Chico de hierro",
-   "release_date": "2026-11-20",
-   "overview": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
-   "vote_average": 8.1,
+   "id": 1456349,
+   "title": "Un simple accidente",
+   "release_date": "2025-10-17",
+   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+   "vote_average": 7.1,
    "genres": [
-    "Animación",
+    "Misterio",
+    "Crimen",
     "Drama",
-    "Familia"
+    "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-   "providers": [],
-   "trailer": "b0wfPCB5XY8",
-   "fondo": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg"
-  },
-  {
-   "id": 1176962,
-   "title": "Rose",
-   "release_date": "2026-11-20",
-   "overview": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
-   "vote_average": 7.7,
-   "genres": [
-    "Drama"
+   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+   "providers": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total ",
+    "Filmin"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
-   "providers": [],
-   "trailer": "ZLyQudmbc0o",
-   "fondo": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg"
+   "trailer": "-xtwtUwxwNE",
+   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
   }
  ],
  "upcoming": [
