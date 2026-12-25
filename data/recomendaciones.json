@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T18:58:04.550Z",
+ "actualizado": "2026-12-25T06:30:01.016Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -411,7 +411,8 @@
      "genres": [
       "Drama",
       "Bélica",
-      "Historia"
+      "Historia",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
@@ -813,7 +814,7 @@
      "year": "2026",
      "release_date": "2026-02-20",
      "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.4,
+     "vote_average": 8.3,
      "genres": [
       "Acción",
       "Suspense"
@@ -944,24 +945,6 @@
      "trailer": "UoSSbmD9vqc"
     },
     {
-     "id": 969681,
-     "title": "Spider-Man: Brand New Day",
-     "year": "2026",
-     "release_date": "2026-07-29",
-     "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
-     "vote_average": 8.4,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "providers": [],
-     "trailer": "o8EccyRIwQQ"
-    },
-    {
      "id": 324857,
      "title": "Spider-Man: Un nuevo universo",
      "year": "2018",
@@ -981,6 +964,24 @@
       "Disney Plus"
      ],
      "trailer": "qLObEn9IK20"
+    },
+    {
+     "id": 969681,
+     "title": "Spider-Man: Brand New Day",
+     "year": "2026",
+     "release_date": "2026-07-29",
+     "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+     "vote_average": 8.4,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "providers": [],
+     "trailer": "o8EccyRIwQQ"
     },
     {
      "id": 1891,
@@ -1234,7 +1235,7 @@
      "year": "2026",
      "release_date": "2026-06-23",
      "overview": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
-     "vote_average": 9,
+     "vote_average": 8.9,
      "genres": [
       "Animación",
       "Acción",
@@ -1533,22 +1534,25 @@
      "trailer": "NC9M8QYRZpE"
     },
     {
-     "id": 969681,
-     "title": "Spider-Man: Brand New Day",
-     "year": "2026",
-     "release_date": "2026-07-29",
-     "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+     "id": 324857,
+     "title": "Spider-Man: Un nuevo universo",
+     "year": "2018",
+     "release_date": "2018-12-06",
+     "overview": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
      "vote_average": 8.4,
      "genres": [
-      "Ciencia ficción",
+      "Animación",
       "Acción",
-      "Aventura"
+      "Aventura",
+      "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "providers": [],
-     "trailer": "o8EccyRIwQQ"
+     "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "qLObEn9IK20"
     }
    ]
   },
@@ -1857,7 +1861,7 @@
      "year": "2026",
      "release_date": "2026-06-23",
      "overview": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
-     "vote_average": 9,
+     "vote_average": 8.9,
      "genres": [
       "Animación",
       "Acción",
@@ -2276,6 +2280,30 @@
     "trailer": "SL0YugjtkiI"
    },
    {
+    "id": 5255,
+    "title": "Polar Express",
+    "year": "2004",
+    "release_date": "2004-11-10",
+    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+    "vote_average": 6.7,
+    "genres": [
+     "Aventura",
+     "Animación",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "providers": [
+     "Netflix",
+     "Disney Plus",
+     "fuboTV",
+     "Netflix Standard with Ads"
+    ],
+    "trailer": "4XkHPphBN_Q"
+   },
+   {
     "id": 360920,
     "title": "El Grinch",
     "year": "2018",
@@ -2419,30 +2447,6 @@
      "Amazon Prime Video with Ads"
     ],
     "trailer": "14o38xfHlXc"
-   },
-   {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
-    "genres": [
-     "Aventura",
-     "Animación",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "providers": [
-     "Netflix",
-     "Disney Plus",
-     "fuboTV",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "4XkHPphBN_Q"
    },
    {
     "id": 5825,

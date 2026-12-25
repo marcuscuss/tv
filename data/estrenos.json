@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T18:57:55.773Z",
+ "actualizado": "2026-12-25T06:29:48.887Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -13,7 +13,7 @@
     "Acción",
     "Aventura"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/nmEtVZZVtjZV5rOJ3CwUSqD98Zc.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
@@ -43,9 +43,9 @@
    "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
    "vote_average": 7.4,
    "genres": [
-    "Suspense",
     "Comedia",
-    "Drama"
+    "Drama",
+    "Crimen"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
@@ -55,6 +55,22 @@
    ],
    "trailer": "fJH-wfSXnWg",
    "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
+  },
+  {
+   "id": 1145110,
+   "title": "किंग",
+   "release_date": "2026-12-24",
+   "overview": "",
+   "vote_average": 7.3,
+   "genres": [
+    "Acción",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+   "providers": [],
+   "trailer": "6AEju7_sZxg",
+   "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
   },
   {
    "id": 1300968,
@@ -72,6 +88,24 @@
    "providers": [],
    "trailer": "71wxo7pAKVE",
    "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+  },
+  {
+   "id": 1260649,
+   "title": "Jumanji: Mundo abierto",
+   "release_date": "2026-12-25",
+   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+   "vote_average": 7.7,
+   "genres": [
+    "Aventura",
+    "Comedia",
+    "Fantasía",
+    "Acción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "providers": [],
+   "trailer": "5cbwuO5ZM_w",
+   "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
    "id": 1765072,
@@ -140,6 +174,38 @@
    "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
   },
   {
+   "id": 1408207,
+   "title": "Año Cero: El Nacimiento De Cristo",
+   "release_date": "2026-12-25",
+   "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+   "vote_average": 7.8,
+   "genres": [
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+   "providers": [],
+   "trailer": "lRF1Etsd4wo",
+   "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
+  },
+  {
+   "id": 1078446,
+   "title": "Noche de paz 2",
+   "release_date": "2026-12-04",
+   "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+   "vote_average": 7.1,
+   "genres": [
+    "Acción",
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "providers": [],
+   "trailer": "kAExvESKk1c",
+   "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
+  },
+  {
    "id": 841,
    "title": "Dune",
    "release_date": "1985-01-10",
@@ -158,38 +224,6 @@
    ],
    "trailer": "mtLd5CWuwbo",
    "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
-  },
-  {
-   "id": 1145110,
-   "title": "किंग",
-   "release_date": "2026-12-24",
-   "overview": "",
-   "vote_average": 8.2,
-   "genres": [
-    "Acción",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
-   "providers": [],
-   "trailer": "6AEju7_sZxg",
-   "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
-  },
-  {
-   "id": 1078446,
-   "title": "Noche de paz 2",
-   "release_date": "2026-12-04",
-   "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "vote_average": 7.1,
-   "genres": [
-    "Acción",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "providers": [],
-   "trailer": "kAExvESKk1c",
-   "fondo": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
   },
   {
    "id": 1437696,
@@ -242,53 +276,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
-   "id": 1315657,
-   "title": "Cartas de estado",
-   "release_date": "2026-12-18",
-   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
-   "vote_average": 7,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
-   "providers": [],
-   "trailer": "WcXLKPI-Yb4",
-   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
-  },
-  {
-   "id": 1433583,
-   "title": "Oro sin ley",
-   "release_date": "2026-11-27",
-   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-   "vote_average": 7,
-   "genres": [
-    "Drama",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-   "providers": [],
-   "trailer": "7YpuMymmiJ8",
-   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
-  },
-  {
-   "id": 1376400,
-   "title": "Crawlers (Arácnidos)",
-   "release_date": "2026-12-04",
-   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-   "vote_average": 5.9,
-   "genres": [
-    "Terror",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-   "providers": [],
-   "trailer": "IIoEnagIMpI",
-   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
-  },
-  {
    "id": 822653,
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
@@ -307,23 +294,19 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
-   "id": 1291375,
-   "title": "Virginia Woolf: Noche y Día",
-   "release_date": "2026-11-20",
-   "overview": "Katharine Hilbery, una astrónoma apasionada que vive en la Inglaterra de principios del siglo XX y hace todo lo posible por evitar el amor romántico, el matrimonio y las expectativas sociales tradicionales. En un momento en que el patriarcado eduardiano aún domina, Katharine desafía con audacia esas normas, equilibrando su carrera científica con la lucha por definir lo que realmente quiere de la vida.",
-   "vote_average": 6.1,
+   "id": 1315657,
+   "title": "Cartas de estado",
+   "release_date": "2026-12-18",
+   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+   "vote_average": 7,
    "genres": [
-    "Comedia",
-    "Drama",
-    "Romance"
+    "Drama"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
-   "providers": [
-    "Filmin"
-   ],
-   "trailer": "aCMWYfgvrVQ",
-   "fondo": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+   "providers": [],
+   "trailer": "WcXLKPI-Yb4",
+   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
   },
   {
    "id": 1456349,
@@ -346,6 +329,22 @@
    ],
    "trailer": "-xtwtUwxwNE",
    "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
+  },
+  {
+   "id": 1433583,
+   "title": "Oro sin ley",
+   "release_date": "2026-11-27",
+   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+   "vote_average": 7,
+   "genres": [
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+   "providers": [],
+   "trailer": "7YpuMymmiJ8",
+   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   }
  ],
  "upcoming": [
@@ -354,7 +353,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 6.4,
+   "vote_average": 7,
    "genres": [
     "Aventura",
     "Animación",
@@ -451,7 +450,7 @@
    "title": "Entrega al límite",
    "release_date": "2027-01-06",
    "overview": "Un exsoldado se ve envuelto en una brutal carrera contrarreloj cuando una entrega médica crucial los convierte, a él y a su inesperada compañera, en el objetivo de un cártel despiadado. A medida que la misión se transforma en una cacería mortal, cada desvío, retraso y bala los acerca más al fracaso. Acosados ​​por la traición desde todos los frentes, deberán sobrevivir a la persecución y entregar su carga para salvar la vida de una niña.",
-   "vote_average": 8.1,
+   "vote_average": 8,
    "genres": [
     "Acción",
     "Comedia",
@@ -635,10 +634,10 @@
     "Suspense"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/9BdDBd1SN9twZuyZA97v6bzjC1s.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
    "providers": [],
    "trailer": "5HK3wimDxBI",
-   "fondo": "https://image.tmdb.org/t/p/original/zdZmiPdzrBlioFVvROuA57kPs4G.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg"
   },
   {
    "id": 621304,
