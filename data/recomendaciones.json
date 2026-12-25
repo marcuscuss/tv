@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:30:01.016Z",
+ "actualizado": "2026-12-25T18:51:44.460Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -137,29 +137,6 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "FFAiOtL_rNo"
-    },
-    {
-     "id": 154,
-     "title": "Star Trek II. La ira de Khan",
-     "year": "1982",
-     "release_date": "1982-06-04",
-     "overview": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
-     "vote_average": 7.5,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/8k93s37Z87eKboyU4n3k32HCH65.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "SkyShowtime",
-      "Sky Showtime Amazon Channel"
-     ],
-     "trailer": "JjjPwogbT9o"
     },
     {
      "id": 339964,
@@ -304,6 +281,26 @@
       "Netflix Standard with Ads"
      ],
      "trailer": "k4lBpjhwJsA"
+    },
+    {
+     "id": 299687,
+     "title": "La quinta ola",
+     "year": "2016",
+     "release_date": "2016-01-14",
+     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+     "vote_average": 5.9,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "providers": [
+      "Netflix"
+     ],
+     "trailer": "kmxLybfGNC4"
     }
    ]
   }
@@ -809,25 +806,6 @@
      "trailer": "tXploxlYWL4"
     },
     {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.3,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "fuboTV"
-     ],
-     "trailer": "IRKGIuL3728"
-    },
-    {
      "id": 1419406,
      "title": "Escuadrón letal",
      "year": "2025",
@@ -848,6 +826,25 @@
       "Movistar Plus+ Ficción Total "
      ],
      "trailer": "HZXVnn6GnVM"
+    },
+    {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.3,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "IRKGIuL3728"
     },
     {
      "id": 274,
@@ -1386,7 +1383,6 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
-      "Atres Player",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -2019,6 +2015,23 @@
      "trailer": "0Z9cLiliBh0"
     },
     {
+     "id": 1232449,
+     "title": "Young Hearts",
+     "year": "2024",
+     "release_date": "2024-10-26",
+     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
+     "vote_average": 8.5,
+     "genres": [
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+     "providers": [],
+     "trailer": "ijaLan082S8"
+    },
+    {
      "id": 936075,
      "title": "Michael",
      "year": "2026",
@@ -2039,23 +2052,6 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "o1HQSh6zZ8s"
-    },
-    {
-     "id": 1232449,
-     "title": "Young Hearts",
-     "year": "2024",
-     "release_date": "2024-10-26",
-     "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
-     "vote_average": 8.5,
-     "genres": [
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-     "providers": [],
-     "trailer": "ijaLan082S8"
     },
     {
      "id": 497,
@@ -2191,23 +2187,6 @@
     "trailer": "sptc2IcHnc4"
    },
    {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
-   },
-   {
     "id": 772,
     "title": "Solo en casa 2: Perdido en Nueva York",
     "year": "1992",
@@ -2227,6 +2206,23 @@
      "fuboTV"
     ],
     "trailer": "VfBCYaGu7Ts"
+   },
+   {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 1137888,
@@ -2280,78 +2276,6 @@
     "trailer": "SL0YugjtkiI"
    },
    {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
-    "genres": [
-     "Aventura",
-     "Animación",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "providers": [
-     "Netflix",
-     "Disney Plus",
-     "fuboTV",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "4XkHPphBN_Q"
-   },
-   {
-    "id": 360920,
-    "title": "El Grinch",
-    "year": "2018",
-    "release_date": "2018-11-08",
-    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-    "vote_average": 6.9,
-    "genres": [
-     "Animación",
-     "Comedia",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Disney Plus",
-     "Movistar Plus+ Ficción Total ",
-     "SkyShowtime",
-     "Netflix Standard with Ads",
-     "Amazon Prime Video with Ads",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "_UOh0UX3alI"
-   },
-   {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/tftNbqDka71cv9mrorbuUZiiqdx.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
-   },
-   {
     "id": 508,
     "title": "Love Actually",
     "year": "2003",
@@ -2377,6 +2301,55 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/tftNbqDka71cv9mrorbuUZiiqdx.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
+   },
+   {
+    "id": 360920,
+    "title": "El Grinch",
+    "year": "2018",
+    "release_date": "2018-11-08",
+    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+    "vote_average": 6.9,
+    "genres": [
+     "Animación",
+     "Comedia",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "Disney Plus",
+     "Movistar Plus+ Ficción Total ",
+     "fuboTV",
+     "SkyShowtime",
+     "Netflix Standard with Ads",
+     "Amazon Prime Video with Ads",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "_UOh0UX3alI"
+   },
+   {
     "id": 1581,
     "title": "The Holiday (Vacaciones)",
     "year": "2006",
@@ -2395,6 +2368,7 @@
      "Amazon Prime Video",
      "Filmin",
      "SkyShowtime",
+     "Tivify",
      "Amazon Prime Video with Ads",
      "AMC Channels Amazon Channel",
      "Sky Showtime Amazon Channel"
@@ -2402,26 +2376,28 @@
     "trailer": "8j9RVBBMHLU"
    },
    {
-    "id": 1585,
-    "title": "¡Qué bello es vivir!",
-    "year": "1946",
-    "release_date": "1946-12-20",
-    "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
-    "vote_average": 8.3,
+    "id": 5255,
+    "title": "Polar Express",
+    "year": "2004",
+    "release_date": "2004-11-10",
+    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+    "vote_average": 6.7,
     "genres": [
-     "Drama",
+     "Aventura",
+     "Animación",
      "Familia",
      "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
     "providers": [
-     "Filmin",
+     "Netflix",
+     "Disney Plus",
      "fuboTV",
-     "FlixOlé"
+     "Netflix Standard with Ads"
     ],
-    "trailer": "iLR3gZrU2Xo"
+    "trailer": "4XkHPphBN_Q"
    },
    {
     "id": 10719,
@@ -2449,6 +2425,27 @@
     "trailer": "14o38xfHlXc"
    },
    {
+    "id": 1585,
+    "title": "¡Qué bello es vivir!",
+    "year": "1946",
+    "release_date": "1946-12-20",
+    "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+    "vote_average": 8.3,
+    "genres": [
+     "Drama",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "providers": [
+     "Filmin",
+     "FlixOlé"
+    ],
+    "trailer": "iLR3gZrU2Xo"
+   },
+   {
     "id": 5825,
     "title": "¡Socorro! Ya es Navidad",
     "year": "1989",
@@ -2469,24 +2466,25 @@
     "trailer": "tLVd4ipC5Lc"
    },
    {
-    "id": 1551025,
-    "title": "Guardaespaldas por navidad",
-    "year": "2026",
-    "release_date": "2026-11-18",
-    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.6,
+    "id": 508965,
+    "title": "Klaus",
+    "year": "2019",
+    "release_date": "2019-11-08",
+    "overview": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
+    "vote_average": 8.2,
     "genres": [
-     "Romance",
+     "Animación",
+     "Familia",
      "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
     "providers": [
      "Netflix",
      "Netflix Standard with Ads"
     ],
-    "trailer": "mFvtVPMa5ak"
+    "trailer": "F74gWXU5ZXE"
    }
   ],
   "romance": [
