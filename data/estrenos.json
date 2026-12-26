@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:51:33.563Z",
+ "actualizado": "2026-12-26T06:16:01.965Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -61,7 +61,7 @@
    "title": "किंग",
    "release_date": "2026-12-24",
    "overview": "",
-   "vote_average": 7.2,
+   "vote_average": 7,
    "genres": [
     "Acción",
     "Suspense"
@@ -71,6 +71,24 @@
    "providers": [],
    "trailer": "6AEju7_sZxg",
    "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
+   "id": 1260649,
+   "title": "Jumanji: Mundo abierto",
+   "release_date": "2026-12-25",
+   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+   "vote_average": 7.5,
+   "genres": [
+    "Aventura",
+    "Comedia",
+    "Fantasía",
+    "Acción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "providers": [],
+   "trailer": "5cbwuO5ZM_w",
+   "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
    "id": 1300968,
@@ -88,24 +106,6 @@
    "providers": [],
    "trailer": "71wxo7pAKVE",
    "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-  },
-  {
-   "id": 1260649,
-   "title": "Jumanji: Mundo abierto",
-   "release_date": "2026-12-25",
-   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 8.1,
-   "genres": [
-    "Aventura",
-    "Comedia",
-    "Fantasía",
-    "Acción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-   "providers": [],
-   "trailer": "5cbwuO5ZM_w",
-   "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
    "id": 1765072,
@@ -278,6 +278,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
+   "id": 1376400,
+   "title": "Crawlers (Arácnidos)",
+   "release_date": "2026-12-04",
+   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+   "vote_average": 5.9,
+   "genres": [
+    "Terror",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+   "providers": [],
+   "trailer": "IIoEnagIMpI",
+   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
+  },
+  {
    "id": 822653,
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
@@ -296,6 +312,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
+   "id": 1433583,
+   "title": "Oro sin ley",
+   "release_date": "2026-11-27",
+   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+   "vote_average": 7,
+   "genres": [
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+   "providers": [],
+   "trailer": "7YpuMymmiJ8",
+   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
+  },
+  {
    "id": 1315657,
    "title": "Cartas de estado",
    "release_date": "2026-12-18",
@@ -309,47 +341,6 @@
    "providers": [],
    "trailer": "WcXLKPI-Yb4",
    "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
-  },
-  {
-   "id": 1456349,
-   "title": "Un simple accidente",
-   "release_date": "2025-10-17",
-   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-   "vote_average": 7.1,
-   "genres": [
-    "Misterio",
-    "Crimen",
-    "Drama",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-   "providers": [
-    "Movistar Plus+",
-    "Movistar Plus+ Ficción Total ",
-    "Filmin"
-   ],
-   "trailer": "-xtwtUwxwNE",
-   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
-  },
-  {
-   "id": 1291375,
-   "title": "Virginia Woolf: Noche y Día",
-   "release_date": "2026-11-20",
-   "overview": "Katharine Hilbery, una astrónoma apasionada que vive en la Inglaterra de principios del siglo XX y hace todo lo posible por evitar el amor romántico, el matrimonio y las expectativas sociales tradicionales. En un momento en que el patriarcado eduardiano aún domina, Katharine desafía con audacia esas normas, equilibrando su carrera científica con la lucha por definir lo que realmente quiere de la vida.",
-   "vote_average": 6.6,
-   "genres": [
-    "Comedia",
-    "Drama",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
-   "providers": [
-    "Filmin"
-   ],
-   "trailer": "aCMWYfgvrVQ",
-   "fondo": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg"
   }
  ],
  "upcoming": [
@@ -358,7 +349,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 7,
+   "vote_average": 7.5,
    "genres": [
     "Aventura",
     "Animación",
@@ -520,7 +511,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.4,
+   "vote_average": 7.9,
    "genres": [
     "Terror"
    ],
@@ -563,21 +554,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
   },
   {
-   "id": 1455247,
-   "title": "Veo caer edificios como rayos",
-   "release_date": "2027-01-08",
-   "overview": "",
-   "vote_average": 6.3,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
-   "providers": [],
-   "trailer": "sk7NF_LWhLs",
-   "fondo": "https://image.tmdb.org/t/p/original/l4h2Z7FIJDpAW8j06FV09SOd2pU.jpg"
-  },
-  {
    "id": 587357,
    "title": "Miss Moxy",
    "release_date": "2027-01-08",
@@ -594,6 +570,21 @@
    "providers": [],
    "trailer": "AsMmKpKIvfk",
    "fondo": "https://image.tmdb.org/t/p/original/ol2xAdFJa9Lvf70HtaBIiapMC7x.jpg"
+  },
+  {
+   "id": 1455247,
+   "title": "Veo caer edificios como rayos",
+   "release_date": "2027-01-08",
+   "overview": "",
+   "vote_average": 6.3,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+   "providers": [],
+   "trailer": "sk7NF_LWhLs",
+   "fondo": "https://image.tmdb.org/t/p/original/l4h2Z7FIJDpAW8j06FV09SOd2pU.jpg"
   },
   {
    "id": 1860785,
