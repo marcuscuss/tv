@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:16:10.460Z",
+ "actualizado": "2026-12-26T13:28:23.927Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -139,6 +139,29 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
+     "id": 154,
+     "title": "Star Trek II. La ira de Khan",
+     "year": "1982",
+     "release_date": "1982-06-04",
+     "overview": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
+     "vote_average": 7.5,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/8k93s37Z87eKboyU4n3k32HCH65.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
+     "providers": [
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "trailer": "JjjPwogbT9o"
+    },
+    {
      "id": 339964,
      "title": "Valerian y la ciudad de los mil planetas",
      "year": "2017",
@@ -178,27 +201,6 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "mtLd5CWuwbo"
-    },
-    {
-     "id": 848326,
-     "title": "Rebel Moon (Parte uno): La niña del fuego",
-     "year": "2023",
-     "release_date": "2023-12-15",
-     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
-     "vote_average": 6.2,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "fk9UKHyKxU8"
     },
     {
      "id": 262504,
@@ -370,7 +372,8 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción"
+      "Acción",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
@@ -1123,7 +1126,8 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción"
+      "Acción",
+      "Terror"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:16:01.965Z",
+ "actualizado": "2026-12-26T13:28:12.335Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -61,7 +61,7 @@
    "title": "किंग",
    "release_date": "2026-12-24",
    "overview": "",
-   "vote_average": 7,
+   "vote_average": 6.6,
    "genres": [
     "Acción",
     "Suspense"
@@ -77,7 +77,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 7.5,
+   "vote_average": 7.6,
    "genres": [
     "Aventura",
     "Comedia",
@@ -133,10 +133,10 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
    "providers": [],
    "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/iX7NXzy8NPMPwPOWnRlz0zqS93r.jpg"
   },
   {
    "id": 1538497,
@@ -230,7 +230,7 @@
    "title": "Fatherland",
    "release_date": "2026-12-04",
    "overview": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-   "vote_average": 7,
+   "vote_average": 7.1,
    "genres": [
     "Drama",
     "Historia"
@@ -298,7 +298,7 @@
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
    "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-   "vote_average": 7.8,
+   "vote_average": 7.9,
    "genres": [
     "Animación",
     "Drama",
