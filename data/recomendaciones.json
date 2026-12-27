@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T06:03:00.076Z",
+ "actualizado": "2026-12-27T13:40:11.016Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -139,29 +139,6 @@
      "trailer": "FFAiOtL_rNo"
     },
     {
-     "id": 154,
-     "title": "Star Trek II. La ira de Khan",
-     "year": "1982",
-     "release_date": "1982-06-04",
-     "overview": "El Enterprise transporta a un grupo de científicos que se disponen a poner a prueba el mayor experimento jamás imaginado por el hombre: la formación de vida en un planeta inerte.",
-     "vote_average": 7.5,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/8k93s37Z87eKboyU4n3k32HCH65.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/meqmvZjKpQ7WRhpZvIoKIAvioSD.jpg",
-     "providers": [
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV",
-      "SkyShowtime",
-      "Sky Showtime Amazon Channel"
-     ],
-     "trailer": "JjjPwogbT9o"
-    },
-    {
      "id": 339964,
      "title": "Valerian y la ciudad de los mil planetas",
      "year": "2017",
@@ -180,27 +157,6 @@
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "O-ZfU8QfqgE"
-    },
-    {
-     "id": 841,
-     "title": "Dune",
-     "year": "1984",
-     "release_date": "1984-12-14",
-     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-     "vote_average": 6.2,
-     "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-     "providers": [
-      "Filmin",
-      "Lionsgate+ Amazon Channel"
-     ],
-     "trailer": "mtLd5CWuwbo"
     },
     {
      "id": 262504,
@@ -244,26 +200,6 @@
      "trailer": "5YM5f9YU3V0"
     },
     {
-     "id": 1895,
-     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
-     "year": "2005",
-     "release_date": "2005-05-17",
-     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
-     "vote_average": 7.5,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "kqkfjBKmWc4"
-    },
-    {
      "id": 559581,
      "title": "Polizón",
      "year": "2021",
@@ -285,24 +221,99 @@
      "trailer": "k4lBpjhwJsA"
     },
     {
-     "id": 299687,
-     "title": "La quinta ola",
-     "year": "2016",
-     "release_date": "2016-01-14",
-     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
-     "vote_average": 5.9,
+     "id": 1895,
+     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
+     "year": "2005",
+     "release_date": "2005-05-17",
+     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
+     "vote_average": 7.5,
      "genres": [
-      "Ciencia ficción",
       "Aventura",
-      "Acción"
+      "Acción",
+      "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "providers": [
-      "Netflix"
+      "Disney Plus"
      ],
-     "trailer": "kmxLybfGNC4"
+     "trailer": "kqkfjBKmWc4"
+    },
+    {
+     "id": 2164,
+     "title": "Stargate. Puerta a las estrellas",
+     "year": "1994",
+     "release_date": "1994-10-28",
+     "overview": "Un coronel y un científico, movidos por distintos intereses, investigan el misterioso hallazgo en unas excavaciones de un extraño artefacto al que llaman \"Puerta de las Estrellas\". Acompañados de un equipo de reconocimiento, atraviesan la Puerta y son transportados a un lejano planeta.",
+     "vote_average": 7,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3mKvXGYCjoSv3FJN85iislnlD1d.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "JubhSGaSJXo"
+    },
+    {
+     "id": 101299,
+     "title": "Los Juegos del Hambre: En llamas",
+     "year": "2013",
+     "release_date": "2013-11-15",
+     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+     "vote_average": 7.4,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "Atres Player",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel",
+      "Atresplayer Amazon Channel"
+     ],
+     "trailer": "0KKwAWsh9TQ"
+    },
+    {
+     "id": 131634,
+     "title": "Los Juegos del Hambre: Sinsajo - Parte 2",
+     "year": "2015",
+     "release_date": "2015-11-18",
+     "overview": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
+     "vote_average": 6.9,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel",
+      "Atresplayer Amazon Channel"
+     ],
+     "trailer": "SoKIqLEGhI0"
     }
    ]
   }
