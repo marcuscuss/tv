@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:39:59.772Z",
+ "actualizado": "2026-12-27T22:28:50.283Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -17,7 +17,7 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   },
   {
    "id": 1170608,
@@ -41,7 +41,7 @@
    "title": "Las nuevas desventuras de Cliff Booth",
    "release_date": "2026-11-26",
    "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.4,
+   "vote_average": 7.3,
    "genres": [
     "Comedia",
     "Crimen"
@@ -60,7 +60,7 @@
    "title": "किंग",
    "release_date": "2026-12-24",
    "overview": "",
-   "vote_average": 5.8,
+   "vote_average": 5.9,
    "genres": [
     "Acción",
     "Suspense"
@@ -111,22 +111,22 @@
    "title": "Puedes verlo todo",
    "release_date": "2026-11-26",
    "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.2,
+   "vote_average": 8.3,
    "genres": [
     "Documental"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
    "providers": [],
    "trailer": "-B-gh1BlS4w",
-   "fondo": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
   },
   {
    "id": 1585239,
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 7.9,
+   "vote_average": 7.8,
    "genres": [
     "Drama",
     "Comedia"
@@ -161,7 +161,7 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 7,
+   "vote_average": 6.9,
    "genres": [
     "Comedia",
     "Romance"
@@ -270,9 +270,7 @@
    ],
    "poster": "https://image.tmdb.org/t/p/w342/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-   "providers": [
-    "fuboTV"
-   ],
+   "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
@@ -418,21 +416,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/gz92Sw14IOSpe86gXc61rx8W2zv.jpg"
   },
   {
-   "id": 1783068,
-   "title": "Vaya tropa",
-   "release_date": "2027-01-01",
-   "overview": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
-   "backdrop": "",
-   "providers": [],
-   "trailer": "",
-   "fondo": ""
-  },
-  {
    "id": 1548560,
    "title": "Perfectos conocidos",
    "release_date": "2027-01-01",
@@ -446,6 +429,21 @@
    "providers": [],
    "trailer": "LkwzsTG9KoA",
    "fondo": "https://image.tmdb.org/t/p/original/oi3lXUsncy2Po3Ef3vpm6S8VoNe.jpg"
+  },
+  {
+   "id": 1783068,
+   "title": "Vaya tropa",
+   "release_date": "2027-01-01",
+   "overview": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
+   "vote_average": 0,
+   "genres": [
+    "Comedia"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+   "backdrop": "",
+   "providers": [],
+   "trailer": "",
+   "fondo": ""
   },
   {
    "id": 1377237,
@@ -517,7 +515,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.6,
+   "vote_average": 7.5,
    "genres": [
     "Terror"
    ],
@@ -549,7 +547,7 @@
    "title": "Relajadas y muy peligrosas",
    "release_date": "2027-01-08",
    "overview": "Tres amigas se van a pasar el fin de semana a un spa, pero la estancia se convierte en un caos cuando se les une otra amiga, muy juerguista.",
-   "vote_average": 6.4,
+   "vote_average": 6.3,
    "genres": [
     "Comedia"
    ],
