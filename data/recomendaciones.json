@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:28:58.449Z",
+ "actualizado": "2026-12-28T06:59:08.779Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -241,6 +241,26 @@
      "trailer": "kqkfjBKmWc4"
     },
     {
+     "id": 299687,
+     "title": "La quinta ola",
+     "year": "2016",
+     "release_date": "2016-01-14",
+     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+     "vote_average": 5.9,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "providers": [
+      "Netflix"
+     ],
+     "trailer": "kmxLybfGNC4"
+    },
+    {
      "id": 2164,
      "title": "Stargate. Puerta a las estrellas",
      "year": "1994",
@@ -288,32 +308,6 @@
       "Atresplayer Amazon Channel"
      ],
      "trailer": "0KKwAWsh9TQ"
-    },
-    {
-     "id": 131634,
-     "title": "Los Juegos del Hambre: Sinsajo - Parte 2",
-     "year": "2015",
-     "release_date": "2015-11-18",
-     "overview": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
-     "vote_average": 6.9,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Atresplayer Amazon Channel"
-     ],
-     "trailer": "SoKIqLEGhI0"
     }
    ]
   }
@@ -2205,6 +2199,23 @@
     "trailer": "sptc2IcHnc4"
    },
    {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
+   },
+   {
     "id": 772,
     "title": "Solo en casa 2: Perdido en Nueva York",
     "year": "1992",
@@ -2224,23 +2235,6 @@
      "fuboTV"
     ],
     "trailer": "VfBCYaGu7Ts"
-   },
-   {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 1137888,
