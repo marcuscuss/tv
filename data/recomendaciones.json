@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:59:08.779Z",
+ "actualizado": "2026-12-28T22:44:52.289Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -154,6 +154,7 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5rYnygKCkmqWuMv1O5yAnzGF8gV.jpg",
      "providers": [
+      "fuboTV",
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "O-ZfU8QfqgE"
@@ -175,6 +176,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Lionsgate+ Amazon Channel"
@@ -196,7 +198,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "providers": [],
+     "providers": [
+      "fuboTV"
+     ],
      "trailer": "5YM5f9YU3V0"
     },
     {
@@ -236,7 +240,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "fuboTV"
      ],
      "trailer": "kqkfjBKmWc4"
     },
@@ -584,7 +589,8 @@
      "fondo": "https://image.tmdb.org/t/p/original/8GHxjXlI5rqyTBuVNekGTPjG5T6.jpg",
      "providers": [
       "Movistar Plus+",
-      "Movistar Plus+ Ficción Total "
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV"
      ],
      "trailer": "ksOiRS2YO1U"
     },
@@ -1462,6 +1468,7 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -2259,26 +2266,6 @@
     "trailer": "PEVkJHLq4rQ"
    },
    {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/tftNbqDka71cv9mrorbuUZiiqdx.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
-   },
-   {
     "id": 8871,
     "title": "El Grinch",
     "year": "2000",
@@ -2306,6 +2293,26 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "SL0YugjtkiI"
+   },
+   {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 508,
@@ -2379,7 +2386,6 @@
      "Amazon Prime Video",
      "Disney Plus",
      "Movistar Plus+ Ficción Total ",
-     "fuboTV",
      "SkyShowtime",
      "Netflix Standard with Ads",
      "Amazon Prime Video with Ads",
@@ -2425,34 +2431,12 @@
     "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
     "providers": [
-     "Netflix",
      "Amazon Prime Video",
      "Disney Plus",
      "fuboTV",
-     "Netflix Standard with Ads",
      "Amazon Prime Video with Ads"
     ],
     "trailer": "14o38xfHlXc"
-   },
-   {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
-    "genres": [
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "tLVd4ipC5Lc"
    },
    {
     "id": 5255,
@@ -2498,6 +2482,26 @@
      "Netflix Standard with Ads"
     ],
     "trailer": "F74gWXU5ZXE"
+   },
+   {
+    "id": 5825,
+    "title": "¡Socorro! Ya es Navidad",
+    "year": "1989",
+    "release_date": "1989-11-30",
+    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+    "vote_average": 7.2,
+    "genres": [
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "fuboTV",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "tLVd4ipC5Lc"
    }
   ],
   "romance": [
