@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:44:52.289Z",
+ "actualizado": "2026-12-29T07:25:58.831Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -246,26 +246,6 @@
      "trailer": "kqkfjBKmWc4"
     },
     {
-     "id": 299687,
-     "title": "La quinta ola",
-     "year": "2016",
-     "release_date": "2016-01-14",
-     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
-     "vote_average": 5.9,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "providers": [
-      "Netflix"
-     ],
-     "trailer": "kmxLybfGNC4"
-    },
-    {
      "id": 2164,
      "title": "Stargate. Puerta a las estrellas",
      "year": "1994",
@@ -313,6 +293,24 @@
       "Atresplayer Amazon Channel"
      ],
      "trailer": "0KKwAWsh9TQ"
+    },
+    {
+     "id": 1300968,
+     "title": "Los juegos del hambre: Amanecer en la cosecha",
+     "year": "2026",
+     "release_date": "2026-11-18",
+     "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+     "vote_average": 7.6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+     "providers": [],
+     "trailer": "71wxo7pAKVE"
     }
    ]
   }
