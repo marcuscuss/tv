@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:25:48.650Z",
+ "actualizado": "2026-12-29T20:11:06.252Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -14,10 +14,10 @@
     "Aventura"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
    "providers": [],
    "trailer": "Za9hdie_SPg",
-   "fondo": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
   },
   {
    "id": 1170608,
@@ -77,7 +77,7 @@
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 6.7,
+   "vote_average": 6.8,
    "genres": [
     "Aventura",
     "Comedia",
@@ -95,7 +95,7 @@
    "title": "किंग",
    "release_date": "2026-12-24",
    "overview": "",
-   "vote_average": 5.9,
+   "vote_average": 5.7,
    "genres": [
     "Acción",
     "Suspense"
@@ -111,7 +111,7 @@
    "title": "Puedes verlo todo",
    "release_date": "2026-11-26",
    "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.3,
+   "vote_average": 8.2,
    "genres": [
     "Documental"
    ],
@@ -126,7 +126,7 @@
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 7.8,
+   "vote_average": 7.7,
    "genres": [
     "Drama",
     "Comedia"
@@ -167,10 +167,10 @@
     "Romance"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
    "providers": [],
    "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
   },
   {
    "id": 1437696,
@@ -216,7 +216,8 @@
    "vote_average": 7,
    "genres": [
     "Acción",
-    "Comedia"
+    "Comedia",
+    "Fantasía"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
@@ -229,7 +230,7 @@
    "title": "Año Cero: El Nacimiento De Cristo",
    "release_date": "2026-12-25",
    "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
-   "vote_average": 7.8,
+   "vote_average": 7.7,
    "genres": [
     "Drama",
     "Suspense"

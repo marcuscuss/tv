@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:25:58.831Z",
+ "actualizado": "2026-12-29T20:11:14.433Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -160,6 +160,27 @@
      "trailer": "O-ZfU8QfqgE"
     },
     {
+     "id": 848326,
+     "title": "Rebel Moon (Parte uno): La niña del fuego",
+     "year": "2023",
+     "release_date": "2023-12-15",
+     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "vote_average": 6.2,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "fk9UKHyKxU8"
+    },
+    {
      "id": 262504,
      "title": "La serie Divergente: Leal",
      "year": "2016",
@@ -184,24 +205,25 @@
      "trailer": "ESJBomF-9Y8"
     },
     {
-     "id": 80274,
-     "title": "El juego de Ender",
-     "year": "2013",
-     "release_date": "2013-10-24",
-     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
-     "vote_average": 6.6,
+     "id": 1895,
+     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
+     "year": "2005",
+     "release_date": "2005-05-17",
+     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
+     "vote_average": 7.5,
      "genres": [
-      "Ciencia ficción",
+      "Aventura",
       "Acción",
-      "Aventura"
+      "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "providers": [
+      "Disney Plus",
       "fuboTV"
      ],
-     "trailer": "5YM5f9YU3V0"
+     "trailer": "kqkfjBKmWc4"
     },
     {
      "id": 559581,
@@ -225,25 +247,24 @@
      "trailer": "k4lBpjhwJsA"
     },
     {
-     "id": 1895,
-     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
-     "year": "2005",
-     "release_date": "2005-05-17",
-     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
-     "vote_average": 7.5,
+     "id": 299687,
+     "title": "La quinta ola",
+     "year": "2016",
+     "release_date": "2016-01-14",
+     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+     "vote_average": 5.9,
      "genres": [
+      "Ciencia ficción",
       "Aventura",
-      "Acción",
-      "Ciencia ficción"
+      "Acción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
      "providers": [
-      "Disney Plus",
-      "fuboTV"
+      "Netflix"
      ],
-     "trailer": "kqkfjBKmWc4"
+     "trailer": "kmxLybfGNC4"
     },
     {
      "id": 2164,
@@ -263,54 +284,31 @@
      "providers": [
       "Amazon Prime Video",
       "fuboTV",
+      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "JubhSGaSJXo"
     },
     {
-     "id": 101299,
-     "title": "Los Juegos del Hambre: En llamas",
-     "year": "2013",
-     "release_date": "2013-11-15",
-     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
-     "vote_average": 7.4,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "Atres Player",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Atresplayer Amazon Channel"
-     ],
-     "trailer": "0KKwAWsh9TQ"
-    },
-    {
-     "id": 1300968,
-     "title": "Los juegos del hambre: Amanecer en la cosecha",
-     "year": "2026",
-     "release_date": "2026-11-18",
-     "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-     "vote_average": 7.6,
+     "id": 294254,
+     "title": "El corredor del laberinto: Las pruebas",
+     "year": "2015",
+     "release_date": "2015-09-09",
+     "overview": "Thomas y el resto de clarianos tendrán que enfrentarse a su mayor desafío hasta el momento, buscar pistas sobre la misteriosa y poderosa organización conocida como CRUEL. Este viaje les llevará a La Quemadura, un apocalíptico lugar repleto de inimaginables obstáculos. Formando equipo con miembros de la resistencia, los clarianos deberán desenmascarar a las fuerzas superiores de CRUEL y averiguar qué planes tienen para todos ellos.",
+     "vote_average": 6.7,
      "genres": [
       "Ciencia ficción",
       "Acción",
+      "Suspense",
       "Aventura"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-     "providers": [],
-     "trailer": "71wxo7pAKVE"
+     "poster": "https://image.tmdb.org/t/p/w342/43K7XwlFzO5PGdNMFY5s36jXdWo.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/4mcOCiR06dqQ5eoEJcG3zvonjOa.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/4mcOCiR06dqQ5eoEJcG3zvonjOa.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "7YvNXt-XxdI"
     }
    ]
   }
@@ -727,8 +725,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
      "providers": [
       "Netflix",
-      "Netflix Standard with Ads",
-      "Tivify"
+      "Netflix Standard with Ads"
      ],
      "trailer": "aIo4Adm96EA"
     },
@@ -863,25 +860,6 @@
      "trailer": "5SKgu_gXPQ4"
     },
     {
-     "id": 1383731,
-     "title": "Instinto protector",
-     "year": "2026",
-     "release_date": "2026-02-20",
-     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
-     "vote_average": 8.3,
-     "genres": [
-      "Acción",
-      "Suspense"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
-     "providers": [
-      "fuboTV"
-     ],
-     "trailer": "IRKGIuL3728"
-    },
-    {
      "id": 567,
      "title": "La ventana indiscreta",
      "year": "1954",
@@ -903,6 +881,25 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "iZOTTxwzyMU"
+    },
+    {
+     "id": 1383731,
+     "title": "Instinto protector",
+     "year": "2026",
+     "release_date": "2026-02-20",
+     "overview": "La vida pacífica de Nikki, una exheroína de guerra, se ve destrozada cuando su hija es secuestrada. Inmersa en el submundo criminal mientras es perseguida por policías y militares, debe luchar para rescatar a su hija.",
+     "vote_average": 8.3,
+     "genres": [
+      "Acción",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/xfyBQzFOixFzzOHHGr8HFnHR8Hm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "IRKGIuL3728"
     },
     {
      "id": 10494,
@@ -988,7 +985,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
     },
@@ -1229,7 +1226,6 @@
      "fondo": "https://image.tmdb.org/t/p/original/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
      "providers": [
       "Amazon Prime Video",
-      "Tivify",
       "Amazon Prime Video with Ads"
      ],
      "trailer": "DHoXum3M9eE"
@@ -1397,6 +1393,7 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -1516,6 +1513,7 @@
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
@@ -2184,6 +2182,25 @@
  "tematicas": {
   "navidad": [
    {
+    "id": 1260649,
+    "title": "Jumanji: Mundo abierto",
+    "year": "2026",
+    "release_date": "2026-12-23",
+    "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "vote_average": 6.8,
+    "genres": [
+     "Aventura",
+     "Comedia",
+     "Fantasía",
+     "Acción"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+    "providers": [],
+    "trailer": "5cbwuO5ZM_w"
+   },
+   {
     "id": 771,
     "title": "Solo en casa",
     "year": "1990",
@@ -2264,6 +2281,26 @@
     "trailer": "PEVkJHLq4rQ"
    },
    {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
+   },
+   {
     "id": 8871,
     "title": "El Grinch",
     "year": "2000",
@@ -2291,26 +2328,6 @@
      "Sky Showtime Amazon Channel"
     ],
     "trailer": "SL0YugjtkiI"
-   },
-   {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
-    "genres": [
-     "Acción",
-     "Suspense"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-    "providers": [
-     "Disney Plus",
-     "fuboTV"
-    ],
-    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 508,
@@ -2414,6 +2431,27 @@
     "trailer": "iLR3gZrU2Xo"
    },
    {
+    "id": 508965,
+    "title": "Klaus",
+    "year": "2019",
+    "release_date": "2019-11-08",
+    "overview": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
+    "vote_average": 8.2,
+    "genres": [
+     "Animación",
+     "Familia",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "providers": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ],
+    "trailer": "F74gWXU5ZXE"
+   },
+   {
     "id": 10719,
     "title": "Elf",
     "year": "2003",
@@ -2455,51 +2493,9 @@
     "providers": [
      "Netflix",
      "Disney Plus",
-     "fuboTV",
      "Netflix Standard with Ads"
     ],
     "trailer": "4XkHPphBN_Q"
-   },
-   {
-    "id": 508965,
-    "title": "Klaus",
-    "year": "2019",
-    "release_date": "2019-11-08",
-    "overview": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
-    "vote_average": 8.2,
-    "genres": [
-     "Animación",
-     "Familia",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-    "providers": [
-     "Netflix",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "F74gWXU5ZXE"
-   },
-   {
-    "id": 5825,
-    "title": "¡Socorro! Ya es Navidad",
-    "year": "1989",
-    "release_date": "1989-11-30",
-    "overview": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-    "vote_average": 7.2,
-    "genres": [
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "tLVd4ipC5Lc"
    }
   ],
   "romance": [
