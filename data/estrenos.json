@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:11:06.252Z",
+ "actualizado": "2026-12-30T06:52:02.073Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -56,23 +56,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
   },
   {
-   "id": 1300968,
-   "title": "Los juegos del hambre: Amanecer en la cosecha",
-   "release_date": "2026-11-20",
-   "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-   "vote_average": 7.6,
-   "genres": [
-    "Ciencia ficción",
-    "Acción",
-    "Aventura"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "providers": [],
-   "trailer": "71wxo7pAKVE",
-   "fondo": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-  },
-  {
    "id": 1260649,
    "title": "Jumanji: Mundo abierto",
    "release_date": "2026-12-25",
@@ -105,6 +88,22 @@
    "providers": [],
    "trailer": "6AEju7_sZxg",
    "fondo": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
+   "id": 1400336,
+   "title": "Ahora los suegros son ellos",
+   "release_date": "2026-11-27",
+   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+   "vote_average": 6.9,
+   "genres": [
+    "Comedia",
+    "Romance"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+   "providers": [],
+   "trailer": "j0MROuSV-pA",
+   "fondo": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
   },
   {
    "id": 1765072,
@@ -157,22 +156,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
-   "id": 1400336,
-   "title": "Ahora los suegros son ellos",
-   "release_date": "2026-11-27",
-   "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 6.9,
-   "genres": [
-    "Comedia",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-   "providers": [],
-   "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
-  },
-  {
    "id": 1437696,
    "title": "Fatherland",
    "release_date": "2026-12-04",
@@ -187,26 +170,6 @@
    "providers": [],
    "trailer": "52zHLYf25M0",
    "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
-  },
-  {
-   "id": 841,
-   "title": "Dune",
-   "release_date": "1985-01-10",
-   "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-   "vote_average": 6.2,
-   "genres": [
-    "Acción",
-    "Ciencia ficción",
-    "Aventura"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-   "providers": [
-    "Filmin",
-    "Lionsgate+ Amazon Channel"
-   ],
-   "trailer": "mtLd5CWuwbo",
-   "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg"
   },
   {
    "id": 1078446,
@@ -242,23 +205,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
   },
   {
-   "id": 1240889,
-   "title": "Adolescencia, sexo y muerte en campamento Miasma",
-   "release_date": "2026-11-20",
-   "overview": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
-   "vote_average": 6.2,
-   "genres": [
-    "Comedia",
-    "Terror",
-    "Romance"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
-   "providers": [],
-   "trailer": "UsIpCaOBCIQ",
-   "fondo": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg"
-  },
-  {
    "id": 1288059,
    "title": "I Want Your Sex",
    "release_date": "2026-12-04",
@@ -274,6 +220,28 @@
    "providers": [],
    "trailer": "q5oWCPS3akw",
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
+  },
+  {
+   "id": 1456349,
+   "title": "Un simple accidente",
+   "release_date": "2025-10-17",
+   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+   "vote_average": 7.2,
+   "genres": [
+    "Misterio",
+    "Crimen",
+    "Drama",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+   "providers": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total ",
+    "Filmin"
+   ],
+   "trailer": "-xtwtUwxwNE",
+   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
   },
   {
    "id": 1376400,
@@ -310,6 +278,21 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
+   "id": 1591675,
+   "title": "Look Back",
+   "release_date": "2026-12-29",
+   "overview": "Dos artistas de manga, el temerario Fujino y el solitario Kyomoto, se conocen y desarrollan un vínculo para crear manga.",
+   "vote_average": 8.5,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+   "providers": [],
+   "trailer": "DeIUm7m_4q4",
+   "fondo": "https://image.tmdb.org/t/p/original/ceOdqFmZy5kKImbGThuDHuifGpm.jpg"
+  },
+  {
    "id": 1433583,
    "title": "Oro sin ley",
    "release_date": "2026-11-27",
@@ -326,26 +309,38 @@
    "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
-   "id": 1456349,
-   "title": "Un simple accidente",
-   "release_date": "2025-10-17",
-   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-   "vote_average": 7.1,
+   "id": 1315657,
+   "title": "Cartas de estado",
+   "release_date": "2026-12-18",
+   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+   "vote_average": 7,
    "genres": [
-    "Misterio",
-    "Crimen",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
+   "providers": [],
+   "trailer": "WcXLKPI-Yb4",
+   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
+  },
+  {
+   "id": 539745,
+   "title": "Rebelión en la Granja",
+   "release_date": "2026-12-18",
+   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
+   "vote_average": 6.2,
+   "genres": [
+    "Animación",
+    "Comedia",
     "Drama",
-    "Suspense"
+    "Familia",
+    "Ciencia ficción"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-   "providers": [
-    "Movistar Plus+",
-    "Movistar Plus+ Ficción Total ",
-    "Filmin"
-   ],
-   "trailer": "-xtwtUwxwNE",
-   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+   "providers": [],
+   "trailer": "X1b6_699HqY",
+   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
   }
  ],
  "upcoming": [
@@ -354,7 +349,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 7,
+   "vote_average": 6.9,
    "genres": [
     "Aventura",
     "Animación",
@@ -389,7 +384,7 @@
    "title": "Cobarde",
    "release_date": "2027-01-01",
    "overview": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Drama",
     "Romance",
@@ -430,21 +425,6 @@
    "providers": [],
    "trailer": "",
    "fondo": ""
-  },
-  {
-   "id": 1548560,
-   "title": "Perfectos conocidos",
-   "release_date": "2027-01-01",
-   "overview": "Ana y Antonio viajan a Canarias para disfrutar de una celebración con la familia de ella al completo. Todo resulta idílico hasta que un volcán muy cercano erupciona y todos piensan que van a morir, detonando un explosivo juego de dominó que hará brotar todo tipo de secretos.",
-   "vote_average": 0,
-   "genres": [
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/hSjidwka95sEJrNGU3MzaSAOMAc.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/u3yyNct5hjGadkJNhmQSgBEVhxu.jpg",
-   "providers": [],
-   "trailer": "LkwzsTG9KoA",
-   "fondo": "https://image.tmdb.org/t/p/original/oi3lXUsncy2Po3Ef3vpm6S8VoNe.jpg"
   },
   {
    "id": 1377237,
@@ -675,6 +655,21 @@
    "providers": [],
    "trailer": "yv4T3KSyUlE",
    "fondo": "https://image.tmdb.org/t/p/original/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg"
+  },
+  {
+   "id": 1421967,
+   "title": "Violette: Cambiar el agua de las flores",
+   "release_date": "2027-01-15",
+   "overview": "",
+   "vote_average": 6.8,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+   "providers": [],
+   "trailer": "ibCmP-OqBdQ",
+   "fondo": "https://image.tmdb.org/t/p/original/oRUgzet7d766zTfYZBSjrI3Op59.jpg"
   }
  ],
  "region": "ES"

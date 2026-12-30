@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:11:14.433Z",
+ "actualizado": "2026-12-30T06:52:19.115Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -160,27 +160,6 @@
      "trailer": "O-ZfU8QfqgE"
     },
     {
-     "id": 848326,
-     "title": "Rebel Moon (Parte uno): La niña del fuego",
-     "year": "2023",
-     "release_date": "2023-12-15",
-     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
-     "vote_average": 6.2,
-     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "fk9UKHyKxU8"
-    },
-    {
      "id": 262504,
      "title": "La serie Divergente: Leal",
      "year": "2016",
@@ -205,27 +184,6 @@
      "trailer": "ESJBomF-9Y8"
     },
     {
-     "id": 1895,
-     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
-     "year": "2005",
-     "release_date": "2005-05-17",
-     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
-     "vote_average": 7.5,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "providers": [
-      "Disney Plus",
-      "fuboTV"
-     ],
-     "trailer": "kqkfjBKmWc4"
-    },
-    {
      "id": 559581,
      "title": "Polizón",
      "year": "2021",
@@ -245,6 +203,27 @@
       "Netflix Standard with Ads"
      ],
      "trailer": "k4lBpjhwJsA"
+    },
+    {
+     "id": 1895,
+     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
+     "year": "2005",
+     "release_date": "2005-05-17",
+     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
+     "vote_average": 7.5,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "providers": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "trailer": "kqkfjBKmWc4"
     },
     {
      "id": 299687,
@@ -309,6 +288,33 @@
       "Disney Plus"
      ],
      "trailer": "7YvNXt-XxdI"
+    },
+    {
+     "id": 101299,
+     "title": "Los Juegos del Hambre: En llamas",
+     "year": "2013",
+     "release_date": "2013-11-15",
+     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+     "vote_average": 7.4,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "Atres Player",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel",
+      "Atresplayer Amazon Channel"
+     ],
+     "trailer": "0KKwAWsh9TQ"
     }
    ]
   }
@@ -318,34 +324,6 @@
    "id": 27,
    "nombre": "Terror",
    "items": [
-    {
-     "id": 1311031,
-     "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
-     "year": "2025",
-     "release_date": "2025-07-18",
-     "overview": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
-     "vote_average": 8.8,
-     "genres": [
-      "Animación",
-      "Acción",
-      "Fantasía",
-      "Drama",
-      "Terror"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-     "providers": [
-      "Netflix",
-      "Amazon Prime Video",
-      "Disney Plus",
-      "Netflix Standard with Ads",
-      "Crunchyroll",
-      "Crunchyroll Amazon Channel",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "X3E4zogzWsY"
-    },
     {
      "id": 539,
      "title": "Psicosis",
@@ -613,6 +591,28 @@
       "Artiflix"
      ],
      "trailer": "6_uvMK0dbMY"
+    },
+    {
+     "id": 10728,
+     "title": "Fausto",
+     "year": "1926",
+     "release_date": "1926-10-14",
+     "overview": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
+     "vote_average": 7.9,
+     "genres": [
+      "Fantasía",
+      "Drama",
+      "Terror"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/lj4g6zt8oSE9YU9zO1zpolmluDW.jpg",
+     "providers": [
+      "Filmin",
+      "MUBI",
+      "MUBI Amazon Channel"
+     ],
+     "trailer": "Luuw4yTTtRU"
     }
    ]
   },
@@ -928,6 +928,29 @@
    "nombre": "Ciencia ficción",
    "items": [
     {
+     "id": 687163,
+     "title": "Proyecto Salvación",
+     "year": "2026",
+     "release_date": "2026-03-15",
+     "overview": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+     "vote_average": 8.6,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "MGM Plus Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "in-lUuKi0eE"
+    },
+    {
      "id": 157336,
      "title": "Interstellar",
      "year": "2014",
@@ -984,7 +1007,7 @@
       "Aventura"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
      "providers": [],
      "trailer": "o8EccyRIwQQ"
@@ -1208,27 +1231,6 @@
       "Animebox Channel Amazon Channel"
      ],
      "trailer": "Vjl9ApttZE8"
-    },
-    {
-     "id": 1124,
-     "title": "El truco final (El prestigio)",
-     "year": "2006",
-     "release_date": "2006-10-19",
-     "overview": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
-     "vote_average": 8.2,
-     "genres": [
-      "Drama",
-      "Misterio",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/lIl2CrnWohGrZSO9eyKRptxZ7Hs.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "DHoXum3M9eE"
     }
    ]
   },
@@ -1289,8 +1291,7 @@
       "Animación",
       "Acción",
       "Fantasía",
-      "Drama",
-      "Terror"
+      "Drama"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -1587,6 +1588,29 @@
      "trailer": "tsjsPgnCM2U"
     },
     {
+     "id": 687163,
+     "title": "Proyecto Salvación",
+     "year": "2026",
+     "release_date": "2026-03-15",
+     "overview": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+     "vote_average": 8.6,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "MGM Plus Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "trailer": "in-lUuKi0eE"
+    },
+    {
      "id": 19404,
      "title": "Un amor contra viento y marea",
      "year": "1995",
@@ -1837,27 +1861,6 @@
       "Filmin"
      ],
      "trailer": "GFaFeuPep5w"
-    },
-    {
-     "id": 654299,
-     "title": "Como caído del cielo",
-     "year": "2019",
-     "release_date": "2019-12-24",
-     "overview": "El legendario actor y cantante mexicano Pedro Infante es enviado de regreso a la Tierra en el cuerpo de un imitador para enmendar sus errores por la forma en que trató a las mujeres y así ganar su entrada al cielo.",
-     "vote_average": 8.3,
-     "genres": [
-      "Comedia",
-      "Drama",
-      "Música"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/o9cSEHrXzPOO4OIoT9yrdxc216w.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/o33acwn7KliNpJRbjy4FrMSpiQ9.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/1WvxJeO6S6tTPxb1DgOOv0Cf9p9.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": ""
     }
    ]
   },
@@ -1895,8 +1898,7 @@
       "Animación",
       "Acción",
       "Fantasía",
-      "Drama",
-      "Terror"
+      "Drama"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -2187,7 +2189,7 @@
     "year": "2026",
     "release_date": "2026-12-23",
     "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-    "vote_average": 6.8,
+    "vote_average": 6.9,
     "genres": [
      "Aventura",
      "Comedia",
@@ -2842,29 +2844,6 @@
    "providers": [],
    "trailer": "d6oszs7f5aI",
    "rating": 4,
-   "liked": false
-  },
-  {
-   "id": 604079,
-   "title": "La larga marcha",
-   "year": "2025",
-   "release_date": "2025-09-10",
-   "overview": "En un futuro distópico, cien adolescentes participan en una brutal competición conocida como \"La larga marcha\", donde deben caminar sin descanso: si se detienen o reducen la velocidad de la marcha, mueren. Solo uno sobrevivirá. Adaptación cinematográfica de la novela de Stephen King.",
-   "vote_average": 6.8,
-   "genres": [
-    "Ciencia ficción",
-    "Suspense",
-    "Terror"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/vH7WPEgHxy1JLKsjBgSfY7NIf9W.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
-   "fondo": "https://image.tmdb.org/t/p/original/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
-   "providers": [
-    "Amazon Prime Video",
-    "Amazon Prime Video with Ads"
-   ],
-   "trailer": "sw48gC8810I",
-   "rating": 2.5,
    "liked": false
   }
  ]
