@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T06:52:19.115Z",
+ "actualizado": "2026-12-30T23:30:29.972Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -160,6 +160,27 @@
      "trailer": "O-ZfU8QfqgE"
     },
     {
+     "id": 848326,
+     "title": "Rebel Moon (Parte uno): La niña del fuego",
+     "year": "2023",
+     "release_date": "2023-12-15",
+     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "vote_average": 6.2,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": "fk9UKHyKxU8"
+    },
+    {
      "id": 262504,
      "title": "La serie Divergente: Leal",
      "year": "2016",
@@ -176,7 +197,6 @@
      "fondo": "https://image.tmdb.org/t/p/original/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Lionsgate+ Amazon Channel"
@@ -288,33 +308,6 @@
       "Disney Plus"
      ],
      "trailer": "7YvNXt-XxdI"
-    },
-    {
-     "id": 101299,
-     "title": "Los Juegos del Hambre: En llamas",
-     "year": "2013",
-     "release_date": "2013-11-15",
-     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
-     "vote_average": 7.4,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "Atres Player",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Atresplayer Amazon Channel"
-     ],
-     "trailer": "0KKwAWsh9TQ"
     }
    ]
   }
@@ -345,30 +338,6 @@
      "trailer": "mC2gOyWuSEY"
     },
     {
-     "id": 18491,
-     "title": "Neon Genesis Evangelion: The End of Evangelion",
-     "year": "1997",
-     "release_date": "1997-07-19",
-     "overview": "Seele ordena un ataque sin cuartel contra NERV con el objetivo de destruir los Evas antes de que Gendo pueda provocar el Tercer Impacto y la unión de las almas humanas.",
-     "vote_average": 8.3,
-     "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Drama",
-      "Fantasía",
-      "Acción",
-      "Terror"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": "J8t48KMGCo4"
-    },
-    {
      "id": 92060,
      "title": "Michael Jackson's Thriller",
      "year": "1983",
@@ -385,6 +354,25 @@
      "fondo": "https://image.tmdb.org/t/p/original/aVefEnQsfNPUrgsuMszTDt165P0.jpg",
      "providers": [],
      "trailer": "UbW7nOThWuE"
+    },
+    {
+     "id": 25237,
+     "title": "Masacre (Ven y mira)",
+     "year": "1985",
+     "release_date": "1985-10-17",
+     "overview": "Tras encontrar un viejo rifle, un joven se une a las fuerzas de la resistencia soviética, que lucha por expulsar a las fuerzas nazis del frente oriental. Allí, será testigo de algunos los mayores horrores cometidos en la Segunda Guerra Mundial.",
+     "vote_average": 8.2,
+     "genres": [
+      "Drama",
+      "Bélica",
+      "Historia",
+      "Terror"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+     "providers": [],
+     "trailer": "38jQFZ00Cwo"
     },
     {
      "id": 694,
@@ -407,25 +395,6 @@
       "Netflix Standard with Ads"
      ],
      "trailer": "A3q03BBwMp4"
-    },
-    {
-     "id": 25237,
-     "title": "Masacre (Ven y mira)",
-     "year": "1985",
-     "release_date": "1985-10-17",
-     "overview": "Tras encontrar un viejo rifle, un joven se une a las fuerzas de la resistencia soviética, que lucha por expulsar a las fuerzas nazis del frente oriental. Allí, será testigo de algunos los mayores horrores cometidos en la Segunda Guerra Mundial.",
-     "vote_average": 8.2,
-     "genres": [
-      "Drama",
-      "Bélica",
-      "Historia",
-      "Terror"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-     "providers": [],
-     "trailer": "38jQFZ00Cwo"
     },
     {
      "id": 348,
@@ -613,6 +582,25 @@
       "MUBI Amazon Channel"
      ],
      "trailer": "Luuw4yTTtRU"
+    },
+    {
+     "id": 10242,
+     "title": "¿Qué fue de Baby Jane?",
+     "year": "1962",
+     "release_date": "1962-10-31",
+     "overview": "Baby Jane fue una niña estrella en su juventud, años despues su carrera fracasa mientras su hermana Blanche triunfa como actriz. En el presente ambas hermanas, ya de avanzada edad, viven juntas. Blanche, que está paralítica por un extraño accidente que sucedió en el pasado, vive prácticamente secuestrada y maltratada por Jane, que sufre grandes transtornos psicológicos.",
+     "vote_average": 7.9,
+     "genres": [
+      "Terror",
+      "Suspense"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/hNvM9dKmWlbLTXR92D3ASpQsm8K.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+     "providers": [
+      "Filmin"
+     ],
+     "trailer": "3qFYjkFCxiE"
     }
    ]
   },
@@ -657,11 +645,9 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
      "providers": [
-      "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
       "Tivify",
-      "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
      "trailer": "_PZpmTj1Q8Q"
@@ -820,7 +806,7 @@
      "year": "2025",
      "release_date": "2025-08-16",
      "overview": "Unos astutos y traicioneros ladrones desafian a la Policía Judicial de Macao. La Policía, que se encontraba en una dura batalla, invita de nuevo al experto en rastreo Huang De Zhong, retirado desde hace muchos años, a unir fuerzas con la joven élite del Departamento de Investigación Criminal de la Policía Judicial. Bajo la colisión de las técnicas tradicionales de rastreo y la alta tecnología, la policía y los criminales luchan con ingenio y valentía, y se lanzan a un duelo entre el bien y el mal parecido al juego del gato y el ratón.",
-     "vote_average": 8.4,
+     "vote_average": 8.3,
      "genres": [
       "Acción",
       "Crimen",
@@ -940,8 +926,8 @@
       "Comedia"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
      "providers": [
       "Amazon Prime Video",
       "fuboTV",
@@ -1048,10 +1034,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
      "providers": [
-      "Amazon Prime Video",
       "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Amazon Prime Video with Ads"
+      "Movistar Plus+ Ficción Total "
      ],
      "trailer": "RV9L7ui9Cn8"
     },
@@ -1136,10 +1120,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
      "providers": [
-      "Amazon Prime Video",
       "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "Amazon Prime Video with Ads"
+      "Movistar Plus+ Ficción Total "
      ],
      "trailer": "Zd8Jw1Z_j4w"
     },
@@ -1366,11 +1348,9 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
      "providers": [
-      "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
       "HBO Max",
       "Tivify",
-      "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
      "trailer": "_PZpmTj1Q8Q"
@@ -1600,8 +1580,8 @@
       "Comedia"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
      "providers": [
       "Amazon Prime Video",
       "fuboTV",
@@ -2048,6 +2028,27 @@
      "trailer": "ijaLan082S8"
     },
     {
+     "id": 497,
+     "title": "La milla verde",
+     "year": "1999",
+     "release_date": "1999-12-10",
+     "overview": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
+     "vote_average": 8.5,
+     "genres": [
+      "Fantasía",
+      "Drama",
+      "Crimen"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+     "providers": [
+      "Filmin",
+      "Tivify"
+     ],
+     "trailer": "hBtSF4-cnzk"
+    },
+    {
      "id": 936075,
      "title": "Michael",
      "year": "2026",
@@ -2068,27 +2069,6 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "o1HQSh6zZ8s"
-    },
-    {
-     "id": 497,
-     "title": "La milla verde",
-     "year": "1999",
-     "release_date": "1999-12-10",
-     "overview": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
-     "vote_average": 8.5,
-     "genres": [
-      "Fantasía",
-      "Drama",
-      "Crimen"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
-     "providers": [
-      "Filmin",
-      "Tivify"
-     ],
-     "trailer": "hBtSF4-cnzk"
     },
     {
      "id": 1630423,
@@ -2203,6 +2183,23 @@
     "trailer": "5cbwuO5ZM_w"
    },
    {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.5,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
+   },
+   {
     "id": 771,
     "title": "Solo en casa",
     "year": "1990",
@@ -2221,23 +2218,6 @@
      "fuboTV"
     ],
     "trailer": "sptc2IcHnc4"
-   },
-   {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 772,
@@ -2351,7 +2331,6 @@
      "Movistar Plus+",
      "Movistar Plus+ Ficción Total ",
      "Filmin",
-     "fuboTV",
      "Amazon Prime Video with Ads"
     ],
     "trailer": "r3mJrSA1x5s"
@@ -2423,11 +2402,10 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rUITLSnNLW0JAIkZ99bS8wyCfVb.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/rUITLSnNLW0JAIkZ99bS8wyCfVb.jpg",
     "providers": [
      "Filmin",
-     "fuboTV",
      "FlixOlé"
     ],
     "trailer": "iLR3gZrU2Xo"
@@ -2454,29 +2432,6 @@
     "trailer": "F74gWXU5ZXE"
    },
    {
-    "id": 10719,
-    "title": "Elf",
-    "year": "2003",
-    "release_date": "2003-11-07",
-    "overview": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
-    "vote_average": 6.7,
-    "genres": [
-     "Comedia",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "Disney Plus",
-     "fuboTV",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "14o38xfHlXc"
-   },
-   {
     "id": 5255,
     "title": "Polar Express",
     "year": "2004",
@@ -2498,6 +2453,26 @@
      "Netflix Standard with Ads"
     ],
     "trailer": "4XkHPphBN_Q"
+   },
+   {
+    "id": 1551025,
+    "title": "Guardaespaldas por navidad",
+    "year": "2026",
+    "release_date": "2026-11-18",
+    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+    "vote_average": 6.6,
+    "genres": [
+     "Romance",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "providers": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ],
+    "trailer": "mFvtVPMa5ak"
    }
   ],
   "romance": [
