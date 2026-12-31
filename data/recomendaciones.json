@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:30:29.972Z",
+ "actualizado": "2026-12-31T06:53:26.531Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -160,25 +160,25 @@
      "trailer": "O-ZfU8QfqgE"
     },
     {
-     "id": 848326,
-     "title": "Rebel Moon (Parte uno): La niña del fuego",
-     "year": "2023",
-     "release_date": "2023-12-15",
-     "overview": "Cuando los crueles ejércitos del Mundomadre amenazan un poblado pacífico de una luna remota, una misteriosa forastera se convierte en su mejor baza para sobrevivir.",
+     "id": 841,
+     "title": "Dune",
+     "year": "1984",
+     "release_date": "1984-12-14",
+     "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
      "vote_average": 6.2,
      "genres": [
-      "Ciencia ficción",
       "Acción",
+      "Ciencia ficción",
       "Aventura"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/2R7RUo3EGs3T3UdKPlfVQWkyUCD.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
      "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
+      "Filmin",
+      "Lionsgate+ Amazon Channel"
      ],
-     "trailer": "fk9UKHyKxU8"
+     "trailer": "mtLd5CWuwbo"
     },
     {
      "id": 262504,
@@ -246,26 +246,6 @@
      "trailer": "kqkfjBKmWc4"
     },
     {
-     "id": 299687,
-     "title": "La quinta ola",
-     "year": "2016",
-     "release_date": "2016-01-14",
-     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
-     "vote_average": 5.9,
-     "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
-     "providers": [
-      "Netflix"
-     ],
-     "trailer": "kmxLybfGNC4"
-    },
-    {
      "id": 2164,
      "title": "Stargate. Puerta a las estrellas",
      "year": "1994",
@@ -289,25 +269,57 @@
      "trailer": "JubhSGaSJXo"
     },
     {
-     "id": 294254,
-     "title": "El corredor del laberinto: Las pruebas",
-     "year": "2015",
-     "release_date": "2015-09-09",
-     "overview": "Thomas y el resto de clarianos tendrán que enfrentarse a su mayor desafío hasta el momento, buscar pistas sobre la misteriosa y poderosa organización conocida como CRUEL. Este viaje les llevará a La Quemadura, un apocalíptico lugar repleto de inimaginables obstáculos. Formando equipo con miembros de la resistencia, los clarianos deberán desenmascarar a las fuerzas superiores de CRUEL y averiguar qué planes tienen para todos ellos.",
-     "vote_average": 6.7,
+     "id": 101299,
+     "title": "Los Juegos del Hambre: En llamas",
+     "year": "2013",
+     "release_date": "2013-11-15",
+     "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+     "vote_average": 7.4,
      "genres": [
-      "Ciencia ficción",
+      "Aventura",
       "Acción",
-      "Suspense",
-      "Aventura"
+      "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/43K7XwlFzO5PGdNMFY5s36jXdWo.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/4mcOCiR06dqQ5eoEJcG3zvonjOa.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/4mcOCiR06dqQ5eoEJcG3zvonjOa.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
      "providers": [
-      "Disney Plus"
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "Atres Player",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel",
+      "Atresplayer Amazon Channel"
      ],
-     "trailer": "7YvNXt-XxdI"
+     "trailer": "0KKwAWsh9TQ"
+    },
+    {
+     "id": 131634,
+     "title": "Los Juegos del Hambre: Sinsajo - Parte 2",
+     "year": "2015",
+     "release_date": "2015-11-18",
+     "overview": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
+     "vote_average": 6.9,
+     "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+     "providers": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel",
+      "Lionsgate+ Amazon Channel",
+      "Atresplayer Amazon Channel"
+     ],
+     "trailer": "SoKIqLEGhI0"
     }
    ]
   }
@@ -1072,7 +1084,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/k3naCOK9ZQ5Mc7HhfHKN3zyray9.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
@@ -1137,8 +1149,7 @@
       "Ciencia ficción",
       "Drama",
       "Fantasía",
-      "Acción",
-      "Terror"
+      "Acción"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
@@ -1745,7 +1756,7 @@
       "Comedia",
       "Ciencia ficción"
      ],
-     "poster": "https://image.tmdb.org/t/p/w342/ntKTiz7tp8xath8qdZLvn0eY5oy.jpg",
+     "poster": "https://image.tmdb.org/t/p/w342/k3naCOK9ZQ5Mc7HhfHKN3zyray9.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
      "providers": [
@@ -2137,7 +2148,7 @@
     },
     {
      "id": 372058,
-     "title": "Your name",
+     "title": "your name.",
      "year": "2016",
      "release_date": "2016-07-01",
      "overview": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico.",
@@ -2576,7 +2587,7 @@
    },
    {
     "id": 372058,
-    "title": "Your name",
+    "title": "your name.",
     "year": "2016",
     "release_date": "2016-07-01",
     "overview": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico.",

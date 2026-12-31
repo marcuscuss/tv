@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:30:21.694Z",
+ "actualizado": "2026-12-31T06:53:10.475Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -37,6 +37,24 @@
    "fondo": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
   },
   {
+   "id": 1260649,
+   "title": "Jumanji: Mundo abierto",
+   "release_date": "2026-12-25",
+   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+   "vote_average": 6.9,
+   "genres": [
+    "Aventura",
+    "Comedia",
+    "Fantasía",
+    "Acción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "providers": [],
+   "trailer": "5cbwuO5ZM_w",
+   "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
+  },
+  {
    "id": 1457866,
    "title": "Las nuevas desventuras de Cliff Booth",
    "release_date": "2026-11-26",
@@ -54,24 +72,6 @@
    ],
    "trailer": "udYbVIzQMy0",
    "fondo": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
-  },
-  {
-   "id": 1260649,
-   "title": "Jumanji: Mundo abierto",
-   "release_date": "2026-12-25",
-   "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-   "vote_average": 6.9,
-   "genres": [
-    "Aventura",
-    "Comedia",
-    "Fantasía",
-    "Acción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-   "providers": [],
-   "trailer": "5cbwuO5ZM_w",
-   "fondo": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
    "id": 1145110,
@@ -94,23 +94,23 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 6.9,
+   "vote_average": 6.8,
    "genres": [
     "Comedia",
     "Romance"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
    "providers": [],
    "trailer": "j0MROuSV-pA",
-   "fondo": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
   },
   {
    "id": 1765072,
    "title": "Puedes verlo todo",
    "release_date": "2026-11-26",
    "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.2,
+   "vote_average": 8.3,
    "genres": [
     "Documental"
    ],
@@ -131,7 +131,7 @@
     "Comedia"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
    "providers": [],
    "trailer": "guKEdb_iRXw",
    "fondo": "https://image.tmdb.org/t/p/original/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg"
@@ -221,6 +221,39 @@
    "fondo": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg"
   },
   {
+   "id": 822653,
+   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+   "release_date": "2026-11-27",
+   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
+   "vote_average": 7.8,
+   "genres": [
+    "Animación",
+    "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+   "providers": [],
+   "trailer": "xfniSyRH-CM",
+   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
+  },
+  {
+   "id": 1591675,
+   "title": "Look Back",
+   "release_date": "2026-12-29",
+   "overview": "Dos artistas de manga, el temerario Fujino y el solitario Kyomoto, se conocen y desarrollan un vínculo para crear manga.",
+   "vote_average": 8.5,
+   "genres": [
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+   "providers": [],
+   "trailer": "DeIUm7m_4q4",
+   "fondo": "https://image.tmdb.org/t/p/original/ceOdqFmZy5kKImbGThuDHuifGpm.jpg"
+  },
+  {
    "id": 1456349,
    "title": "Un simple accidente",
    "release_date": "2025-10-17",
@@ -257,39 +290,6 @@
    "providers": [],
    "trailer": "IIoEnagIMpI",
    "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
-  },
-  {
-   "id": 822653,
-   "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
-   "release_date": "2026-11-27",
-   "overview": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-   "vote_average": 7.8,
-   "genres": [
-    "Animación",
-    "Drama",
-    "Misterio",
-    "Fantasía"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
-   "providers": [],
-   "trailer": "xfniSyRH-CM",
-   "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
-  },
-  {
-   "id": 1591675,
-   "title": "Look Back",
-   "release_date": "2026-12-29",
-   "overview": "Dos artistas de manga, el temerario Fujino y el solitario Kyomoto, se conocen y desarrollan un vínculo para crear manga.",
-   "vote_average": 8.5,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
-   "providers": [],
-   "trailer": "DeIUm7m_4q4",
-   "fondo": "https://image.tmdb.org/t/p/original/ceOdqFmZy5kKImbGThuDHuifGpm.jpg"
   },
   {
    "id": 1433583,
@@ -413,7 +413,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.7,
+   "vote_average": 7.6,
    "genres": [
     "Terror"
    ],
