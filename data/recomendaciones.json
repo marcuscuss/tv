@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:53:26.531Z",
+ "actualizado": "2026-12-31T19:59:50.308Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -144,7 +144,7 @@
      "year": "2017",
      "release_date": "2017-07-19",
      "overview": "Una fuerza oscura amenaza a Alpha, una vasta metrópolis y hogar de especies de mil planetas. Los agentes especiales Valerian y Laureline deben correr para identificar la amenaza y salvaguardar no solo a Alpha, sino al futuro del universo.",
-     "vote_average": 6.7,
+     "vote_average": 6.6,
      "genres": [
       "Aventura",
       "Ciencia ficción",
@@ -246,6 +246,26 @@
      "trailer": "kqkfjBKmWc4"
     },
     {
+     "id": 299687,
+     "title": "La quinta ola",
+     "year": "2016",
+     "release_date": "2016-01-14",
+     "overview": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+     "vote_average": 5.9,
+     "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/rtjZeFESiaRFOj0cwHiNV382flB.jpg",
+     "providers": [
+      "Netflix"
+     ],
+     "trailer": "kmxLybfGNC4"
+    },
+    {
      "id": 2164,
      "title": "Stargate. Puerta a las estrellas",
      "year": "1994",
@@ -286,40 +306,12 @@
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
-      "Atres Player",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Atresplayer Amazon Channel"
+      "Lionsgate+ Amazon Channel"
      ],
      "trailer": "0KKwAWsh9TQ"
-    },
-    {
-     "id": 131634,
-     "title": "Los Juegos del Hambre: Sinsajo - Parte 2",
-     "year": "2015",
-     "release_date": "2015-11-18",
-     "overview": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
-     "vote_average": 6.9,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "Movistar Plus+ Ficción Total ",
-      "HBO Max",
-      "Amazon Prime Video with Ads",
-      "HBO Max Amazon Channel",
-      "Lionsgate+ Amazon Channel",
-      "Atresplayer Amazon Channel"
-     ],
-     "trailer": "SoKIqLEGhI0"
     }
    ]
   }
@@ -383,7 +375,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/3trCyueh2CBTlRrpq7xElqSWHTh.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-     "providers": [],
+     "providers": [
+      "Filmin"
+     ],
      "trailer": "38jQFZ00Cwo"
     },
     {
@@ -544,8 +538,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/8GHxjXlI5rqyTBuVNekGTPjG5T6.jpg",
      "providers": [
       "Movistar Plus+",
-      "Movistar Plus+ Ficción Total ",
-      "fuboTV"
+      "Movistar Plus+ Ficción Total "
      ],
      "trailer": "ksOiRS2YO1U"
     },
@@ -658,8 +651,8 @@
      "fondo": "https://image.tmdb.org/t/p/original/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
-      "Tivify",
       "HBO Max Amazon Channel"
      ],
      "trailer": "_PZpmTj1Q8Q"
@@ -1336,7 +1329,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
      "providers": [
       "Crunchyroll",
       "Crunchyroll Amazon Channel"
@@ -1360,8 +1353,8 @@
      "fondo": "https://image.tmdb.org/t/p/original/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
-      "Tivify",
       "HBO Max Amazon Channel"
      ],
      "trailer": "_PZpmTj1Q8Q"
@@ -2060,6 +2053,27 @@
      "trailer": "hBtSF4-cnzk"
     },
     {
+     "id": 1630423,
+     "title": "Sangre asesina",
+     "year": "2026",
+     "release_date": "2026-05-06",
+     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
+     "vote_average": 8.5,
+     "genres": [
+      "Acción",
+      "Drama",
+      "Romance"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+     "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "trailer": ""
+    },
+    {
      "id": 936075,
      "title": "Michael",
      "year": "2026",
@@ -2080,27 +2094,6 @@
       "Sky Showtime Amazon Channel"
      ],
      "trailer": "o1HQSh6zZ8s"
-    },
-    {
-     "id": 1630423,
-     "title": "Sangre asesina",
-     "year": "2026",
-     "release_date": "2026-05-06",
-     "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
-     "vote_average": 8.5,
-     "genres": [
-      "Acción",
-      "Drama",
-      "Romance"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
-     "providers": [
-      "Netflix",
-      "Netflix Standard with Ads"
-     ],
-     "trailer": ""
     },
     {
      "id": 19404,
@@ -2365,7 +2358,6 @@
      "Amazon Prime Video",
      "Filmin",
      "SkyShowtime",
-     "Tivify",
      "Amazon Prime Video with Ads",
      "AMC Channels Amazon Channel",
      "Sky Showtime Amazon Channel"
@@ -2422,25 +2414,48 @@
     "trailer": "iLR3gZrU2Xo"
    },
    {
-    "id": 508965,
-    "title": "Klaus",
-    "year": "2019",
-    "release_date": "2019-11-08",
-    "overview": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
-    "vote_average": 8.2,
+    "id": 1551025,
+    "title": "Guardaespaldas por navidad",
+    "year": "2026",
+    "release_date": "2026-11-18",
+    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+    "vote_average": 6.6,
     "genres": [
-     "Animación",
-     "Familia",
+     "Romance",
      "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
     "providers": [
      "Netflix",
      "Netflix Standard with Ads"
     ],
-    "trailer": "F74gWXU5ZXE"
+    "trailer": "mFvtVPMa5ak"
+   },
+   {
+    "id": 845781,
+    "title": "Red One",
+    "year": "2024",
+    "release_date": "2024-10-31",
+    "overview": "Tras el secuestro de Papá Noel (nombre en clave: RED ONE), el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe formar equipo con el cazarrecompensas más infame del mundo (Chris Evans) en una misión trotamundos llena de acción para salvar la Navidad.",
+    "vote_average": 6.9,
+    "genres": [
+     "Acción",
+     "Aventura",
+     "Comedia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/dpskAcm71w5v8zQ8RmPmJiP31Om.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "providers": [
+     "Amazon Prime Video",
+     "fuboTV",
+     "Tivify",
+     "Amazon Prime Video with Ads"
+    ],
+    "trailer": "RcER0_lZ2F4"
    },
    {
     "id": 5255,
@@ -2464,26 +2479,6 @@
      "Netflix Standard with Ads"
     ],
     "trailer": "4XkHPphBN_Q"
-   },
-   {
-    "id": 1551025,
-    "title": "Guardaespaldas por navidad",
-    "year": "2026",
-    "release_date": "2026-11-18",
-    "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.6,
-    "genres": [
-     "Romance",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "providers": [
-     "Netflix",
-     "Netflix Standard with Ads"
-    ],
-    "trailer": "mFvtVPMa5ak"
    }
   ],
   "romance": [
@@ -2519,7 +2514,7 @@
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
     "providers": [
      "Crunchyroll",
      "Crunchyroll Amazon Channel"
