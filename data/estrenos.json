@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:59:39.320Z",
+ "actualizado": "2027-01-01T07:17:01.062Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -31,7 +31,7 @@
     "Acción"
    ],
    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
    "providers": [],
    "trailer": "qdfXYN5kMBY",
    "fondo": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
@@ -59,7 +59,7 @@
    "title": "Las nuevas desventuras de Cliff Booth",
    "release_date": "2026-11-26",
    "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "vote_average": 7.2,
+   "vote_average": 7.3,
    "genres": [
     "Comedia",
     "Crimen"
@@ -125,7 +125,7 @@
    "title": "Club Kid",
    "release_date": "2026-12-04",
    "overview": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "vote_average": 7.7,
+   "vote_average": 7.6,
    "genres": [
     "Drama",
     "Comedia"
@@ -135,6 +135,25 @@
    "providers": [],
    "trailer": "guKEdb_iRXw",
    "fondo": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
+  },
+  {
+   "id": 1300926,
+   "title": "Angry Birds 3: La Pelicula",
+   "release_date": "2027-01-01",
+   "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+   "vote_average": 6.8,
+   "genres": [
+    "Animación",
+    "Aventura",
+    "Comedia",
+    "Familia",
+    "Ciencia ficción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+   "providers": [],
+   "trailer": "-EFxXA0mPII",
+   "fondo": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
   },
   {
    "id": 1538497,
@@ -172,6 +191,22 @@
    "fondo": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   },
   {
+   "id": 1532610,
+   "title": "Ink. El escándalo es noticia",
+   "release_date": "2027-01-01",
+   "overview": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+   "vote_average": 6.3,
+   "genres": [
+    "Historia",
+    "Drama"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
+   "providers": [],
+   "trailer": "XrOn_qbKCMs",
+   "fondo": "https://image.tmdb.org/t/p/original/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg"
+  },
+  {
    "id": 1078446,
    "title": "Noche de paz 2",
    "release_date": "2026-12-04",
@@ -202,6 +237,23 @@
    "providers": [],
    "trailer": "lRF1Etsd4wo",
    "fondo": "https://image.tmdb.org/t/p/original/hYYbcAWCGN301QEhz08cXq6RhH9.jpg"
+  },
+  {
+   "id": 1437981,
+   "title": "Cobarde",
+   "release_date": "2027-01-01",
+   "overview": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
+   "vote_average": 7.5,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Bélica"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+   "providers": [],
+   "trailer": "J8SRHXrQSb8",
+   "fondo": "https://image.tmdb.org/t/p/original/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg"
   },
   {
    "id": 1288059,
@@ -270,72 +322,26 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
-   "id": 539745,
-   "title": "Rebelión en la Granja",
-   "release_date": "2026-12-18",
-   "overview": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
-   "vote_average": 6.2,
+   "id": 1456349,
+   "title": "Un simple accidente",
+   "release_date": "2025-10-17",
+   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+   "vote_average": 7.2,
    "genres": [
-    "Animación",
-    "Comedia",
+    "Misterio",
+    "Crimen",
     "Drama",
-    "Familia",
-    "Ciencia ficción"
+    "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
-   "providers": [],
-   "trailer": "X1b6_699HqY",
-   "fondo": "https://image.tmdb.org/t/p/original/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg"
-  },
-  {
-   "id": 1315657,
-   "title": "Cartas de estado",
-   "release_date": "2026-12-18",
-   "overview": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
-   "vote_average": 6.9,
-   "genres": [
-    "Drama"
+   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+   "providers": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total ",
+    "Filmin"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jF0cgfoBkmJyknP2nii2NdhChWs.jpg",
-   "providers": [],
-   "trailer": "WcXLKPI-Yb4",
-   "fondo": "https://image.tmdb.org/t/p/original/jF0cgfoBkmJyknP2nii2NdhChWs.jpg"
-  },
-  {
-   "id": 1213227,
-   "title": "Tren",
-   "release_date": "2026-12-04",
-   "overview": "",
-   "vote_average": 8,
-   "genres": [
-    "Acción",
-    "Suspense",
-    "Misterio"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
-   "providers": [],
-   "trailer": "",
-   "fondo": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg"
-  },
-  {
-   "id": 1499546,
-   "title": "Sucederá esta noche",
-   "release_date": "2026-12-25",
-   "overview": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-   "vote_average": 6.3,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/27972Yt9Bp8TBtc37nBw4Szo4JV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-   "providers": [],
-   "trailer": "TPJgDh_ZU4Y",
-   "fondo": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg"
+   "trailer": "-xtwtUwxwNE",
+   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
   }
  ],
  "upcoming": [
@@ -409,7 +415,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.6,
+   "vote_average": 7.5,
    "genres": [
     "Terror"
    ],
@@ -474,7 +480,7 @@
    "title": "Veo caer edificios como rayos",
    "release_date": "2027-01-08",
    "overview": "",
-   "vote_average": 6.3,
+   "vote_average": 6.5,
    "genres": [
     "Drama"
    ],
@@ -555,7 +561,7 @@
    "title": "Astérix: El reino de Nubia",
    "release_date": "2027-01-15",
    "overview": "Astérix y los habitantes de la aldea se convierten en niños después de que un extraño elixir de la juventud caiga accidentalmente en la poción mágica. Para encontrar el antídoto y salvar la aldea de los ataques romanos, Astérix y Obélix se embarcan en una disparatada aventura al lejano Reino de Nubia.",
-   "vote_average": 6,
+   "vote_average": 6.1,
    "genres": [
     "Animación",
     "Aventura",

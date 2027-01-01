@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:59:50.308Z",
+ "actualizado": "2027-01-01T07:17:16.989Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -905,7 +905,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/kk8p22JheV6MB0fBXOOUgZK9UWQ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
      "providers": [
       "Acontra Plus",
       "Animebox Channel Amazon Channel"
@@ -1328,7 +1328,7 @@
       "Fantasía"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
      "providers": [
       "Crunchyroll",
@@ -2458,27 +2458,25 @@
     "trailer": "RcER0_lZ2F4"
    },
    {
-    "id": 5255,
-    "title": "Polar Express",
-    "year": "2004",
-    "release_date": "2004-11-10",
-    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-    "vote_average": 6.7,
+    "id": 508965,
+    "title": "Klaus",
+    "year": "2019",
+    "release_date": "2019-11-08",
+    "overview": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
+    "vote_average": 8.2,
     "genres": [
-     "Aventura",
      "Animación",
      "Familia",
-     "Fantasía"
+     "Comedia"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
     "providers": [
      "Netflix",
-     "Disney Plus",
      "Netflix Standard with Ads"
     ],
-    "trailer": "4XkHPphBN_Q"
+    "trailer": "F74gWXU5ZXE"
    }
   ],
   "romance": [
@@ -2513,7 +2511,7 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
     "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
     "providers": [
      "Crunchyroll",
