@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:17:01.062Z",
+ "actualizado": "2027-01-01T20:05:51.515Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -94,7 +94,7 @@
    "title": "Ahora los suegros son ellos",
    "release_date": "2026-11-27",
    "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "vote_average": 6.8,
+   "vote_average": 6.7,
    "genres": [
     "Comedia",
     "Romance"
@@ -110,7 +110,7 @@
    "title": "Puedes verlo todo",
    "release_date": "2026-11-26",
    "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-   "vote_average": 8.3,
+   "vote_average": 8.2,
    "genres": [
     "Documental"
    ],
@@ -141,7 +141,7 @@
    "title": "Angry Birds 3: La Pelicula",
    "release_date": "2027-01-01",
    "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 6.8,
+   "vote_average": 7.1,
    "genres": [
     "Animación",
     "Aventura",
@@ -288,22 +288,6 @@
    "fondo": "https://image.tmdb.org/t/p/original/ceOdqFmZy5kKImbGThuDHuifGpm.jpg"
   },
   {
-   "id": 1433583,
-   "title": "Oro sin ley",
-   "release_date": "2026-11-27",
-   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-   "vote_average": 7,
-   "genres": [
-    "Drama",
-    "Suspense"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/myA2cjsISTbTJQK6HWnZffFJK6j.jpg",
-   "providers": [],
-   "trailer": "7YpuMymmiJ8",
-   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
-  },
-  {
    "id": 822653,
    "title": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
    "release_date": "2026-11-27",
@@ -342,6 +326,22 @@
    ],
    "trailer": "-xtwtUwxwNE",
    "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
+  },
+  {
+   "id": 1376400,
+   "title": "Crawlers (Arácnidos)",
+   "release_date": "2026-12-04",
+   "overview": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+   "vote_average": 5.9,
+   "genres": [
+    "Terror",
+    "Suspense"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+   "providers": [],
+   "trailer": "IIoEnagIMpI",
+   "fondo": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg"
   }
  ],
  "upcoming": [
@@ -415,7 +415,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Terror"
    ],

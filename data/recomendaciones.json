@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:17:16.989Z",
+ "actualizado": "2027-01-01T20:06:06.145Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -197,11 +197,32 @@
      "fondo": "https://image.tmdb.org/t/p/original/qSP072apfe2EEcd5Qg9vGYy2OLw.jpg",
      "providers": [
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "HBO Max Amazon Channel",
       "Lionsgate+ Amazon Channel"
      ],
      "trailer": "ESJBomF-9Y8"
+    },
+    {
+     "id": 80274,
+     "title": "El juego de Ender",
+     "year": "2013",
+     "release_date": "2013-10-24",
+     "overview": "En un futuro cercano, una raza alienígena llamada Insectores ha atacado la Tierra. De no ser por un héroe legendario, el comandante de la Flota Internacional, Mazer Rackham, todo se habría perdido. Preparándose para el próximo ataque, el estricto coronel Hyrum Graff y el Ejército Internacional entrenan sólo a los mejores jóvenes para encontrar al futuro Mazer. Entre estos jóvenes está Ender Wiggin, un chico tímido pero brillante estratega, reclutado para unirse a la élite en la Escuela de Batalla. Se acerca una épica batalla que determinará el futuro de la Tierra y la salvación de la raza humana.",
+     "vote_average": 6.6,
+     "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/3gKBhCMwex8U0y2SUVdpzvLXmt9.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+     "providers": [
+      "fuboTV"
+     ],
+     "trailer": "5YM5f9YU3V0"
     },
     {
      "id": 559581,
@@ -240,8 +261,7 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
      "providers": [
-      "Disney Plus",
-      "fuboTV"
+      "Disney Plus"
      ],
      "trailer": "kqkfjBKmWc4"
     },
@@ -266,29 +286,6 @@
      "trailer": "kmxLybfGNC4"
     },
     {
-     "id": 2164,
-     "title": "Stargate. Puerta a las estrellas",
-     "year": "1994",
-     "release_date": "1994-10-28",
-     "overview": "Un coronel y un científico, movidos por distintos intereses, investigan el misterioso hallazgo en unas excavaciones de un extraño artefacto al que llaman \"Puerta de las Estrellas\". Acompañados de un equipo de reconocimiento, atraviesan la Puerta y son transportados a un lejano planeta.",
-     "vote_average": 7,
-     "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/3mKvXGYCjoSv3FJN85iislnlD1d.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/s2bqHApZlliCuwgyHod0qucrYqZ.jpg",
-     "providers": [
-      "Amazon Prime Video",
-      "fuboTV",
-      "Tivify",
-      "Amazon Prime Video with Ads"
-     ],
-     "trailer": "JubhSGaSJXo"
-    },
-    {
      "id": 101299,
      "title": "Los Juegos del Hambre: En llamas",
      "year": "2013",
@@ -306,6 +303,7 @@
      "providers": [
       "Amazon Prime Video",
       "Movistar Plus+ Ficción Total ",
+      "fuboTV",
       "HBO Max",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel",
@@ -436,7 +434,9 @@
      "poster": "https://image.tmdb.org/t/p/w342/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-     "providers": [],
+     "providers": [
+      "SkyShowtime"
+     ],
      "trailer": "WbziExW1-i4"
     },
     {
@@ -559,7 +559,6 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
      "providers": [
-      "Filmin",
       "fuboTV",
       "Bloodstream",
       "Artiflix"
@@ -582,7 +581,6 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/lj4g6zt8oSE9YU9zO1zpolmluDW.jpg",
      "providers": [
-      "Filmin",
       "MUBI",
       "MUBI Amazon Channel"
      ],
@@ -904,7 +902,7 @@
       "Suspense"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/kk8p22JheV6MB0fBXOOUgZK9UWQ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/wqNks7mG1SR8FXQyFnoCW9WksP8.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
      "providers": [
       "Acontra Plus",
@@ -932,7 +930,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "providers": [
       "Amazon Prime Video",
       "fuboTV",
@@ -958,9 +956,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
      "providers": [
       "Netflix",
-      "Amazon Prime Video",
-      "Netflix Standard with Ads",
-      "Amazon Prime Video with Ads"
+      "Netflix Standard with Ads"
      ],
      "trailer": "UoSSbmD9vqc"
     },
@@ -1136,7 +1132,7 @@
      "year": "1997",
      "release_date": "1997-07-19",
      "overview": "Seele ordena un ataque sin cuartel contra NERV con el objetivo de destruir los Evas antes de que Gendo pueda provocar el Tercer Impacto y la unión de las almas humanas.",
-     "vote_average": 8.3,
+     "vote_average": 8.2,
      "genres": [
       "Animación",
       "Ciencia ficción",
@@ -1375,11 +1371,12 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
      "providers": [
+      "Netflix",
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
+      "Netflix Standard with Ads",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -1445,11 +1442,12 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
      "providers": [
+      "Netflix",
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
+      "Netflix Standard with Ads",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -1495,11 +1493,12 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
      "providers": [
+      "Netflix",
       "Amazon Prime Video",
       "Disney Plus",
       "Movistar Plus+ Ficción Total ",
-      "fuboTV",
       "HBO Max",
+      "Netflix Standard with Ads",
       "Amazon Prime Video with Ads",
       "HBO Max Amazon Channel"
      ],
@@ -1585,7 +1584,7 @@
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "providers": [
       "Amazon Prime Video",
       "fuboTV",
@@ -1913,8 +1912,7 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
      "providers": [
-      "Amazon Prime Video",
-      "Amazon Prime Video with Ads"
+      "fuboTV"
      ],
      "trailer": "4u87tmlj4oE"
     },
@@ -1958,10 +1956,8 @@
      "backdrop": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
      "providers": [
-      "Amazon Prime Video",
       "Filmin",
-      "fuboTV",
-      "Amazon Prime Video with Ads"
+      "MGM Plus Amazon Channel"
      ],
      "trailer": "TEN-2uTi2c0"
     },
@@ -2133,9 +2129,7 @@
      "fondo": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
      "providers": [
       "Netflix",
-      "Amazon Prime Video",
-      "Netflix Standard with Ads",
-      "Amazon Prime Video with Ads"
+      "Netflix Standard with Ads"
      ],
      "trailer": "UoSSbmD9vqc"
     },
@@ -2187,23 +2181,6 @@
     "trailer": "5cbwuO5ZM_w"
    },
    {
-    "id": 1567605,
-    "title": "Scrooge y los fantasmas de la Navidad",
-    "year": "2026",
-    "release_date": "2026-11-11",
-    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.5,
-    "genres": [
-     "Fantasía",
-     "Comedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "providers": [],
-    "trailer": "D-n-lqKVr78"
-   },
-   {
     "id": 771,
     "title": "Solo en casa",
     "year": "1990",
@@ -2222,6 +2199,23 @@
      "fuboTV"
     ],
     "trailer": "sptc2IcHnc4"
+   },
+   {
+    "id": 1567605,
+    "title": "Scrooge y los fantasmas de la Navidad",
+    "year": "2026",
+    "release_date": "2026-11-11",
+    "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+    "vote_average": 7.4,
+    "genres": [
+     "Fantasía",
+     "Comedia"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "providers": [],
+    "trailer": "D-n-lqKVr78"
    },
    {
     "id": 772,
@@ -2243,6 +2237,51 @@
      "fuboTV"
     ],
     "trailer": "VfBCYaGu7Ts"
+   },
+   {
+    "id": 1581,
+    "title": "The Holiday (Vacaciones)",
+    "year": "2006",
+    "release_date": "2006-12-05",
+    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "vote_average": 7.1,
+    "genres": [
+     "Comedia",
+     "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "Filmin",
+     "SkyShowtime",
+     "Amazon Prime Video with Ads",
+     "AMC Channels Amazon Channel",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "8j9RVBBMHLU"
+   },
+   {
+    "id": 562,
+    "title": "Jungla de cristal",
+    "year": "1988",
+    "release_date": "1988-07-15",
+    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+    "vote_average": 7.8,
+    "genres": [
+     "Acción",
+     "Suspense"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "providers": [
+     "Disney Plus",
+     "fuboTV"
+    ],
+    "trailer": "TotSHi0ViUc"
    },
    {
     "id": 1137888,
@@ -2267,24 +2306,32 @@
     "trailer": "PEVkJHLq4rQ"
    },
    {
-    "id": 562,
-    "title": "Jungla de cristal",
-    "year": "1988",
-    "release_date": "1988-07-15",
-    "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-    "vote_average": 7.8,
+    "id": 360920,
+    "title": "El Grinch",
+    "year": "2018",
+    "release_date": "2018-11-08",
+    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+    "vote_average": 6.9,
     "genres": [
-     "Acción",
-     "Suspense"
+     "Animación",
+     "Comedia",
+     "Familia",
+     "Fantasía"
     ],
-    "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
     "providers": [
+     "Netflix",
+     "Amazon Prime Video",
      "Disney Plus",
-     "fuboTV"
+     "Movistar Plus+ Ficción Total ",
+     "SkyShowtime",
+     "Netflix Standard with Ads",
+     "Amazon Prime Video with Ads",
+     "Sky Showtime Amazon Channel"
     ],
-    "trailer": "TotSHi0ViUc"
+    "trailer": "_UOh0UX3alI"
    },
    {
     "id": 8871,
@@ -2340,59 +2387,6 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
-    "id": 1581,
-    "title": "The Holiday (Vacaciones)",
-    "year": "2006",
-    "release_date": "2006-12-05",
-    "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-    "vote_average": 7.1,
-    "genres": [
-     "Comedia",
-     "Romance"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Filmin",
-     "SkyShowtime",
-     "Amazon Prime Video with Ads",
-     "AMC Channels Amazon Channel",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "8j9RVBBMHLU"
-   },
-   {
-    "id": 360920,
-    "title": "El Grinch",
-    "year": "2018",
-    "release_date": "2018-11-08",
-    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-    "vote_average": 6.9,
-    "genres": [
-     "Animación",
-     "Comedia",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Disney Plus",
-     "Movistar Plus+ Ficción Total ",
-     "SkyShowtime",
-     "Netflix Standard with Ads",
-     "Amazon Prime Video with Ads",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "_UOh0UX3alI"
-   },
-   {
     "id": 1585,
     "title": "¡Qué bello es vivir!",
     "year": "1946",
@@ -2434,30 +2428,6 @@
     "trailer": "mFvtVPMa5ak"
    },
    {
-    "id": 845781,
-    "title": "Red One",
-    "year": "2024",
-    "release_date": "2024-10-31",
-    "overview": "Tras el secuestro de Papá Noel (nombre en clave: RED ONE), el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe formar equipo con el cazarrecompensas más infame del mundo (Chris Evans) en una misión trotamundos llena de acción para salvar la Navidad.",
-    "vote_average": 6.9,
-    "genres": [
-     "Acción",
-     "Aventura",
-     "Comedia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/dpskAcm71w5v8zQ8RmPmJiP31Om.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-    "providers": [
-     "Amazon Prime Video",
-     "fuboTV",
-     "Tivify",
-     "Amazon Prime Video with Ads"
-    ],
-    "trailer": "RcER0_lZ2F4"
-   },
-   {
     "id": 508965,
     "title": "Klaus",
     "year": "2019",
@@ -2477,6 +2447,29 @@
      "Netflix Standard with Ads"
     ],
     "trailer": "F74gWXU5ZXE"
+   },
+   {
+    "id": 5255,
+    "title": "Polar Express",
+    "year": "2004",
+    "release_date": "2004-11-10",
+    "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+    "vote_average": 6.7,
+    "genres": [
+     "Aventura",
+     "Animación",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "providers": [
+     "Netflix",
+     "Disney Plus",
+     "Netflix Standard with Ads"
+    ],
+    "trailer": "4XkHPphBN_Q"
    }
   ],
   "romance": [
