@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:05:51.515Z",
+ "actualizado": "2027-01-02T06:49:11.469Z",
  "source": "tmdb",
  "now_playing": [
   {
@@ -121,6 +121,25 @@
    "fondo": "https://image.tmdb.org/t/p/original/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
   },
   {
+   "id": 1300926,
+   "title": "Angry Birds 3: La Pelicula",
+   "release_date": "2027-01-01",
+   "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+   "vote_average": 6.8,
+   "genres": [
+    "Animación",
+    "Aventura",
+    "Comedia",
+    "Familia",
+    "Ciencia ficción"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+   "providers": [],
+   "trailer": "-EFxXA0mPII",
+   "fondo": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
+  },
+  {
    "id": 1585239,
    "title": "Club Kid",
    "release_date": "2026-12-04",
@@ -134,26 +153,7 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
    "providers": [],
    "trailer": "guKEdb_iRXw",
-   "fondo": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
-  },
-  {
-   "id": 1300926,
-   "title": "Angry Birds 3: La Pelicula",
-   "release_date": "2027-01-01",
-   "overview": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-   "vote_average": 7.1,
-   "genres": [
-    "Animación",
-    "Aventura",
-    "Comedia",
-    "Familia",
-    "Ciencia ficción"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-   "providers": [],
-   "trailer": "-EFxXA0mPII",
-   "fondo": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
+   "fondo": "https://image.tmdb.org/t/p/original/7z6SIBdsxZcbU41KPkQyFaB5Adj.jpg"
   },
   {
    "id": 1538497,
@@ -227,7 +227,7 @@
    "title": "Año Cero: El Nacimiento De Cristo",
    "release_date": "2026-12-25",
    "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
-   "vote_average": 7.7,
+   "vote_average": 7.8,
    "genres": [
     "Drama",
     "Suspense"
@@ -243,7 +243,7 @@
    "title": "Cobarde",
    "release_date": "2027-01-01",
    "overview": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
-   "vote_average": 7.5,
+   "vote_average": 7.4,
    "genres": [
     "Drama",
     "Romance",
@@ -306,26 +306,20 @@
    "fondo": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg"
   },
   {
-   "id": 1456349,
-   "title": "Un simple accidente",
-   "release_date": "2025-10-17",
-   "overview": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-   "vote_average": 7.2,
+   "id": 1433583,
+   "title": "Oro sin ley",
+   "release_date": "2026-11-27",
+   "overview": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+   "vote_average": 7,
    "genres": [
-    "Misterio",
-    "Crimen",
     "Drama",
     "Suspense"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-   "providers": [
-    "Movistar Plus+",
-    "Movistar Plus+ Ficción Total ",
-    "Filmin"
-   ],
-   "trailer": "-xtwtUwxwNE",
-   "fondo": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg"
+   "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/myA2cjsISTbTJQK6HWnZffFJK6j.jpg",
+   "providers": [],
+   "trailer": "7YpuMymmiJ8",
+   "fondo": "https://image.tmdb.org/t/p/original/myA2cjsISTbTJQK6HWnZffFJK6j.jpg"
   },
   {
    "id": 1376400,
@@ -415,7 +409,7 @@
    "title": "Licantropo",
    "release_date": "2027-01-08",
    "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-   "vote_average": 7.4,
+   "vote_average": 7.5,
    "genres": [
     "Terror"
    ],
@@ -464,8 +458,8 @@
    "overview": "",
    "vote_average": 7.6,
    "genres": [
-    "Aventura",
     "Animación",
+    "Aventura",
     "Comedia",
     "Familia"
    ],
@@ -480,7 +474,7 @@
    "title": "Veo caer edificios como rayos",
    "release_date": "2027-01-08",
    "overview": "",
-   "vote_average": 6.5,
+   "vote_average": 6.6,
    "genres": [
     "Drama"
    ],
@@ -561,7 +555,7 @@
    "title": "Astérix: El reino de Nubia",
    "release_date": "2027-01-15",
    "overview": "Astérix y los habitantes de la aldea se convierten en niños después de que un extraño elixir de la juventud caiga accidentalmente en la poción mágica. Para encontrar el antídoto y salvar la aldea de los ataques romanos, Astérix y Obélix se embarcan en una disparatada aventura al lejano Reino de Nubia.",
-   "vote_average": 6.1,
+   "vote_average": 6.2,
    "genres": [
     "Animación",
     "Aventura",

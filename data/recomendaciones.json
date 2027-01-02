@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:06:06.145Z",
+ "actualizado": "2027-01-02T06:49:27.564Z",
  "usuario": "marcus_cus",
  "porque": [
   {
@@ -225,6 +225,26 @@
      "trailer": "5YM5f9YU3V0"
     },
     {
+     "id": 1895,
+     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
+     "year": "2005",
+     "release_date": "2005-05-17",
+     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
+     "vote_average": 7.5,
+     "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+     ],
+     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+     "providers": [
+      "Disney Plus"
+     ],
+     "trailer": "kqkfjBKmWc4"
+    },
+    {
      "id": 559581,
      "title": "Polizón",
      "year": "2021",
@@ -244,26 +264,6 @@
       "Netflix Standard with Ads"
      ],
      "trailer": "k4lBpjhwJsA"
-    },
-    {
-     "id": 1895,
-     "title": "La guerra de las galaxias. Episodio III: La venganza de los Sith",
-     "year": "2005",
-     "release_date": "2005-05-17",
-     "overview": "Último capítulo de la saga de Star Wars, en el que Anakin Skywalker definitivamente se pasa al lado oscuro. En el Episodio III aparecerá el General Grievous, un ser implacable mitad-alien mitad-robot, el líder del ejército separatista Droid. Los Sith son los amos del lado oscuro de la Fuerza y los enemigos de los Jedi. Ellos fueron prácticamente exterminados por los Jedi hace mil años, pero la orden del mal sobrevivió en la clandestinidad.",
-     "vote_average": 7.5,
-     "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-     ],
-     "poster": "https://image.tmdb.org/t/p/w342/5dj0ERxM8NxoiWBdlY6TT9PJmKi.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
-     "providers": [
-      "Disney Plus"
-     ],
-     "trailer": "kqkfjBKmWc4"
     },
     {
      "id": 299687,
@@ -929,7 +929,7 @@
       "Comedia"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "providers": [
       "Amazon Prime Video",
@@ -1324,8 +1324,8 @@
       "Fantasía"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
-     "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+     "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
      "providers": [
       "Crunchyroll",
       "Crunchyroll Amazon Channel"
@@ -1583,7 +1583,7 @@
       "Comedia"
      ],
      "poster": "https://image.tmdb.org/t/p/w342/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w780/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "fondo": "https://image.tmdb.org/t/p/original/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
      "providers": [
       "Amazon Prime Video",
@@ -2206,7 +2206,7 @@
     "year": "2026",
     "release_date": "2026-11-11",
     "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "vote_average": 7.4,
+    "vote_average": 7.5,
     "genres": [
      "Fantasía",
      "Comedia"
@@ -2306,34 +2306,6 @@
     "trailer": "PEVkJHLq4rQ"
    },
    {
-    "id": 360920,
-    "title": "El Grinch",
-    "year": "2018",
-    "release_date": "2018-11-08",
-    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-    "vote_average": 6.9,
-    "genres": [
-     "Animación",
-     "Comedia",
-     "Familia",
-     "Fantasía"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-    "providers": [
-     "Netflix",
-     "Amazon Prime Video",
-     "Disney Plus",
-     "Movistar Plus+ Ficción Total ",
-     "SkyShowtime",
-     "Netflix Standard with Ads",
-     "Amazon Prime Video with Ads",
-     "Sky Showtime Amazon Channel"
-    ],
-    "trailer": "_UOh0UX3alI"
-   },
-   {
     "id": 8871,
     "title": "El Grinch",
     "year": "2000",
@@ -2387,6 +2359,34 @@
     "trailer": "r3mJrSA1x5s"
    },
    {
+    "id": 360920,
+    "title": "El Grinch",
+    "year": "2018",
+    "release_date": "2018-11-08",
+    "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+    "vote_average": 6.9,
+    "genres": [
+     "Animación",
+     "Comedia",
+     "Familia",
+     "Fantasía"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+    "providers": [
+     "Netflix",
+     "Amazon Prime Video",
+     "Disney Plus",
+     "Movistar Plus+ Ficción Total ",
+     "SkyShowtime",
+     "Netflix Standard with Ads",
+     "Amazon Prime Video with Ads",
+     "Sky Showtime Amazon Channel"
+    ],
+    "trailer": "_UOh0UX3alI"
+   },
+   {
     "id": 1585,
     "title": "¡Qué bello es vivir!",
     "year": "1946",
@@ -2413,7 +2413,7 @@
     "year": "2026",
     "release_date": "2026-11-18",
     "overview": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "vote_average": 6.6,
+    "vote_average": 6.7,
     "genres": [
      "Romance",
      "Comedia"
@@ -2504,8 +2504,8 @@
      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
-    "fondo": "https://image.tmdb.org/t/p/original/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+    "fondo": "https://image.tmdb.org/t/p/original/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "providers": [
      "Crunchyroll",
      "Crunchyroll Amazon Channel"
